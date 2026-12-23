@@ -1,0 +1,88 @@
+adapter_id,branch_commit,reason,reason_detail,evidence
+adhash,43e80afb7f,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/43e80afb7f8a2c2a1624c15c2c39562213e49548
+adnow,89d6518859,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/89d6518859ee2d99fdc08783fb55be27ae6020a4
+adpartner,0a2af74fea,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/0a2af74feaf0eb80f508ad78462fd8082a47f395
+adtrue,719dcd7ce0,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/719dcd7ce0af4563f822104b28028b2a0f84aeed
+adxcg,8f7df3672b,defunct,"endpoint down (Cloudflare 521), branch commit body",https://github.com/prebid/Prebid.js/commit/8f7df3672b31f99bd27d99b5153644efb099fd8a
+alkimi,e6ec5c6aed,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/e6ec5c6aed045886c63c5d13f0014bb58cf10e6a
+ampliffy,0597645109,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/059764510973217e480eaa60f5d21b9133e3f94b
+anyclip,148c6fa000,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/148c6fa000b5360d57d2de7c30894827f50bd999
+appmonstamedia,c1735e5aa7,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/c1735e5aa7aa9b07cb39668c75e4e8b7baf586f3
+appnexus,0fa5cf3657,merged_same_firm,Microsoft retires AppNexus for its msft adapter (#16557; succession recorded),https://github.com/prebid/Prebid.js/commit/0fa5cf36572c6a29a155e812025345ffe51ce2ad
+astraone,0b60c196e7,defunct,"endpoint redirects to an unrelated site, branch commit body",https://github.com/prebid/Prebid.js/commit/0b60c196e79bd32a85a0d4827539326931755cc3
+automatad,7885163fd2,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/7885163fd26cf5049e2965dac364cc4fe06d6ec8
+axis,4e1b7624ac,defunct,"browsers discard every response (CORS), branch commit body",https://github.com/prebid/Prebid.js/commit/4e1b7624acd3efd5a0d22bb94a078e272f6c0ae3
+bedigitech,02fc506715,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/02fc50671514b9a01d54f16dc355b5b1785a6075
+beyondmedia,52c567f8a0,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/52c567f8a0ad365a4d3980bc00b84500e659203e
+bidfuse,6df7220155,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/6df72201558c1bb39aa791e0231572648b264c6c
+bidscube,f6f7c96a7c,merged_same_firm,BidsCube uses the TrafficGate adapter; stub removed (#15695),https://github.com/prebid/Prebid.js/commit/f6f7c96a7c01c48033ff80705cd9319ab6c07999
+big-richmedia,0fa5cf3657,merged_same_firm,wrapped the AppNexus adapter and went with it; its firm keeps the standalone mediaConsortium adapter (#16557),https://github.com/prebid/Prebid.js/commit/0fa5cf36572c6a29a155e812025345ffe51ce2ad
+bizzclick,06b5cf4fc0,defunct,"browsers discard every response (CORS), branch commit body",https://github.com/prebid/Prebid.js/commit/06b5cf4fc0903cc7f90e2f3f81f6563de0b59cf2
+blue,95017cf97d,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/95017cf97d8faced56181437de31479422c68975
+bms,d4fd8280ec,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/d4fd8280ec79b0fad8107ac18342ab9802aab5a2
+brightmountainmedia,6cabe40c65,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/6cabe40c654909a089532d6dce625caad0fe82e4
+bucksense,6f8b7e9539,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/6f8b7e953925a4b0125d5b3fa45b245ac39a45fd
+chtnw,3a7ce88991,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/3a7ce88991d61f96db248ec96480ba101de3c1f5
+clydo,600d184543,defunct,"no regional host works in a browser, branch commit body",https://github.com/prebid/Prebid.js/commit/600d184543bf301591675906dff07399f25c0a37
+coinzilla,830c996291,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/830c996291ff30d4b493906a33ad3245bcbf5608
+dailyhunt,25619326fa,defunct,"endpoint down (503), branch commit body",https://github.com/prebid/Prebid.js/commit/25619326fa5d3362639f3bfec73478726eb23ca0
+datawrkz,336e8f5178,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/336e8f5178dc3e57b2a9c351345623289d7c276d
+dexerto,03ff4f8255,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/03ff4f8255b57563423aac5f751440cf4f2c0539
+distroscale,ece367a829,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/ece367a829413bf7ca8dde9fd54f808aab312457
+engageya,0a1abbcef1,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/0a1abbcef10d3fce5236e38099cbf29acde60927
+glomex,b02434a4a6,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/b02434a4a615413ff6dc10ce6f415379209f1fef
+greenbids,20df114b91,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/20df114b91222d9e9029907d8512734c3f429d16
+grid,10d7e43531,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/10d7e4353104e9cc1743529379d3c57d211ab56e
+growads,eea2092527,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/eea20925279062c2a806d6e0b59a169fcca2619c
+harion,09025aced0,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/09025aced094601a1c992167462c9d466a9ef970
+illumin,26828a7a1d,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/26828a7a1d9eef8ec40c05844d14d85a295ca462
+integr8,6d1c99d1e9,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/6d1c99d1e9c28fbd42f133b767fecc35003711fe
+interactiveoffers,02d416cef0,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/02d416cef0460f529dcc59431bfe4eec1eadef65
+iqzone,fa5cbab47b,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/fa5cbab47bd31be496c26cf4c091ee66ec03d739
+ivs,5bd99d5af2,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/5bd99d5af2dc5e8c26c8402081d3942d0eb10558
+kiviads,cda45b619a,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/cda45b619adcf7aec564df5a8954844655342adb
+kubient,acd6f2df48,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/acd6f2df48b53be97b0a2126d7a5e8958a7b4873
+lkqd,06aefae2dc,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/06aefae2dc9c39ef8b3ac7b6610b565082592c27
+lm_kiviads,cda45b619a,defunct,"auction hosts do not resolve, branch commit body",https://github.com/prebid/Prebid.js/commit/cda45b619adcf7aec564df5a8954844655342adb
+malltv,e1cc426f41,defunct,"only endpoint down (Cloudflare 520), branch commit body",https://github.com/prebid/Prebid.js/commit/e1cc426f41538ebac147f1939b54c013b9bb92c6
+mantis,48db570034,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/48db5700349b10ae6cbaf35b8d7b0af330133f6a
+mediakeys,5ac404d59f,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/5ac404d59f32091e3fa66d1733f471a91323ad30
+mgidx,7088738991,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/7088738991c0dc54eaf7d4a55daca26bb1c886f2
+onomagic,feab1e4a75,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/feab1e4a752801aa279098b427c6954a82e19c86
+opamarketplace,0a73148b27,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/0a73148b27576c86945588c3e1d14755245f3d68
+open8,b035043f25,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/b035043f25f82209a8258703a13d3f8aa65e7e74
+oraki,bebebdd845,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/bebebdd845021f0a5ee0ba673c5a413f3841d404
+padsquad,bca73a0365,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/bca73a0365bbfd92191da4a12d3249c2c24b6507
+pubcircle,0795081aa5,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/0795081aa5a52f32222729717be8a302a00360a2
+pubgenius,85d6de8be9,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/85d6de8be9be1a4278016a326aabfb7c3aec3178
+pubrise,eedce8418e,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/eedce8418e2e80b9b42a801aeb2bba97f2d9ffda
+pubx,63d5c529cd,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/63d5c529cd45d61d27e67f3561884a733ebac292
+pwbid,a7d27e88de,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/a7d27e88dead1905dbe60090451befaaf94131bf
+qt,ab8c119b09,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/ab8c119b09fa41d280e0865d827c0614651ae5a8
+qwarry,56e0222e82,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/56e0222e82e005a6093c4f3dd1a0976032a6a624
+redtram,7c2d6e88b2,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/7c2d6e88b2d43a643704670bdff68cc0cf2e63ec
+retailspot,9ec9d4c07b,defunct,"endpoint answers 404, branch commit body",https://github.com/prebid/Prebid.js/commit/9ec9d4c07bcb95cc7aa432de29b1c208c98ee618
+rhythmone,a0e653570d,defunct,"""RhythmOne is deprecated in favor of other adapters"" (#14750)",https://github.com/prebid/Prebid.js/commit/a0e653570d2ef16208f69e324197c73f3c7fec70
+risemediatech,0630ac7b23,firm_request,"""Risemediatech discontinued the adapter"" (#14717)",https://github.com/prebid/Prebid.js/commit/0630ac7b23d0c265db1d9413968531806a6b653f
+shinez,8ce2b3c2ae,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/8ce2b3c2aeb246e452a7dc08b3a7650aa2072e62
+shinezrtb,bcd63893c9,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/bcd63893c93a5237ca96f60eb8196d3809fdb8c5
+showheroes-bs,044ce0f45d,renamed,shim left behind by the rename to showheroesBidAdapter in #14644 (#14751),https://github.com/prebid/Prebid.js/commit/044ce0f45df0af906d818b74d2d32b6b0564e63c
+silverpush,bf2f075cff,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/bf2f075cffcee01ad68dfcb362155f278f6b1a4e
+slimcut,69b3ce729b,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/69b3ce729b128d583a699321c73e21f23eb08cae
+smoot,5d7f7f7ddb,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/5d7f7f7ddbb45085c96c7ee333a529fc6331f3db
+sspbc,3665a0b037,merged_same_firm,"consolidated into gopl (#15360); shim removed, code stays as alias of gopl",https://github.com/prebid/Prebid.js/commit/3665a0b0375d7f5a0593fae3255b0a0679ddc040
+stn,ad4cf5be88,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/ad4cf5be88286384e506650afbc1ff0d1bd4daf8
+suim,5a9a2e0b52,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/5a9a2e0b52f9f11a0813f1d87f2d98b158e7ee93
+talkads,a8be911148,defunct,"browsers discard every response (CORS), branch commit body",https://github.com/prebid/Prebid.js/commit/a8be9111483c48e3bc84685d7e1a84b20720a2ce
+themoneytizer,1dc010dfe6,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/1dc010dfe6002245b136516aca50d259be9acb19
+tpmn,c24857b565,defunct,already a no-op stub (#15762); stub removed (#15761),https://github.com/prebid/Prebid.js/commit/c24857b56571d9f6088296fa51b057250e68130e
+twistdigital,dd25521030,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/dd2552103044b748bd2ffa31b7fa632ace0847c4
+vibrantmedia,228212d999,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/228212d999e87428b81b2e2e7ad57c4c7e17c428
+viewdeosdx,1d2dea835c,defunct,already a stub after deprecation (#15022); stub removed (#15023),https://github.com/prebid/Prebid.js/commit/1d2dea835c83b66fbd7f460159427946a658da70
+viously,196c2bf33c,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/196c2bf33cd60d3c4c1bfb8221a9d73de7d99ac0
+viqeo,86d1b5a354,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/86d1b5a35411e15009c956d9a35904bbf412d5c0
+vlyby,dacecb0a64,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/dacecb0a649e53dad2ed28ab729d65626ff28b52
+widespace,dfca73e058,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/dfca73e058b335acb7f4eb0156e7ef3b8fcf515d
+wipes,6a0305a67a,defunct,#16146 dead list: The auction host fails TLS,https://github.com/prebid/Prebid.js/commit/6a0305a67a87930abd1982f9e1ba6d8dfefdc369
+yieldlift,be13c64ddd,defunct,#16146 dead list: The auction host does not resolve,https://github.com/prebid/Prebid.js/commit/be13c64ddd14339932f588db7042768b83a48955
+zmaticoo,be211b689e,defunct,"browsers discard every response (CORS), branch commit body",https://github.com/prebid/Prebid.js/commit/be211b689eb8319b419bbd6791fc5f4af6ada537

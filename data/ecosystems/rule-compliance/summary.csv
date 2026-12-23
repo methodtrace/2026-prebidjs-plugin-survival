@@ -1,0 +1,4 @@
+rule,notice,merge,adapters,"kept throughout, misses a year later","kept, misses, hands on server metadata",met by the merge,deleted in the merge,"deleted, back within a year","deleted, back and meets",meets a year later,"in the tree a year later, misses",absent a year later
+3.0 dropped functions,2019-08-26,2019-12-11,98,0,0,17,79,38,38,55,0,43
+5.0 advertiser domains,2020-11-12,2021-06-10,254,26,5,98,127,44,39,137,31,86
+"5.0 advertiser domains, named in April",2021-04-23,2021-06-10,186,19,5,51,118,45,39,87,25,74

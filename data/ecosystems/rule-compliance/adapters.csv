@@ -1,0 +1,539 @@
+rule,adapter,notice,merge,eve_of_merge,deleted_in_merge,one_year_after,hands_on_server_metadata
+3.0 dropped functions,a4g,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,adagio,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,adbutler,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,adman,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,admixer,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,adspirit,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,adtelligent,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,aduptech,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,adxcg,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,andbeyond,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,aniview,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,arteebee,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,audienceNetwork,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,bizzclick,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,brainy,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,bridgewell,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,ccx,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,cleanmedianet,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,colombia,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,colossusssp,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,consumable,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,contentignite,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,conversant,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,criteo,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,danmarket,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,decenterads,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,dgads,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,dspx,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,emx_digital,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,eplanning,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,eywamedia,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,fairtrade,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,fidelity,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,freewheel-ssp,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,fyber,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,gamma,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,gamoshi,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,giants,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,gjirafa,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,gumgum,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,gxone,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,huddledmasses,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,innity,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,inskin,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,interactiveOffers,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,iqm,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,kumma,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,lifestreet,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,livewrapped,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,lockerdome,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,medianet,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,nasmediaAdmixer,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,oneVideo,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,oneplanetonly,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,openx,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,openxoutstream,2019-08-26,2019-12-11,meets,0,absent,0
+3.0 dropped functions,optimatic,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,orbitsoft,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,peak226,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,platformio,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,playgroundxyz,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,pollux,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,polymorph,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,prebidServer,2019-08-26,2019-12-11,misses,0,meets,0
+3.0 dropped functions,pubmatic,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,pubnx,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,pulsepoint,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,rdn,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,readpeak,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,rexrtb,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,rockyou,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,rtbdemandadk,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,sara,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,serverbid,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,serverbidServer,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,smartadserver,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,smartyads,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,somoaudience,2019-08-26,2019-12-11,absent,0,absent,0
+3.0 dropped functions,sortable,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,sovrn,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,supply2,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,trafficroots,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,trion,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,ucfunnel,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,uol,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,vertamedia,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,vertoz,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,vidazoo,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,videoreach,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,vuble,2019-08-26,2019-12-11,meets,0,meets,0
+3.0 dropped functions,weborama,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,widespace,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,xendiz,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,yieldbot,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,yieldmo,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,yieldnexus,2019-08-26,2019-12-11,misses,1,absent,0
+3.0 dropped functions,yieldone,2019-08-26,2019-12-11,misses,1,meets,0
+3.0 dropped functions,zedo,2019-08-26,2019-12-11,misses,1,meets,0
+5.0 advertiser domains,1ad4good,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,33across,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,7xbid,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,a4g,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,aardvark,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,ablida,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,adagio,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adbutler,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,adfinity,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,adform,2020-11-12,2021-06-10,meets,1,absent,0
+5.0 advertiser domains,adformOpenRTB,2020-11-12,2021-06-10,absent,0,absent,0
+5.0 advertiser domains,adgeneration,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,adglare,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,adhese,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,adkernelAdn,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adlive,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,adman,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,admatic,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,admedia,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,admixer,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,adnow,2020-11-12,2021-06-10,misses,0,misses,1
+5.0 advertiser domains,adnuntius,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adocean,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adot,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adpartner,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,adpone,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adprime,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,adrelevantis,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,adspend,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,adtarget,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adtelligent,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,aduptech,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,advangelists,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,advenue,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,advertly,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,adxcg,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,adyoulike,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,aja,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,aniview,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,aol,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,apacdex,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,appier,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,appnexus,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,apstream,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,astraone,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,atomx,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,audiencerun,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,automatad,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,avocet,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,beachfront,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,between,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,bidfluence,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,bidglass,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,bidlab,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,bidphysics,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,bluebillywig,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,boldwin,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,bridgewell,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,brightMountainMedia,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,brightcom,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,bucksense,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,buzzoola,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,byplay,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,c1x,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,ccx,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,cedato,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,cleanmedianet,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,clickforce,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,clicktripz,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,cointraffic,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,coinzilla,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,collectcent,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,colombia,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,colossusssp,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,concert,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,connectad,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,consumable,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,converge,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,conversant,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,cosmos,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,cpmstar,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,craft,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,criteo,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,dailyhunt,2020-11-12,2021-06-10,misses,1,misses,0
+5.0 advertiser domains,datablocks,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,decenterads,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,deepintent,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,djax,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,dspx,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,e_volution,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,ebdr,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,edgequeryx,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,emoteev,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,emx_digital,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,envivo,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,eplanning,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,etarget,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,feedad,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,fidelity,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,fluct,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,freewheel-ssp,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,gamma,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,gamoshi,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,getintent,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,gjirafa,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,glimpse,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,gmossp,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,grid,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,gridNM,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,gumgum,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,h12media,2020-11-12,2021-06-10,misses,0,misses,1
+5.0 advertiser domains,hpmdnetwork,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,hybrid,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,ias,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,imonomy,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,improvedigital,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,inmar,2020-11-12,2021-06-10,misses,0,misses,1
+5.0 advertiser domains,innity,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,inskin,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,invibes,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,ironsource,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,jcm,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,jixie,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,justpremium,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,komoona,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,krushmedia,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,lemma,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,lifestreet,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,livewrapped,2020-11-12,2021-06-10,misses,0,misses,1
+5.0 advertiser domains,lkqd,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,lockerdome,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,logicad,2020-11-12,2021-06-10,misses,1,misses,0
+5.0 advertiser domains,loopme,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,lunamedia,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,lunamediahb,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,luponmedia,2020-11-12,2021-06-10,misses,1,misses,0
+5.0 advertiser domains,madvertise,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,malltv,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,mantis,2020-11-12,2021-06-10,meets,1,meets,0
+5.0 advertiser domains,marsmedia,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,meazy,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,mediaforce,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,mediago,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,medianet,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,mediasquare,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,mgid,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,microad,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,mobfox,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,mobsmart,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,my6sense,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,mytarget,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,nafdigital,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,nanointeractive,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,nasmediaAdmixer,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,newborntownWeb,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,nextMillennium,2020-11-12,2021-06-10,meets,1,meets,0
+5.0 advertiser domains,nextroll,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,nobid,2020-11-12,2021-06-10,misses,0,misses,1
+5.0 advertiser domains,oneVideo,2020-11-12,2021-06-10,meets,0,absent,0
+5.0 advertiser domains,onetag,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,onomagic,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,open8,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,openx,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,optimera,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,orbidder,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,otm,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,outcon,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,ozone,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,papyrus,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,performax,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,piximedia,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,platformio,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,projectLimeLight,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,proxistore,2020-11-12,2021-06-10,misses,1,misses,1
+5.0 advertiser domains,pubx,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,pulsepoint,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,pxyz,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,quantcast,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,qwarry,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,rads,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,rakuten,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,readpeak,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,reklamstore,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,relaido,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,reload,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,resultsmedia,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,revcontent,2020-11-12,2021-06-10,misses,1,misses,0
+5.0 advertiser domains,rhythmone,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,richaudience,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,rtbdemand,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,rtbhouse,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,rtbsape,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,rtbsolutions,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,seedingAlliance,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,seedtag,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,segmento,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,sekindoUM,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,sharethrough,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,showheroes-bs,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,slimcut,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,smartadserver,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,smartrtb,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,smartx,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,smartyads,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,smilewanted,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,smms,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,somo,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,sonobi,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,sortable,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,sovrn,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,stroeerCore,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,stv,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,sublime,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,synacormedia,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,taphype,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,teads,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,theAdx,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,tim,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,topRTB,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,tpmn,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,trendqube,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,tribeos,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,trion,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,triplelift,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,trustx,2020-11-12,2021-06-10,meets,0,absent,0
+5.0 advertiser domains,turktelekom,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,ucfunnel,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,underdogmedia,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,undertone,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,unicorn,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,unruly,2020-11-12,2021-06-10,meets,0,misses,0
+5.0 advertiser domains,vdoai,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,vi,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,vidazoo,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,videoNow,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,videofy,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,videoreach,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,viewdeosDX,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,visx,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,vmg,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,vrtcal,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,vuble,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,vuukle,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,waardex,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,welect,2020-11-12,2021-06-10,meets,1,meets,0
+5.0 advertiser domains,widespace,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,windtalker,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,wipes,2020-11-12,2021-06-10,misses,1,meets,0
+5.0 advertiser domains,xhb,2020-11-12,2021-06-10,misses,1,absent,0
+5.0 advertiser domains,yieldlab,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,yieldlift,2020-11-12,2021-06-10,misses,0,misses,0
+5.0 advertiser domains,yieldmo,2020-11-12,2021-06-10,meets,0,meets,0
+5.0 advertiser domains,yieldone,2020-11-12,2021-06-10,misses,0,meets,0
+5.0 advertiser domains,zedo,2020-11-12,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",a4g,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",aardvark,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",ablida,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",adbutler,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",adfinity,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",adform,2021-04-23,2021-06-10,meets,1,absent,0
+"5.0 advertiser domains, named in April",adgeneration,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",adglare,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",adkernelAdn,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",adlive,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",adman,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",admatic,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",admedia,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",adnow,2021-04-23,2021-06-10,misses,0,misses,1
+"5.0 advertiser domains, named in April",adnuntius,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",adocean,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",adpartner,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",adprime,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",adspend,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",adtarget,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",adtelligent,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",advenue,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",advertly,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",aja,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",aniview,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",appier,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",apstream,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",astraone,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",atomx,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",avocet,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",bidfluence,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",bidglass,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",bidlab,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",boldwin,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",brightcom,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",buzzoola,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",byplay,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",c1x,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",clicktripz,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",cointraffic,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",coinzilla,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",collectcent,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",colombia,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",colossusssp,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",connectad,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",consumable,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",converge,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",cpmstar,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",craft,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",dailyhunt,2021-04-23,2021-06-10,misses,1,misses,0
+"5.0 advertiser domains, named in April",decenterads,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",djax,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",dspx,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",e_volution,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",edgequeryx,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",emoteev,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",engageya,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",envivo,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",eplanning,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",etarget,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",feedad,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",fidelity,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",fluct,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",freewheel-ssp,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",gamma,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",getintent,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",glimpse,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",glomex,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",gmossp,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",h12media,2021-04-23,2021-06-10,misses,0,misses,1
+"5.0 advertiser domains, named in April",haxmedia,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",hpmdnetwork,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",hybrid,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",ias,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",imonomy,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",improvedigital,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",inmar,2021-04-23,2021-06-10,misses,0,misses,1
+"5.0 advertiser domains, named in April",innity,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",inskin,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",invibes,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",iprom,2021-04-23,2021-06-10,meets,1,meets,0
+"5.0 advertiser domains, named in April",ironsource,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",jcm,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",jixie,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",justpremium,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",komoona,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",krushmedia,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",kubient,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",lifestreet,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",livewrapped,2021-04-23,2021-06-10,misses,0,misses,1
+"5.0 advertiser domains, named in April",lockerdome,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",logan,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",logicad,2021-04-23,2021-06-10,misses,1,misses,0
+"5.0 advertiser domains, named in April",loopme,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",lunamediahb,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",luponmedia,2021-04-23,2021-06-10,misses,1,misses,0
+"5.0 advertiser domains, named in April",madvertise,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",mantis,2021-04-23,2021-06-10,meets,1,meets,0
+"5.0 advertiser domains, named in April",meazy,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",mediaforce,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",mediago,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",medianet,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",mediasquare,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",mgid,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",microad,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",missena,2021-04-23,2021-06-10,misses,1,misses,0
+"5.0 advertiser domains, named in April",mobfox,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",mobfoxpb,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",mobsmart,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",my6sense,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",mytarget,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",nafdigital,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",nanointeractive,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",nasmediaAdmixer,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",nextMillennium,2021-04-23,2021-06-10,meets,1,meets,0
+"5.0 advertiser domains, named in April",nextroll,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",nobid,2021-04-23,2021-06-10,misses,0,misses,1
+"5.0 advertiser domains, named in April",onetag,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",onomagic,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",open8,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",optimera,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",orbidder,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",otm,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",outcon,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",papyrus,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",performax,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",piximedia,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",platformio,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",projectLimeLight,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",proxistore,2021-04-23,2021-06-10,misses,1,misses,1
+"5.0 advertiser domains, named in April",pubx,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",qwarry,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",rads,2021-04-23,2021-06-10,misses,0,meets,0
+"5.0 advertiser domains, named in April",reklamstore,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",reload,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",revcontent,2021-04-23,2021-06-10,misses,1,misses,0
+"5.0 advertiser domains, named in April",richaudience,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",rise,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",rtbdemand,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",rtbsape,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",rtbsolutions,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",seedingAlliance,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",seedtag,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",segmento,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",sekindoUM,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",showheroes-bs,2021-04-23,2021-06-10,misses,0,meets,0
+"5.0 advertiser domains, named in April",slimcut,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",smartadserver,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",smartrtb,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",smartyads,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",smilewanted,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",somo,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",sortable,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",stroeerCore,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",stv,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",sublime,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",taphype,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",temedya,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",topRTB,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",tpmn,2021-04-23,2021-06-10,misses,0,misses,0
+"5.0 advertiser domains, named in April",trendqube,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",tribeos,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",trion,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",trustx,2021-04-23,2021-06-10,meets,0,absent,0
+"5.0 advertiser domains, named in April",turktelekom,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",underdogmedia,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",vdoai,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",vi,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",vidazoo,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",videoNow,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",videofy,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",videoreach,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",viewdeosDX,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",visx,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",vmg,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",vox,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",vrtcal,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",vuble,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",vuukle,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",welect,2021-04-23,2021-06-10,meets,1,meets,0
+"5.0 advertiser domains, named in April",widespace,2021-04-23,2021-06-10,meets,0,meets,0
+"5.0 advertiser domains, named in April",windtalker,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",wipes,2021-04-23,2021-06-10,misses,1,meets,0
+"5.0 advertiser domains, named in April",xhb,2021-04-23,2021-06-10,misses,1,absent,0
+"5.0 advertiser domains, named in April",yieldone,2021-04-23,2021-06-10,misses,0,meets,0
+"5.0 advertiser domains, named in April",zedo,2021-04-23,2021-06-10,misses,1,absent,0

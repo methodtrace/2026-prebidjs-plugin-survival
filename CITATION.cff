@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper."
+type: dataset
+title: "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival"
+version: 1.0.0
+doi: 10.5281/zenodo.25502450
+repository-code: "https://github.com/methodtrace/2026-prebidjs-plugin-survival"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - family-names: Chaudhary
+    given-names: Prashant
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0001-1980-109X"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25502450
+    description: "This version (1.0.0) of this artifact"
+  - type: doi
+    value: 10.5281/zenodo.25502449
+    description: "All versions of this artifact"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival"
+  year: 2026
+  authors:
+    - family-names: Chaudhary
+      given-names: Prashant
+      affiliation: "Independent Researcher"
+      orcid: "https://orcid.org/0009-0001-1980-109X"

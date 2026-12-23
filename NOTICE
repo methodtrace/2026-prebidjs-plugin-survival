@@ -1,0 +1,10 @@
+Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival
+Copyright 2026 Prashant Chaudhary
+
+Scripts are licensed under the Apache License, Version 2.0 (LICENSE).
+Data and result files are licensed under CC BY 4.0 (LICENSE-DATA).
+
+The tables are derived from the public git histories of the repositories listed in
+data/ecosystems/screen/heads.csv. Module names, commit subject lines and pull request
+titles quoted from those histories belong to their authors. No source code from those
+repositories is included.

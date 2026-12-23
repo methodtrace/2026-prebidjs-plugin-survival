@@ -1,0 +1,421 @@
+platform,lens,firm_id,units,share,firm_name
+pbjs,brand_modules,nexx360,6,0.0108,Nexx360
+pbjs,brand_modules,geniee,3,0.0054,Geniee
+pbjs,brand_modules,gjirafa,3,0.0054,Gjirafa
+pbjs,brand_modules,vidazoo,3,0.0054,Vidazoo
+pbjs,brand_modules,adkernel,2,0.0036,AdKernel
+pbjs,brand_modules,adtarget,2,0.0036,Adtarget
+pbjs,brand_modules,anzu,2,0.0036,anzu
+pbjs,brand_modules,appnexus,2,0.0036,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_modules,bidphysics,2,0.0036,bidphysics
+pbjs,brand_modules,bidscube,2,0.0036,BidsCube
+pbjs,brand_modules,driftpixel,2,0.0036,driftpixel
+pbjs,brand_modules,edge226,2,0.0036,Edge226
+pbjs,brand_modules,equativ,2,0.0036,Equativ (Smart AdServer)
+pbjs,brand_modules,ferio,2,0.0036,Ferio
+pbjs,brand_modules,floxis,2,0.0036,Floxis
+pbjs,brand_codes,nexx360,14,0.0174,Nexx360
+pbjs,brand_codes,adkernel,4,0.005,AdKernel
+pbjs,brand_codes,adrelevantis,4,0.005,Adrelevantis
+pbjs,brand_codes,ampliffy,4,0.005,Ampliffy
+pbjs,brand_codes,appier,4,0.005,Appier
+pbjs,brand_codes,attekmi,4,0.005,Attekmi (SmartHub)
+pbjs,brand_codes,baidu,4,0.005,MediaGo
+pbjs,brand_codes,emx,4,0.005,EMX (Cadent Aperture MX)
+pbjs,brand_codes,admixer,3,0.0037,AdMixer
+pbjs,brand_codes,adtarget,3,0.0037,Adtarget
+pbjs,brand_codes,aotter,3,0.0037,Aseal
+pbjs,brand_codes,appnexus,3,0.0037,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_codes,bidphysics,3,0.0037,bidphysics
+pbjs,brand_codes,brand_orbitsoft,3,0.0037,Orbitsoft
+pbjs,brand_codes,brightcom,3,0.0037,Compass
+pbjs,host_codes,teqblaze,71,0.0881,TeqBlazeSalesAgent
+pbjs,host_codes,adkernel,39,0.0484,AdKernel
+pbjs,host_codes,nexx360,27,0.0335,Nexx360
+pbjs,host_codes,project_limelight,23,0.0285,Limelight Digital
+pbjs,host_codes,appnexus,16,0.0199,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes,xe,14,0.0174,Xeworks
+pbjs,host_codes,vidazoo,12,0.0149,Vidazoo
+pbjs,host_codes,admixer,9,0.0112,AdMixer
+pbjs,host_codes,admatic,8,0.0099,AdMatic
+pbjs,host_codes,aniview,8,0.0099,Aniview
+pbjs,host_codes,risecodes,7,0.0087,Rise
+pbjs,host_codes,adsrv,6,0.0074,Adserver.Online
+pbjs,host_codes,adverxo,5,0.0062,Adverxo
+pbjs,host_codes,preciso,5,0.0062,Preciso
+pbjs,host_codes,adrelevantis,4,0.005,Adrelevantis
+pbjs,host_codes_alias_only,adkernel,39,0.0484,AdKernel
+pbjs,host_codes_alias_only,nexx360,25,0.031,Nexx360
+pbjs,host_codes_alias_only,project_limelight,23,0.0285,Limelight Digital
+pbjs,host_codes_alias_only,attekmi,18,0.0223,Attekmi (SmartHub)
+pbjs,host_codes_alias_only,appnexus,16,0.0199,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,admixer,9,0.0112,AdMixer
+pbjs,host_codes_alias_only,admatic,8,0.0099,AdMatic
+pbjs,host_codes_alias_only,aniview,8,0.0099,Aniview
+pbjs,host_codes_alias_only,adsrv,6,0.0074,Adserver.Online
+pbjs,host_codes_alias_only,adverxo,5,0.0062,Adverxo
+pbjs,host_codes_alias_only,adrelevantis,4,0.005,Adrelevantis
+pbjs,host_codes_alias_only,ampliffy,4,0.005,Ampliffy
+pbjs,host_codes_alias_only,appier,4,0.005,Appier
+pbjs,host_codes_alias_only,brand_orbitsoft,4,0.005,Orbitsoft
+pbjs,host_codes_alias_only,emx,4,0.005,EMX (Cadent Aperture MX)
+pbjs,host_codes_backdated,teqblaze,71,0.0881,TeqBlazeSalesAgent
+pbjs,host_codes_backdated,adkernel,39,0.0484,AdKernel
+pbjs,host_codes_backdated,nexx360,27,0.0335,Nexx360
+pbjs,host_codes_backdated,project_limelight,23,0.0285,Limelight Digital
+pbjs,host_codes_backdated,appnexus,16,0.0199,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,xe,14,0.0174,Xeworks
+pbjs,host_codes_backdated,vidazoo,12,0.0149,Vidazoo
+pbjs,host_codes_backdated,admixer,9,0.0112,AdMixer
+pbjs,host_codes_backdated,admatic,8,0.0099,AdMatic
+pbjs,host_codes_backdated,aniview,8,0.0099,Aniview
+pbjs,host_codes_backdated,risecodes,7,0.0087,Rise
+pbjs,host_codes_backdated,adsrv,6,0.0074,Adserver.Online
+pbjs,host_codes_backdated,adverxo,5,0.0062,Adverxo
+pbjs,host_codes_backdated,preciso,5,0.0062,Preciso
+pbjs,host_codes_backdated,adrelevantis,4,0.005,Adrelevantis
+pbjs,host_codes_with_unowned_libraries,teqblaze,71,0.0881,TeqBlazeSalesAgent
+pbjs,host_codes_with_unowned_libraries,adkernel,39,0.0484,AdKernel
+pbjs,host_codes_with_unowned_libraries,nexx360,27,0.0335,Nexx360
+pbjs,host_codes_with_unowned_libraries,project_limelight,23,0.0285,Limelight Digital
+pbjs,host_codes_with_unowned_libraries,appnexus,16,0.0199,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,xe,14,0.0174,Xeworks
+pbjs,host_codes_with_unowned_libraries,vidazoo,12,0.0149,Vidazoo
+pbjs,host_codes_with_unowned_libraries,admixer,9,0.0112,AdMixer
+pbjs,host_codes_with_unowned_libraries,admatic,8,0.0099,AdMatic
+pbjs,host_codes_with_unowned_libraries,aniview,8,0.0099,Aniview
+pbjs,host_codes_with_unowned_libraries,library:audUtils,7,0.0087,library:audUtils
+pbjs,host_codes_with_unowned_libraries,risecodes,7,0.0087,Rise
+pbjs,host_codes_with_unowned_libraries,adsrv,6,0.0074,Adserver.Online
+pbjs,host_codes_with_unowned_libraries,adverxo,5,0.0062,Adverxo
+pbjs,host_codes_with_unowned_libraries,preciso,5,0.0062,Preciso
+pbjs,parent_codes,nexx360,14,0.0174,Nexx360
+pbjs,parent_codes,adkernel,4,0.005,AdKernel
+pbjs,parent_codes,adrelevantis,4,0.005,Adrelevantis
+pbjs,parent_codes,ampliffy,4,0.005,Ampliffy
+pbjs,parent_codes,appier,4,0.005,Appier
+pbjs,parent_codes,attekmi,4,0.005,Attekmi (SmartHub)
+pbjs,parent_codes,baidu,4,0.005,MediaGo
+pbjs,parent_codes,brightcom,4,0.005,Compass
+pbjs,parent_codes,cadent,4,0.005,cadent
+pbjs,parent_codes,equativ,4,0.005,Equativ (Smart AdServer)
+pbjs,parent_codes,perion,4,0.005,perion
+pbjs,parent_codes,admixer,3,0.0037,AdMixer
+pbjs,parent_codes,adtarget,3,0.0037,Adtarget
+pbjs,parent_codes,aotter,3,0.0037,Aseal
+pbjs,parent_codes,azerion,3,0.0037,azerion
+pbs-go,brand_modules,bold_win,3,0.0105,Boldwin
+pbs-go,brand_modules,adkernel,2,0.007,AdKernel
+pbs-go,brand_modules,admixer,2,0.007,AdMixer
+pbs-go,brand_modules,adtarget,2,0.007,Adtarget
+pbs-go,brand_modules,appnexus,2,0.007,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,brand_modules,bematterfull,2,0.007,Matterfull RTB
+pbs-go,brand_modules,bidscube,2,0.007,BidsCube
+pbs-go,brand_modules,datablocks,2,0.007,DataBlocks
+pbs-go,brand_modules,edge226,2,0.007,Edge226
+pbs-go,brand_modules,freewheel,2,0.007,freewheel
+pbs-go,brand_modules,iqzone,2,0.007,IQzone
+pbs-go,brand_modules,kiviads,2,0.007,Kivi
+pbs-go,brand_modules,lunamedia,2,0.007,Lunamedia
+pbs-go,brand_modules,mgid,2,0.007,Mgid
+pbs-go,brand_modules,sovrn,2,0.007,Sovrn
+pbs-go,brand_codes,adkernel,3,0.0072,AdKernel
+pbs-go,brand_codes,adtarget,3,0.0072,Adtarget
+pbs-go,brand_codes,apacdex,3,0.0072,Apacdex (Valueimpression)
+pbs-go,brand_codes,attekmi,3,0.0072,Attekmi (SmartHub)
+pbs-go,brand_codes,bematterfull,3,0.0072,Matterfull RTB
+pbs-go,brand_codes,bold_win,3,0.0072,Boldwin
+pbs-go,brand_codes,freewheel,3,0.0072,freewheel
+pbs-go,brand_codes,nexx360,3,0.0072,Nexx360
+pbs-go,brand_codes,showheroes,3,0.0072,ShowHeroes
+pbs-go,brand_codes,admatic,2,0.0048,AdMatic
+pbs-go,brand_codes,admixer,2,0.0048,AdMixer
+pbs-go,brand_codes,adsinteractive,2,0.0048,Ads Interactive
+pbs-go,brand_codes,anzu,2,0.0048,anzu
+pbs-go,brand_codes,appnexus,2,0.0048,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,brand_codes,baidu,2,0.0048,MediaGo
+pbs-go,host_codes,teqblaze,27,0.0651,TeqBlazeSalesAgent
+pbs-go,host_codes,project_limelight,25,0.0602,Limelight Digital
+pbs-go,host_codes,attekmi,14,0.0337,Attekmi (SmartHub)
+pbs-go,host_codes,nexx360,11,0.0265,Nexx360
+pbs-go,host_codes,admatic,8,0.0193,AdMatic
+pbs-go,host_codes,adtelligent,7,0.0169,Adtelligent
+pbs-go,host_codes,xe,7,0.0169,Xeworks
+pbs-go,host_codes,adkernel,6,0.0145,AdKernel
+pbs-go,host_codes,vidazoo,6,0.0145,Vidazoo
+pbs-go,host_codes,adsrv,5,0.012,Adserver.Online
+pbs-go,host_codes,adverxo,5,0.012,Adverxo
+pbs-go,host_codes,apacdex,3,0.0072,Apacdex (Valueimpression)
+pbs-go,host_codes,appnexus,3,0.0072,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes,bold_win,3,0.0072,Boldwin
+pbs-go,host_codes,freewheel,3,0.0072,freewheel
+pbs-go,host_codes_alias_only,teqblaze,27,0.0651,TeqBlazeSalesAgent
+pbs-go,host_codes_alias_only,project_limelight,25,0.0602,Limelight Digital
+pbs-go,host_codes_alias_only,attekmi,14,0.0337,Attekmi (SmartHub)
+pbs-go,host_codes_alias_only,nexx360,11,0.0265,Nexx360
+pbs-go,host_codes_alias_only,admatic,8,0.0193,AdMatic
+pbs-go,host_codes_alias_only,adtelligent,7,0.0169,Adtelligent
+pbs-go,host_codes_alias_only,xe,7,0.0169,Xeworks
+pbs-go,host_codes_alias_only,adkernel,6,0.0145,AdKernel
+pbs-go,host_codes_alias_only,vidazoo,6,0.0145,Vidazoo
+pbs-go,host_codes_alias_only,adsrv,5,0.012,Adserver.Online
+pbs-go,host_codes_alias_only,adverxo,5,0.012,Adverxo
+pbs-go,host_codes_alias_only,apacdex,3,0.0072,Apacdex (Valueimpression)
+pbs-go,host_codes_alias_only,appnexus,3,0.0072,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_alias_only,bold_win,3,0.0072,Boldwin
+pbs-go,host_codes_alias_only,freewheel,3,0.0072,freewheel
+pbs-go,host_codes_backdated,teqblaze,27,0.0651,TeqBlazeSalesAgent
+pbs-go,host_codes_backdated,project_limelight,25,0.0602,Limelight Digital
+pbs-go,host_codes_backdated,attekmi,14,0.0337,Attekmi (SmartHub)
+pbs-go,host_codes_backdated,nexx360,11,0.0265,Nexx360
+pbs-go,host_codes_backdated,admatic,8,0.0193,AdMatic
+pbs-go,host_codes_backdated,adtelligent,7,0.0169,Adtelligent
+pbs-go,host_codes_backdated,xe,7,0.0169,Xeworks
+pbs-go,host_codes_backdated,adkernel,6,0.0145,AdKernel
+pbs-go,host_codes_backdated,vidazoo,6,0.0145,Vidazoo
+pbs-go,host_codes_backdated,adsrv,5,0.012,Adserver.Online
+pbs-go,host_codes_backdated,adverxo,5,0.012,Adverxo
+pbs-go,host_codes_backdated,apacdex,3,0.0072,Apacdex (Valueimpression)
+pbs-go,host_codes_backdated,appnexus,3,0.0072,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_backdated,bold_win,3,0.0072,Boldwin
+pbs-go,host_codes_backdated,freewheel,3,0.0072,freewheel
+pbs-go,host_codes_with_unowned_libraries,teqblaze,27,0.0651,TeqBlazeSalesAgent
+pbs-go,host_codes_with_unowned_libraries,project_limelight,25,0.0602,Limelight Digital
+pbs-go,host_codes_with_unowned_libraries,attekmi,14,0.0337,Attekmi (SmartHub)
+pbs-go,host_codes_with_unowned_libraries,nexx360,11,0.0265,Nexx360
+pbs-go,host_codes_with_unowned_libraries,admatic,8,0.0193,AdMatic
+pbs-go,host_codes_with_unowned_libraries,adtelligent,7,0.0169,Adtelligent
+pbs-go,host_codes_with_unowned_libraries,xe,7,0.0169,Xeworks
+pbs-go,host_codes_with_unowned_libraries,adkernel,6,0.0145,AdKernel
+pbs-go,host_codes_with_unowned_libraries,vidazoo,6,0.0145,Vidazoo
+pbs-go,host_codes_with_unowned_libraries,adsrv,5,0.012,Adserver.Online
+pbs-go,host_codes_with_unowned_libraries,adverxo,5,0.012,Adverxo
+pbs-go,host_codes_with_unowned_libraries,apacdex,3,0.0072,Apacdex (Valueimpression)
+pbs-go,host_codes_with_unowned_libraries,appnexus,3,0.0072,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_with_unowned_libraries,bold_win,3,0.0072,Boldwin
+pbs-go,host_codes_with_unowned_libraries,freewheel,3,0.0072,freewheel
+pbs-go,parent_codes,equativ,4,0.0096,Equativ (Smart AdServer)
+pbs-go,parent_codes,adkernel,3,0.0072,AdKernel
+pbs-go,parent_codes,adtarget,3,0.0072,Adtarget
+pbs-go,parent_codes,apacdex,3,0.0072,Apacdex (Valueimpression)
+pbs-go,parent_codes,attekmi,3,0.0072,Attekmi (SmartHub)
+pbs-go,parent_codes,bematterfull,3,0.0072,Matterfull RTB
+pbs-go,parent_codes,bold_win,3,0.0072,Boldwin
+pbs-go,parent_codes,comcast,3,0.0072,comcast
+pbs-go,parent_codes,magnite,3,0.0072,Magnite (Rubicon Project)
+pbs-go,parent_codes,nexx360,3,0.0072,Nexx360
+pbs-go,parent_codes,perion,3,0.0072,perion
+pbs-go,parent_codes,showheroes,3,0.0072,ShowHeroes
+pbs-go,parent_codes,admatic,2,0.0048,AdMatic
+pbs-go,parent_codes,admixer,2,0.0048,AdMixer
+pbs-go,parent_codes,adsinteractive,2,0.0048,Ads Interactive
+pbs-java,brand_modules,bold_win,3,0.0111,Boldwin
+pbs-java,brand_modules,adkernel,2,0.0074,AdKernel
+pbs-java,brand_modules,admixer,2,0.0074,AdMixer
+pbs-java,brand_modules,adtarget,2,0.0074,Adtarget
+pbs-java,brand_modules,appnexus,2,0.0074,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,brand_modules,bematterfull,2,0.0074,Matterfull RTB
+pbs-java,brand_modules,bidscube,2,0.0074,BidsCube
+pbs-java,brand_modules,edge226,2,0.0074,Edge226
+pbs-java,brand_modules,iqzone,2,0.0074,IQzone
+pbs-java,brand_modules,kiviads,2,0.0074,Kivi
+pbs-java,brand_modules,lunamedia,2,0.0074,Lunamedia
+pbs-java,brand_modules,mgid,2,0.0074,Mgid
+pbs-java,brand_modules,sevio,2,0.0074,Sevio
+pbs-java,brand_modules,sovrn,2,0.0074,Sovrn
+pbs-java,brand_modules,triplelift,2,0.0074,TripleLift
+pbs-java,brand_codes,33across,3,0.008,33Across
+pbs-java,brand_codes,adkernel,3,0.008,AdKernel
+pbs-java,brand_codes,adtarget,3,0.008,Adtarget
+pbs-java,brand_codes,apacdex,3,0.008,Apacdex (Valueimpression)
+pbs-java,brand_codes,bold_win,3,0.008,Boldwin
+pbs-java,brand_codes,emx,3,0.008,EMX (Cadent Aperture MX)
+pbs-java,brand_codes,freewheel,3,0.008,freewheel
+pbs-java,brand_codes,showheroes,3,0.008,ShowHeroes
+pbs-java,brand_codes,yahoo,3,0.008,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,brand_codes,admatic,2,0.0053,AdMatic
+pbs-java,brand_codes,admixer,2,0.0053,AdMixer
+pbs-java,brand_codes,andbeyond,2,0.0053,AndBeyond.Media
+pbs-java,brand_codes,appnexus,2,0.0053,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,brand_codes,attekmi,2,0.0053,Attekmi (SmartHub)
+pbs-java,brand_codes,baidu,2,0.0053,MediaGo
+pbs-java,host_codes,project_limelight,17,0.0452,Limelight Digital
+pbs-java,host_codes,teqblaze,12,0.0319,TeqBlazeSalesAgent
+pbs-java,host_codes,attekmi,10,0.0266,Attekmi (SmartHub)
+pbs-java,host_codes,prebid_genericbidder,9,0.0239,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes,admatic,7,0.0186,AdMatic
+pbs-java,host_codes,adtelligent,7,0.0186,Adtelligent
+pbs-java,host_codes,adkernel,5,0.0133,AdKernel
+pbs-java,host_codes,nexx360,5,0.0133,Nexx360
+pbs-java,host_codes,adsrv,4,0.0106,Adserver.Online
+pbs-java,host_codes,adverxo,4,0.0106,Adverxo
+pbs-java,host_codes,yahoo,4,0.0106,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,host_codes,33across,3,0.008,33Across
+pbs-java,host_codes,apacdex,3,0.008,Apacdex (Valueimpression)
+pbs-java,host_codes,appnexus,3,0.008,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes,bold_win,3,0.008,Boldwin
+pbs-java,host_codes_alias_only,project_limelight,17,0.0452,Limelight Digital
+pbs-java,host_codes_alias_only,teqblaze,12,0.0319,TeqBlazeSalesAgent
+pbs-java,host_codes_alias_only,attekmi,10,0.0266,Attekmi (SmartHub)
+pbs-java,host_codes_alias_only,prebid_genericbidder,9,0.0239,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_alias_only,admatic,7,0.0186,AdMatic
+pbs-java,host_codes_alias_only,adtelligent,7,0.0186,Adtelligent
+pbs-java,host_codes_alias_only,adkernel,5,0.0133,AdKernel
+pbs-java,host_codes_alias_only,nexx360,5,0.0133,Nexx360
+pbs-java,host_codes_alias_only,adsrv,4,0.0106,Adserver.Online
+pbs-java,host_codes_alias_only,adverxo,4,0.0106,Adverxo
+pbs-java,host_codes_alias_only,yahoo,4,0.0106,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,host_codes_alias_only,33across,3,0.008,33Across
+pbs-java,host_codes_alias_only,apacdex,3,0.008,Apacdex (Valueimpression)
+pbs-java,host_codes_alias_only,appnexus,3,0.008,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_alias_only,bold_win,3,0.008,Boldwin
+pbs-java,host_codes_backdated,project_limelight,17,0.0452,Limelight Digital
+pbs-java,host_codes_backdated,teqblaze,12,0.0319,TeqBlazeSalesAgent
+pbs-java,host_codes_backdated,attekmi,10,0.0266,Attekmi (SmartHub)
+pbs-java,host_codes_backdated,prebid_genericbidder,9,0.0239,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_backdated,admatic,7,0.0186,AdMatic
+pbs-java,host_codes_backdated,adtelligent,7,0.0186,Adtelligent
+pbs-java,host_codes_backdated,adkernel,5,0.0133,AdKernel
+pbs-java,host_codes_backdated,nexx360,5,0.0133,Nexx360
+pbs-java,host_codes_backdated,adsrv,4,0.0106,Adserver.Online
+pbs-java,host_codes_backdated,adverxo,4,0.0106,Adverxo
+pbs-java,host_codes_backdated,yahoo,4,0.0106,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,host_codes_backdated,33across,3,0.008,33Across
+pbs-java,host_codes_backdated,apacdex,3,0.008,Apacdex (Valueimpression)
+pbs-java,host_codes_backdated,appnexus,3,0.008,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_backdated,bold_win,3,0.008,Boldwin
+pbs-java,host_codes_with_unowned_libraries,project_limelight,17,0.0452,Limelight Digital
+pbs-java,host_codes_with_unowned_libraries,teqblaze,12,0.0319,TeqBlazeSalesAgent
+pbs-java,host_codes_with_unowned_libraries,attekmi,10,0.0266,Attekmi (SmartHub)
+pbs-java,host_codes_with_unowned_libraries,prebid_genericbidder,9,0.0239,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_with_unowned_libraries,admatic,7,0.0186,AdMatic
+pbs-java,host_codes_with_unowned_libraries,adtelligent,7,0.0186,Adtelligent
+pbs-java,host_codes_with_unowned_libraries,adkernel,5,0.0133,AdKernel
+pbs-java,host_codes_with_unowned_libraries,nexx360,5,0.0133,Nexx360
+pbs-java,host_codes_with_unowned_libraries,adsrv,4,0.0106,Adserver.Online
+pbs-java,host_codes_with_unowned_libraries,adverxo,4,0.0106,Adverxo
+pbs-java,host_codes_with_unowned_libraries,yahoo,4,0.0106,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,host_codes_with_unowned_libraries,33across,3,0.008,33Across
+pbs-java,host_codes_with_unowned_libraries,apacdex,3,0.008,Apacdex (Valueimpression)
+pbs-java,host_codes_with_unowned_libraries,appnexus,3,0.008,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_with_unowned_libraries,bold_win,3,0.008,Boldwin
+pbs-java,parent_codes,equativ,4,0.0106,Equativ (Smart AdServer)
+pbs-java,parent_codes,33across,3,0.008,33Across
+pbs-java,parent_codes,adkernel,3,0.008,AdKernel
+pbs-java,parent_codes,adtarget,3,0.008,Adtarget
+pbs-java,parent_codes,apacdex,3,0.008,Apacdex (Valueimpression)
+pbs-java,parent_codes,bold_win,3,0.008,Boldwin
+pbs-java,parent_codes,cadent,3,0.008,cadent
+pbs-java,parent_codes,comcast,3,0.008,comcast
+pbs-java,parent_codes,perion,3,0.008,perion
+pbs-java,parent_codes,showheroes,3,0.008,ShowHeroes
+pbs-java,parent_codes,yahoo,3,0.008,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,parent_codes,admatic,2,0.0053,AdMatic
+pbs-java,parent_codes,admixer,2,0.0053,AdMixer
+pbs-java,parent_codes,andbeyond,2,0.0053,AndBeyond.Media
+pbs-java,parent_codes,attekmi,2,0.0053,Attekmi (SmartHub)
+all,brand_modules,nexx360,8,0.0072,Nexx360
+all,brand_modules,bold_win,7,0.0063,Boldwin
+all,brand_modules,adkernel,6,0.0054,AdKernel
+all,brand_modules,adtarget,6,0.0054,Adtarget
+all,brand_modules,appnexus,6,0.0054,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_modules,bidscube,6,0.0054,BidsCube
+all,brand_modules,edge226,6,0.0054,Edge226
+all,brand_modules,iqzone,6,0.0054,IQzone
+all,brand_modules,kiviads,6,0.0054,Kivi
+all,brand_modules,mgid,6,0.0054,Mgid
+all,brand_modules,admixer,5,0.0045,AdMixer
+all,brand_modules,bematterfull,5,0.0045,Matterfull RTB
+all,brand_modules,sevio,5,0.0045,Sevio
+all,brand_modules,sovrn,5,0.0045,Sovrn
+all,brand_modules,triplelift,5,0.0045,TripleLift
+all,brand_codes,nexx360,18,0.0113,Nexx360
+all,brand_codes,adkernel,10,0.0063,AdKernel
+all,brand_codes,adtarget,9,0.0056,Adtarget
+all,brand_codes,attekmi,9,0.0056,Attekmi (SmartHub)
+all,brand_codes,emx,9,0.0056,EMX (Cadent Aperture MX)
+all,brand_codes,showheroes,9,0.0056,ShowHeroes
+all,brand_codes,apacdex,8,0.005,Apacdex (Valueimpression)
+all,brand_codes,baidu,8,0.005,MediaGo
+all,brand_codes,freewheel,8,0.005,freewheel
+all,brand_codes,admixer,7,0.0044,AdMixer
+all,brand_codes,appnexus,7,0.0044,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_codes,bold_win,7,0.0044,Boldwin
+all,brand_codes,epsilon,7,0.0044,Epsilon (Conversant)
+all,brand_codes,equativ,7,0.0044,Equativ (Smart AdServer)
+all,brand_codes,grupawp,7,0.0044,grupawp
+all,host_codes,teqblaze,110,0.0689,TeqBlazeSalesAgent
+all,host_codes,project_limelight,65,0.0407,Limelight Digital
+all,host_codes,adkernel,50,0.0313,AdKernel
+all,host_codes,nexx360,43,0.0269,Nexx360
+all,host_codes,attekmi,24,0.015,Attekmi (SmartHub)
+all,host_codes,xe,24,0.015,Xeworks
+all,host_codes,admatic,23,0.0144,AdMatic
+all,host_codes,appnexus,22,0.0138,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes,vidazoo,21,0.0131,Vidazoo
+all,host_codes,adtelligent,16,0.01,Adtelligent
+all,host_codes,adsrv,15,0.0094,Adserver.Online
+all,host_codes,adverxo,14,0.0088,Adverxo
+all,host_codes,admixer,13,0.0081,AdMixer
+all,host_codes,aniview,9,0.0056,Aniview
+all,host_codes,emx,9,0.0056,EMX (Cadent Aperture MX)
+all,host_codes_alias_only,project_limelight,65,0.0407,Limelight Digital
+all,host_codes_alias_only,adkernel,50,0.0313,AdKernel
+all,host_codes_alias_only,attekmi,42,0.0263,Attekmi (SmartHub)
+all,host_codes_alias_only,nexx360,41,0.0257,Nexx360
+all,host_codes_alias_only,teqblaze,41,0.0257,TeqBlazeSalesAgent
+all,host_codes_alias_only,admatic,23,0.0144,AdMatic
+all,host_codes_alias_only,appnexus,22,0.0138,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,adtelligent,16,0.01,Adtelligent
+all,host_codes_alias_only,adsrv,15,0.0094,Adserver.Online
+all,host_codes_alias_only,adverxo,14,0.0088,Adverxo
+all,host_codes_alias_only,admixer,13,0.0081,AdMixer
+all,host_codes_alias_only,xe,13,0.0081,Xeworks
+all,host_codes_alias_only,vidazoo,12,0.0075,Vidazoo
+all,host_codes_alias_only,aniview,9,0.0056,Aniview
+all,host_codes_alias_only,emx,9,0.0056,EMX (Cadent Aperture MX)
+all,host_codes_backdated,teqblaze,110,0.0689,TeqBlazeSalesAgent
+all,host_codes_backdated,project_limelight,65,0.0407,Limelight Digital
+all,host_codes_backdated,adkernel,50,0.0313,AdKernel
+all,host_codes_backdated,nexx360,43,0.0269,Nexx360
+all,host_codes_backdated,attekmi,24,0.015,Attekmi (SmartHub)
+all,host_codes_backdated,xe,24,0.015,Xeworks
+all,host_codes_backdated,admatic,23,0.0144,AdMatic
+all,host_codes_backdated,appnexus,22,0.0138,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,vidazoo,21,0.0131,Vidazoo
+all,host_codes_backdated,adtelligent,16,0.01,Adtelligent
+all,host_codes_backdated,adsrv,15,0.0094,Adserver.Online
+all,host_codes_backdated,adverxo,14,0.0088,Adverxo
+all,host_codes_backdated,admixer,13,0.0081,AdMixer
+all,host_codes_backdated,aniview,9,0.0056,Aniview
+all,host_codes_backdated,emx,9,0.0056,EMX (Cadent Aperture MX)
+all,host_codes_with_unowned_libraries,teqblaze,110,0.0689,TeqBlazeSalesAgent
+all,host_codes_with_unowned_libraries,project_limelight,65,0.0407,Limelight Digital
+all,host_codes_with_unowned_libraries,adkernel,50,0.0313,AdKernel
+all,host_codes_with_unowned_libraries,nexx360,43,0.0269,Nexx360
+all,host_codes_with_unowned_libraries,attekmi,24,0.015,Attekmi (SmartHub)
+all,host_codes_with_unowned_libraries,xe,24,0.015,Xeworks
+all,host_codes_with_unowned_libraries,admatic,23,0.0144,AdMatic
+all,host_codes_with_unowned_libraries,appnexus,22,0.0138,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,vidazoo,21,0.0131,Vidazoo
+all,host_codes_with_unowned_libraries,adtelligent,16,0.01,Adtelligent
+all,host_codes_with_unowned_libraries,adsrv,15,0.0094,Adserver.Online
+all,host_codes_with_unowned_libraries,adverxo,14,0.0088,Adverxo
+all,host_codes_with_unowned_libraries,admixer,13,0.0081,AdMixer
+all,host_codes_with_unowned_libraries,aniview,9,0.0056,Aniview
+all,host_codes_with_unowned_libraries,emx,9,0.0056,EMX (Cadent Aperture MX)
+all,parent_codes,nexx360,18,0.0113,Nexx360
+all,parent_codes,equativ,12,0.0075,Equativ (Smart AdServer)
+all,parent_codes,adkernel,10,0.0063,AdKernel
+all,parent_codes,perion,10,0.0063,perion
+all,parent_codes,adtarget,9,0.0056,Adtarget
+all,parent_codes,attekmi,9,0.0056,Attekmi (SmartHub)
+all,parent_codes,cadent,9,0.0056,cadent
+all,parent_codes,showheroes,9,0.0056,ShowHeroes
+all,parent_codes,apacdex,8,0.005,Apacdex (Valueimpression)
+all,parent_codes,baidu,8,0.005,MediaGo
+all,parent_codes,brightcom,8,0.005,Compass
+all,parent_codes,comcast,8,0.005,comcast
+all,parent_codes,admixer,7,0.0044,AdMixer
+all,parent_codes,azerion,7,0.0044,azerion
+all,parent_codes,bold_win,7,0.0044,Boldwin

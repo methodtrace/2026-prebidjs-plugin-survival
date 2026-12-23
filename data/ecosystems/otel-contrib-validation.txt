@@ -1,0 +1,7 @@
+repo head main 18dde85a6112974339886466ca9eb9ae9c0597d7
+identities 322; live at head 268
+events add 325, delete 57, rename 12
+replay equals head tree: True (replay only [], head only [])
+re-entries 3
+non-component module keys dropped (2): receiver/scrapererror receiver/scraperhelper
+excluded keys: extension/internal

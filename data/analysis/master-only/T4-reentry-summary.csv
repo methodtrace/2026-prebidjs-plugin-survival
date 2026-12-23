@@ -1,0 +1,29 @@
+platform,group,exits,exits_before_head,reentered,share_reentered,median_days_to_reentry_among_reentered,cum_reentry_90d,cum_reentry_365d,cum_reentry_3y
+pbjs,all,330,330,159,0.482,61,0.291,0.409,0.466
+pbjs,project,284,284,153,0.539,61,0.327,0.458,0.522
+pbjs,enforcement,283,283,153,0.541,61,0.329,0.459,0.524
+pbjs,cleanup,1,1,0,0.0,,0.0,0.0,0.0
+pbjs,firm,25,25,1,0.04,1280,0.0,0.0,0.0
+pbjs,unstated,21,21,5,0.238,16,0.143,0.241,0.241
+pbjs,release 1.0,61,61,34,0.557,87.0,0.295,0.475,0.557
+pbjs,release 3.0,81,81,48,0.593,41.5,0.432,0.531,0.556
+pbjs,release 4.0,2,2,0,0.0,,0.0,0.0,0.0
+pbjs,release 5.0,143,143,71,0.497,71,0.28,0.406,0.483
+pbjs,release 7.0,4,4,1,0.25,1280,0.0,0.0,0.0
+pbjs,release 8.0,4,4,0,0.0,,0.0,0.0,0.0
+pbjs,release 9.0,9,9,1,0.111,5,0.111,0.111,0.111
+pbjs,release 10.0,9,9,1,0.111,119,0.0,0.111,0.111
+pbjs,release 11.0,3,3,0,0.0,,0.0,0.0,0.0
+pbjs,outside major releases,14,14,3,0.214,16,0.143,0.214,0.214
+pbs-go,all,20,20,3,0.15,23,0.1,0.1,0.1
+pbs-go,project,9,9,2,0.222,22.5,0.222,0.222,0.222
+pbs-go,enforcement,7,7,2,0.286,22.5,0.286,0.286,0.286
+pbs-go,cleanup,2,2,0,0.0,,0.0,0.0,0.0
+pbs-go,firm,9,9,1,0.111,1234,0.0,0.0,0.0
+pbs-go,unstated,2,2,0,0.0,,0.0,0.0,0.0
+pbs-java,all,23,23,4,0.174,196.0,0.045,0.144,0.144
+pbs-java,project,15,15,3,0.2,112,0.071,0.214,0.214
+pbs-java,enforcement,13,13,3,0.231,112,0.083,0.25,0.25
+pbs-java,cleanup,2,2,0,0.0,,0.0,0.0,0.0
+pbs-java,firm,5,5,1,0.2,1254,0.0,0.0,0.0
+pbs-java,unstated,3,3,0,0.0,,0.0,0.0,0.0

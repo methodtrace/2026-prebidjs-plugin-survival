@@ -1,0 +1,83 @@
+ecosystem,module,note
+authjs,google_client_oauth2,helper file
+authjs,index,generated provider index
+authjs,oauth,shared OAuth helper
+authjs,oauth_types,type definitions
+rudderstack,test_destination,test fixture
+airbyte,destination_jdbc,shared JDBC base
+airbyte,destination_scaffold_destination_python,scaffold template
+airbyte,source_jdbc,shared JDBC base
+airbyte,source_metadata_test_folder,test fixture
+airbyte,source_scaffold_java_jdbc,scaffold template
+airbyte,source_scaffold_source_http,scaffold template
+airbyte,source_scaffold_source_python,scaffold template
+coreboot,amd/common,vendor shared code
+coreboot,example/min86,example board
+coreboot,framework/common,vendor shared code
+coreboot,starlabs/common,vendor shared code
+u-boot,adi/common_sc594_som,"vendor shared code, not a board"
+u-boot,adi/common_sc598_som,"vendor shared code, not a board"
+u-boot,alliedtelesis/common,"vendor shared code, not a board"
+u-boot,altera/common,"vendor shared code, not a board"
+u-boot,amcc/common,"vendor shared code, not a board"
+u-boot,aristainetos/common,"vendor shared code, not a board"
+u-boot,atmel/common,"vendor shared code, not a board"
+u-boot,avionic_design/common,"vendor shared code, not a board"
+u-boot,bur/common,"vendor shared code, not a board"
+u-boot,cds/common,"vendor shared code, not a board"
+u-boot,compulab/common,"vendor shared code, not a board"
+u-boot,congatec/common,"vendor shared code, not a board"
+u-boot,cortina/common,"vendor shared code, not a board"
+u-boot,cssi/common,"vendor shared code, not a board"
+u-boot,data_modul/common,"vendor shared code, not a board"
+u-boot,dave/common,"vendor shared code, not a board"
+u-boot,davinci/common,"vendor shared code, not a board"
+u-boot,dhelectronics/common,"vendor shared code, not a board"
+u-boot,emk/common,"vendor shared code, not a board"
+u-boot,emulation/common,"vendor shared code, not a board"
+u-boot,engicam/common,"vendor shared code, not a board"
+u-boot,esd/common,"vendor shared code, not a board"
+u-boot,freescale/common,"vendor shared code, not a board"
+u-boot,gdsys/common,"vendor shared code, not a board"
+u-boot,ge/common,"vendor shared code, not a board"
+u-boot,google/common,"vendor shared code, not a board"
+u-boot,keymile/common,"vendor shared code, not a board"
+u-boot,kontron/common,"vendor shared code, not a board"
+u-boot,kup/common,"vendor shared code, not a board"
+u-boot,lacie/common,"vendor shared code, not a board"
+u-boot,marvell/common,"vendor shared code, not a board"
+u-boot,marvell/include,"vendor shared code, not a board"
+u-boot,matrix_vision/common,"vendor shared code, not a board"
+u-boot,mpl/common,"vendor shared code, not a board"
+u-boot,mscc/common,"vendor shared code, not a board"
+u-boot,netstal/common,"vendor shared code, not a board"
+u-boot,nuvoton/common,"vendor shared code, not a board"
+u-boot,nvidia/common,"vendor shared code, not a board"
+u-boot,nxp/common,"vendor shared code, not a board"
+u-boot,omap3/common,"vendor shared code, not a board"
+u-boot,phytec/common,"vendor shared code, not a board"
+u-boot,prodrive/common,"vendor shared code, not a board"
+u-boot,psyent/common,"vendor shared code, not a board"
+u-boot,renesas/common,"vendor shared code, not a board"
+u-boot,samsung/common,"vendor shared code, not a board"
+u-boot,sandburst/common,"vendor shared code, not a board"
+u-boot,seco/common,"vendor shared code, not a board"
+u-boot,siemens/common,"vendor shared code, not a board"
+u-boot,solidrun/common,"vendor shared code, not a board"
+u-boot,sophgo/common,"vendor shared code, not a board"
+u-boot,spear/common,"vendor shared code, not a board"
+u-boot,ssv/common,"vendor shared code, not a board"
+u-boot,st/common,"vendor shared code, not a board"
+u-boot,synology/common,"vendor shared code, not a board"
+u-boot,theobroma_systems/common,"vendor shared code, not a board"
+u-boot,ti/common,"vendor shared code, not a board"
+u-boot,toradex/common,"vendor shared code, not a board"
+u-boot,tq/common,"vendor shared code, not a board"
+u-boot,traverse/common,"vendor shared code, not a board"
+u-boot,variscite/common,"vendor shared code, not a board"
+u-boot,varisys/common,"vendor shared code, not a board"
+u-boot,xes/common,"vendor shared code, not a board"
+u-boot,xilinx/common,"vendor shared code, not a board"
+n8n,utils,shared helper folder
+superset,base,base engine spec class
+superset,lib,engine spec helpers

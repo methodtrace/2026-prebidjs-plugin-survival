@@ -1,0 +1,7 @@
+repo head master d90e59ab2b900efaecc496a803a6428366130238
+identities 373; live at head 360
+events add 378, delete 18, rename 12
+replay equals head tree: True (replay only [], head only [])
+re-entries 5
+non-component module keys dropped (0): 
+excluded keys: aggregators/all inputs/all outputs/all processors/all

@@ -1,0 +1,5 @@
+population,rule,removals,returned,share,followed_to_5,never_removed,in_tree,modules,first,occ,gap
+prebid.js,main,330,159,0.4818,416,151,256,730,0.518661,0.693081,0.17442
+prebid.js,a return submitted as a new adapter is a new module,330,127,0.3848,433,160,249,762,0.52742,0.666614,0.139195
+other 16,main,1625,35,0.0215,3934,3545,3555,8463,0.89553,0.898026,0.002496
+other 16,a new implementation under an old name counts as a return,1625,46,0.0283,,,,,,,

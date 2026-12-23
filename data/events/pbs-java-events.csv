@@ -1,0 +1,494 @@
+platform,adapter_id,name,event,date,commit,pr,path,prev_name,alias_of,method,note
+pbs-java,rubicon,rubicon,add,2017-09-28,ec6d6192365ba7fd8ccb254e4e55170c0df75b78,,src/main/java/org/prebid/server/bidder/rubicon,,,presence,
+pbs-java,appnexus,appnexus,add,2017-12-26,55eebc870d666e42ad3375108b3628f88061d6f8,,src/main/java/org/prebid/server/bidder/appnexus,,,presence,
+pbs-java,audiencenetwork,audiencenetwork,add,2018-01-03,b8cf8f445411ca3137b173d09dd0703f5609553f,,src/main/java/org/prebid/server/bidder/facebook,,,presence,
+pbs-java,pulsepoint,pulsepoint,add,2018-01-09,10342a430e6fd709d63ce59e582c73c3da876558,,src/main/java/org/prebid/server/bidder/pulsepoint,,,presence,
+pbs-java,indexexchange,indexexchange,add,2018-01-09,b70a00e504e29090a27067864ef79e184b9ae6ad,,src/main/java/org/prebid/server/bidder/indexexchange,,,presence,
+pbs-java,lifestreet,lifestreet,add,2018-01-11,2f6d8d57dbf0141ff27d20e0ad4bc62a62d7a98e,,src/main/java/org/prebid/server/bidder/lifestreet,,,presence,
+pbs-java,pubmatic,pubmatic,add,2018-01-17,0c892a80b7a8487a61fe0977a261aa216bcc8e76,,src/main/java/org/prebid/server/bidder/pubmatic,,,presence,
+pbs-java,conversant,conversant,add,2018-01-19,b1def952cea59b8169429eb4b581fdde7de940d9,,src/main/java/org/prebid/server/bidder/conversant,,,presence,
+pbs-java,audiencenetwork,facebook,alias_add,2018-01-29,50f0b4a43fcc45ba8dddff4f7716c441b5bf2243,,src/main/java/org/prebid/server/bidder/facebook,,audiencenetwork,config,code registration
+pbs-java,audiencenetwork,facebook,alias_delete,2018-02-09,593b763042b21aa25ff2b07ffe18088e1ff238ca,,src/main/java/org/prebid/server/bidder/facebook,,audiencenetwork,config,alias promoted to primary code
+pbs-java,audiencenetwork,facebook,rename,2018-02-09,593b763042b21aa25ff2b07ffe18088e1ff238ca,,src/main/java/org/prebid/server/bidder/facebook,audiencenetwork,,config,primary code audiencenetwork dropped; existing alias facebook becomes primary
+pbs-java,adform,adform,add,2018-03-16,bd0d95063e1a7ef9b72d60c87b0f625eaf21a1c7,,src/main/java/org/prebid/server/bidder/adform,,,presence,
+pbs-java,sovrn,sovrn,add,2018-03-21,962ce54cc2b3372fb76bf22e1fa83fe7a64fc352,,src/main/java/org/prebid/server/bidder/sovrn,,,presence,
+pbs-java,adtelligent,adtelligent,add,2018-03-27,6ef484c3b988c3976bd1f80607a96acd867def7e,,src/main/java/org/prebid/server/bidder/adtelligent,,,presence,
+pbs-java,openx,openx,add,2018-04-17,31576c92a2782b73167634fcbfe06f1cbff23399,14,src/main/java/org/prebid/server/bidder/openx,,,presence,
+pbs-java,eplanning,eplanning,add,2018-05-21,4724ea6cffa0e371696efd08bba8e584fc35851e,56,src/main/java/org/prebid/server/bidder/eplanning,,,presence,
+pbs-java,somoaudience,somoaudience,add,2018-07-24,4df3f6192d7938ccdaac04df783c46c7e8847d08,112,src/main/java/org/prebid/server/bidder/somoaudience,,,presence,
+pbs-java,brightroll,brightroll,add,2018-07-26,5f0d97c32b4682c03430c1836f590593c098fc27,113,src/main/java/org/prebid/server/bidder/brightroll,,,presence,
+pbs-java,beachfront,beachfront,add,2018-09-18,b605650900cc5b432b5cf207c9f37a4ea0c40f90,139,src/main/java/org/prebid/server/bidder/beachfront,,,presence,
+pbs-java,indexexchange,ix,rename,2018-10-29,b24002f46361f86768081cb49ea7fe40638fb5c8,170,src/main/java/org/prebid/server/bidder/ix,indexexchange,,git-M,directory index -> ix; bidder code indexexchange -> ix; indexexchange kept as alias
+pbs-java,indexexchange,indexexchange,alias_add,2018-10-29,b24002f46361f86768081cb49ea7fe40638fb5c8,170,src/main/java/org/prebid/server/bidder/ix,,indexexchange,config,former primary code kept as alias
+pbs-java,adkerneladn,adkerneladn,add,2018-10-30,091cb733eddd07843964734145d90a482cbc4e3f,176,src/main/java/org/prebid/server/bidder/adkerneladn,,,presence,
+pbs-java,rhythmone,rhythmone,add,2018-11-15,2b2032e931d0d39fc6e54b25903d4bc9513da98b,190,src/main/java/org/prebid/server/bidder/rhythmone,,,presence,
+pbs-java,appnexus,districtm,alias_add,2018-11-21,7bee7114de01514d7fb9e5a3ff838a5863b2eb29,204,src/main/java/org/prebid/server/bidder/appnexus,,appnexus,config,yaml aliasOf
+pbs-java,ttx,ttx,add,2018-12-04,00fe0711c1088d3a4d00cedbf50a8e5bd94bf309,222,src/main/java/org/prebid/server/bidder/ttx,,,presence,
+pbs-java,gumgum,gumgum,add,2018-12-17,9f4924854c95cfe9d39ec201f689cd1406a0c677,234,src/main/java/org/prebid/server/bidder/gumgum,,,presence,
+pbs-java,grid,grid,add,2018-12-17,972e9d7a5288eb6a05e896858a6b10e7f567bd8b,235,src/main/java/org/prebid/server/bidder/grid,,,presence,
+pbs-java,audiencenetwork,audiencenetwork,rename,2018-12-20,ab8616964d8dde523fff00da89de08c727901b73,240,src/main/java/org/prebid/server/bidder/facebook,facebook,,config,bidder code facebook -> audiencenetwork
+pbs-java,yieldmo,yieldmo,add,2019-01-25,b87a9bc3e05f8c3c47caa111489d41a9845d3a9c,263,src/main/java/org/prebid/server/bidder/yieldmo,,,presence,
+pbs-java,sonobi,sonobi,add,2019-02-22,98dec86fae9fe0538598f346b3ef70d423a4e70b,291,src/main/java/org/prebid/server/bidder/sonobi,,,presence,
+pbs-java,consumable,consumable,add,2019-03-04,86ad82bb68e925cc92af189b5bd5db431e1ef26c,297,src/main/java/org/prebid/server/bidder/consumable,,,presence,
+pbs-java,gamoshi,gamoshi,add,2019-03-29,2331ac4a6c8bb44bd4687a8b5b0caaa2dbc23cf3,315,src/main/java/org/prebid/server/bidder/gamoshi,,,presence,
+pbs-java,improvedigital,improvedigital,add,2019-05-08,9e1884f4916b9f41d033217ab5995cd004a46f4e,339,src/main/java/org/prebid/server/bidder/improvedigital,,,presence,
+pbs-java,rtbhouse,rtbhouse,add,2019-06-27,03b7351e898559db6428808cb75b3127345cca08,384,src/main/java/org/prebid/server/bidder/rtbhouse,,,presence,
+pbs-java,vrtcal,vrtcal,add,2019-07-04,69c9577a1a43b90d27597f2608757863ae5541f0,390,src/main/java/org/prebid/server/bidder/vrtcal,,,presence,
+pbs-java,mgid,mgid,add,2019-07-05,0c04b33f8441e5029ef8b9a059edbfd5e3fdcb7c,383,src/main/java/org/prebid/server/bidder/mgid,,,presence,
+pbs-java,unruly,unruly,add,2019-07-05,86aa3d762cc1294d5f1ed3bbccb534822e25cf25,394,src/main/java/org/prebid/server/bidder/unruly,,,presence,
+pbs-java,visx,visx,add,2019-07-05,edb25e08acc613214f1f8356a174b6be2b35dbe5,393,src/main/java/org/prebid/server/bidder/visx,,,presence,
+pbs-java,sharethrough,sharethrough,add,2019-07-09,bf80aa587c0e7a7064f6626f3365f06369babf31,392,src/main/java/org/prebid/server/bidder/sharethrough,,,presence,
+pbs-java,tappx,tappx,add,2019-07-29,3ee45ca8476e01627226183ca067c9f4fdb022e9,410,src/main/java/org/prebid/server/bidder/tappx,,,presence,
+pbs-java,emx_digital,emx_digital,add,2019-08-14,1ca5cd2d7ff2b0d1555c0caf9eba8d314b4a0307,423,src/main/java/org/prebid/server/bidder/emxdigital,,,presence,
+pbs-java,advangelists,advangelists,add,2019-08-20,2d663a8b4604f6efe1d9675aa2875a56d65b8584,429,src/main/java/org/prebid/server/bidder/advangelists,,,presence,
+pbs-java,verizonmedia,verizonmedia,add,2019-08-21,a12b7b37d65422820fa7d477ae11d0e47dace380,431,src/main/java/org/prebid/server/bidder/verizonmedia,,,presence,
+pbs-java,adkernel,adkernel,add,2019-10-17,4d8921adb68c3978b03c53729cc65a518623eeab,451,src/main/java/org/prebid/server/bidder/adkernel,,,presence,
+pbs-java,triplelift,triplelift,add,2019-10-17,a9336004d564b09b7a53f461a4766121c1495fa5,462,src/main/java/org/prebid/server/bidder/triplelift,,,presence,
+pbs-java,gamma,gamma,add,2019-10-17,62cd78bbef73ca9ff7397c636e04963c68634a27,470,src/main/java/org/prebid/server/bidder/gamma,,,presence,
+pbs-java,engagebdr,engagebdr,add,2019-10-17,c55d03f7d5ef1fca5f2249fee82d3170ff039ffc,471,src/main/java/org/prebid/server/bidder/engagebdr,,,presence,
+pbs-java,lockerdome,lockerdome,add,2019-10-17,e324c9116b6e49773e852c73e7edce172f1a932f,495,src/main/java/org/prebid/server/bidder/lockerdome,,,presence,
+pbs-java,adpone,adpone,add,2019-10-17,ac14220c0234bb2fd174979d97e0c8d88b048548,494,src/main/java/org/prebid/server/bidder/adpone,,,presence,
+pbs-java,synacormedia,synacormedia,add,2019-11-06,36a61fef07b9744f00af3fa2921c28779a719b91,506,src/main/java/org/prebid/server/bidder/synacormedia,,,presence,
+pbs-java,datablocks,datablocks,add,2020-01-15,0215cfeb7ad4434b6225423fc35109f64d834872,548,src/main/java/org/prebid/server/bidder/datablocks,,,presence,
+pbs-java,kubient,kubient,add,2020-01-15,c3f798cca707b7a0df6cee48c562232905a0b721,553,src/main/java/org/prebid/server/bidder/kubient,,,presence,
+pbs-java,triplelift_native,triplelift_native,add,2020-01-15,858a27f83c4b7b2c0ae9b90d20f2450880a3b64c,560,src/main/java/org/prebid/server/bidder/tripleliftnative,,,presence,
+pbs-java,pubnative,pubnative,add,2020-01-15,6acad88f6486f108c30cf759a72c1b5cecc12ba7,580,src/main/java/org/prebid/server/bidder/pubnative,,,presence,
+pbs-java,marsmedia,marsmedia,add,2020-01-16,d0918318e818731462b68fb8e44f61363c77ea94,587,src/main/java/org/prebid/server/bidder/marsmedia,,,presence,
+pbs-java,applogy,applogy,add,2020-01-17,0b1a33577c4e38f3a002d8113263b2e4a658ee61,583,src/main/java/org/prebid/server/bidder/applogy,,,presence,
+pbs-java,cpmstar,cpmstar,add,2020-01-24,0679ba25a0d6b96632bec15a9a8cf832536ea72e,594,src/main/java/org/prebid/server/bidder/cpmstar,,,presence,
+pbs-java,smartrtb,smartrtb,add,2020-02-05,f2d778c2f1d9b849b63b8cd3e8e4538b98b52360,596,src/main/java/org/prebid/server/bidder/smartrtb,,,presence,
+pbs-java,yieldone,yieldone,add,2020-04-22,efe162c7ab187cd6d808401859cba0ea19bae640,680,src/main/java/org/prebid/server/bidder/yieldone,,,presence,
+pbs-java,adoppler,adoppler,add,2020-06-04,c0da9333c475a34c537453dbfc861e47a89b6e7b,637,src/main/java/org/prebid/server/bidder/adoppler,,,presence,
+pbs-java,admixer,admixer,add,2020-06-24,a8624d781a69ddc9f1341d8c05240612fa85ed8a,664,src/main/java/org/prebid/server/bidder/admixer,,,presence,
+pbs-java,ucfunnel,ucfunnel,add,2020-06-24,02776e4c39cb7776b9aac89f11758d1d3038424d,673,src/main/java/org/prebid/server/bidder/ucfunnel,,,presence,
+pbs-java,zeroclickfraud,zeroclickfraud,add,2020-06-24,739584ae10b95fdad1583de50ceb58d255f70ff5,685,src/main/java/org/prebid/server/bidder/zeroclickfraud,,,presence,
+pbs-java,valueimpression,valueimpression,add,2020-06-24,5401572b203b837956a6158b008a852ac3d39b76,690,src/main/java/org/prebid/server/bidder/valueimpression,,,presence,
+pbs-java,kidoz,kidoz,add,2020-06-24,ab55663a648b31bff44589564a3cd221506c1fb6,692,src/main/java/org/prebid/server/bidder/kidoz,,,presence,
+pbs-java,nanointeractive,nanointeractive,add,2020-06-24,1a1b7140ec0f15fa89fdcaf4210a3ef9cb25964e,700,src/main/java/org/prebid/server/bidder/nanointeractive,,,presence,
+pbs-java,telaria,telaria,add,2020-07-06,fbeae4e3887c2926546fefd0a6db583368faf64f,726,src/main/java/org/prebid/server/bidder/telaria,,,presence,
+pbs-java,adgeneration,adgeneration,add,2020-07-06,a247f43d65b8818d1be1375d3ad2e1c677c64197,737,src/main/java/org/prebid/server/bidder/adgeneration,,,presence,
+pbs-java,adhese,adhese,add,2020-08-04,e132fa96d9f1a4ed55493f7012dbb58abf4bd5e9,770,src/main/java/org/prebid/server/bidder/adhese,,,presence,
+pbs-java,ttx,33across,alias_add,2020-09-04,90b98b9268ea6d0337c11efd72173a9ea7387e62,893,src/main/java/org/prebid/server/bidder/ttx,,ttx,config,yaml aliasOf
+pbs-java,aja,aja,add,2020-09-15,0a7ae4a3f889b303f1fc961b507bf7a6107048a5,729,src/main/java/org/prebid/server/bidder/aja,,,presence,
+pbs-java,ninthdecimal,ninthdecimal,add,2020-09-15,1738089ae0b4cad6573019c5d63094c9159faa20,750,src/main/java/org/prebid/server/bidder/ninthdecimal,,,presence,
+pbs-java,adocean,adocean,add,2020-09-15,8feed484eef6ba15c22ab6ab6eefdd57405ff2fd,777,src/main/java/org/prebid/server/bidder/adocean,,,presence,
+pbs-java,lunamedia,lunamedia,add,2020-09-15,1f87f33d721ca5c25cc0ec08c532cf1a04579432,805,src/main/java/org/prebid/server/bidder/lunamedia,,,presence,
+pbs-java,orbidder,orbidder,add,2020-09-15,5ec0372f2ffdbdf3e6e497e64f01e256ae96d416,807,src/main/java/org/prebid/server/bidder/orbidder,,,presence,
+pbs-java,yeahmobi,yeahmobi,add,2020-09-18,ee6b01f3c9ad8005e26c61297bf8af406e072cb7,819,src/main/java/org/prebid/server/bidder/yeahmobi,,,presence,
+pbs-java,adtarget,adtarget,add,2020-09-18,8984191b7075183780458c297011cdc759da168b,867,src/main/java/org/prebid/server/bidder/adtarget,,,presence,
+pbs-java,beintoo,beintoo,add,2020-09-22,04bcb6f5f96f6c60f30a65fd5c2fe89f5ab44d73,813,src/main/java/org/prebid/server/bidder/beintoo,,,presence,
+pbs-java,mobilefuse,mobilefuse,add,2020-09-22,a3c481601ef63dcd1ae8bdffc46f9c169747a858,822,src/main/java/org/prebid/server/bidder/mobilefuse,,,presence,
+pbs-java,yieldlab,yieldlab,add,2020-09-22,a26bc5bff025f8639f73fe7123f89dba84f8dd6a,828,src/main/java/org/prebid/server/bidder/yieldlab,,,presence,
+pbs-java,dmx,dmx,add,2020-09-23,3b810f15d985a7ae3960d34009900524a922cde7,859,src/main/java/org/prebid/server/bidder/dmx,,,presence,
+pbs-java,avocet,avocet,add,2020-10-05,5c4e4a7435f4a55a679d55228ba697b72b4a37b3,868,src/main/java/org/prebid/server/bidder/avocet,,,presence,
+pbs-java,smartadserver,smartadserver,add,2020-10-05,66f574b683e98433d8850205462eb786acdeeae7,872,src/main/java/org/prebid/server/bidder/smartadserver,,,presence,
+pbs-java,adman,adman,add,2020-10-05,ddaf5e912fdafbc47e25f3fc0f93a236fe28f6c2,879,src/main/java/org/prebid/server/bidder/adman,,,presence,
+pbs-java,logicad,logicad,add,2020-10-05,fa3733a18654600bb8e46abbd97fa97bc9b076cd,887,src/main/java/org/prebid/server/bidder/logicad,,,presence,
+pbs-java,smaato,smaato,add,2020-10-05,0f4a78d9b7b45fb65f25ffdb747334f21203a730,916,src/main/java/org/prebid/server/bidder/smaato,,,presence,
+pbs-java,inmobi,inmobi,add,2020-10-09,ba3d02731a5f3430d9cf575707f9afb5e7fc2994,935,src/main/java/org/prebid/server/bidder/inmobi,,,presence,
+pbs-java,smartyads,smartyads,add,2020-10-20,d5fbcba1dcfa044e4c6ec0963c5ac8df47b9ef3e,960,src/main/java/org/prebid/server/bidder/smartyads,,,presence,
+pbs-java,adprime,adprime,add,2020-10-23,a3aaf4c71781fb4e01af87b15863d9d406100705,924,src/main/java/org/prebid/server/bidder/adprime,,,presence,
+pbs-java,colossus,colossus,add,2020-10-23,e080426b11174bd555aec825812f4f2b4882fabb,925,src/main/java/org/prebid/server/bidder/colossus,,,presence,
+pbs-java,connectad,connectad,add,2020-10-27,fed4e9d48db9847a707b9485f0480f7722096a00,948,src/main/java/org/prebid/server/bidder/connectad,,,presence,
+pbs-java,between,between,add,2020-10-27,c411cead5183e864f9f8ac0a3e319915107737f1,940,src/main/java/org/prebid/server/bidder/between,,,presence,
+pbs-java,krushmedia,krushmedia,add,2020-10-27,f5ee0a8394363453669a8e7f3823d51ac068d2ad,958,src/main/java/org/prebid/server/bidder/krushmedia,,,presence,
+pbs-java,invibes,invibes,add,2020-11-13,9aa3f427063cb6ac5ba22dc50b96f053a666e4e1,957,src/main/java/org/prebid/server/bidder/invibes,,,presence,
+pbs-java,deepintent,deepintent,add,2020-11-18,b738d08b64bb4cf8c74b3a61c9ec196db0b6a1fa,994,src/main/java/org/prebid/server/bidder/deepintent,,,presence,
+pbs-java,acuityads,acuityads,add,2020-11-18,d31a521d903a6bf43a5c279bad1a8a9b71c5b61e,979,src/main/java/org/prebid/server/bidder/acuityads,,,presence,
+pbs-java,amx,amx,add,2020-11-18,c6c41014dd0a2627595653aba3fd7da1341d9a0e,1004,src/main/java/org/prebid/server/bidder/amx,,,presence,
+pbs-java,nobid,nobid,add,2020-11-19,d058fbd73470119802aa0736b9d5bf51935ace25,1005,src/main/java/org/prebid/server/bidder/nobid,,,presence,
+pbs-java,silvermob,silvermob,add,2020-12-02,7c32a9d1da979fcc0b88508a8031bbd7b8a798df,1034,src/main/java/org/prebid/server/bidder/silvermob,,,presence,
+pbs-java,adot,adot,add,2021-02-01,eff6062d6a482cf9806c70614e35958f0e463db4,1118,src/main/java/org/prebid/server/bidder/adot,,,presence,
+pbs-java,mobfoxpb,mobfoxpb,add,2021-02-04,1936022db85a405210694c3e88fc9fdd16ec526f,1116,src/main/java/org/prebid/server/bidder/mobfoxpb,,,presence,
+pbs-java,revcontent,revcontent,add,2021-02-04,f5ac5585d54d591a37f743eaa8eaba9a51362b77,1121,src/main/java/org/prebid/server/bidder/revcontent,,,presence,
+pbs-java,decenterads,decenterads,add,2021-04-23,d99f1c815b3ba98139b636c09bfde98e977a3f7e,1167,src/main/java/org/prebid/server/bidder/decenterads,,,presence,
+pbs-java,onetag,onetag,add,2021-04-26,800573cb3fa0a08fc6860bfb5fec5268839968dc,1181,src/main/java/org/prebid/server/bidder/onetag,,,presence,
+pbs-java,epom,epom,add,2021-04-27,156c76580acafedf86bf64a342ada5ff00259a49,1191,src/main/java/org/prebid/server/bidder/epom,,,presence,
+pbs-java,pangle,pangle,add,2021-04-27,647435757a9ef42bd0edadcc8796adeb1dc73d3d,1190,src/main/java/org/prebid/server/bidder/pangle,,,presence,
+pbs-java,jixie,jixie,add,2021-04-27,c19f4aa09c60788a02df23754c651e0353b34eef,1189,src/main/java/org/prebid/server/bidder/jixie,,,presence,
+pbs-java,unicorn,unicorn,add,2021-04-27,4247e8b8eb14a6a2ad8e00d75b5deec7fee17c6f,1201,src/main/java/org/prebid/server/bidder/unicorn,,,presence,
+pbs-java,adyoulike,adyoulike,add,2021-04-27,e2768e81af0a6df2bd9b15b6c0c68d59402c33d8,1194,src/main/java/org/prebid/server/bidder/adyoulike,,,presence,
+pbs-java,outbrain,outbrain,add,2021-04-27,3565ab6ede8cd6adf59361a7d4befb4a12076f0f,1229,src/main/java/org/prebid/server/bidder/outbrain,,,presence,
+pbs-java,adtelligent,mediafuse,alias_add,2021-04-27,414aa76e83c910e9c6903001ab1dcbc7f60f753a,1251,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,algorix,algorix,add,2021-06-01,8b1b73f3dc2878fc9f5802434dd9bdd2234ef681,1275,src/main/java/org/prebid/server/bidder/algorix,,,presence,
+pbs-java,adf,adf,add,2021-06-02,967bf3b05726703c04d180a212a82b3fa1c0b527,1288,src/main/java/org/prebid/server/bidder/adf,,,presence,
+pbs-java,adf,adf,succession,2021-06-02,967bf3b05726703c04d180a212a82b3fa1c0b527,1288,src/main/java/org/prebid/server/bidder/adf,adform,,curated,"Adform adds an OpenRTB adapter (adf, PR #1288), then removes its original adapter and keeps adform as an alias of adf (PR #1596); same case as in Go; predecessor deleted 2021-11-29"
+pbs-java,loopme,loopme,add,2021-06-03,5bf3d019d084883e8e9c05735a4afee4dcff86c1,1270,src/main/java/org/prebid/server/bidder/loopme,,,presence,
+pbs-java,criteo,criteo,add,2021-06-07,81f950d2835878d1adbf7a88fb2d4abe3e86477f,1252,src/main/java/org/prebid/server/bidder/criteo,,,presence,
+pbs-java,adtelligent,viewdoes,alias_add,2021-06-11,da80d01e2a8e43672f63dd47715530bdbda070e7,1316,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,interactiveoffers,interactiveoffers,add,2021-06-11,84e78d365a2269a012be3d8998369eb067f1505c,1306,src/main/java/org/prebid/server/bidder/interactiveoffers,,,presence,
+pbs-java,lifestreet,lifestreet,delete,2021-06-25,52e6e127acd104df694d29dfb34c5f1be8147003,1336,src/main/java/org/prebid/server/bidder/lifestreet,,,presence,
+pbs-java,bidmachine,bidmachine,add,2021-06-25,929800ca68378099635dcb4fec1e41bb4d7501bf,1328,src/main/java/org/prebid/server/bidder/bidmachine,,,presence,
+pbs-java,madvertise,madvertise,add,2021-07-07,dccc3c79a017961ff4c27ec1730c1fa168544d8d,1339,src/main/java/org/prebid/server/bidder/madvertise,,,presence,
+pbs-java,adxcg,adxcg,add,2021-07-07,0da6d396b838c2ef73d18085568466bd27e7e4bc,1342,src/main/java/org/prebid/server/bidder/adxcg,,,presence,
+pbs-java,kayzen,kayzen,add,2021-07-07,c4f05c7bc9e88b99d0f30b84793dc2d9fdabd890,1346,src/main/java/org/prebid/server/bidder/kayzen,,,presence,
+pbs-java,bidscube,bidscube,add,2021-07-07,a16963a83130f9440065b75f4a736e06c2ef2cc8,1350,src/main/java/org/prebid/server/bidder/bidscube,,,presence,
+pbs-java,bidmyadz,bidmyadz,add,2021-07-07,9929432f9160c9f51f7403632533cfe9aef2f5c5,1352,src/main/java/org/prebid/server/bidder/bidmyadz,,,presence,
+pbs-java,e_volution,e_volution,add,2021-07-08,25fb0844d2ff240421e76a4b5e8b02e212ce4bd5,1354,src/main/java/org/prebid/server/bidder/evolution,,,presence,
+pbs-java,bmtm,bmtm,add,2021-07-08,277a4d4e0ab8b7470c923a2b63660758d3a5c07b,1362,src/main/java/org/prebid/server/bidder/bmtm,,,presence,
+pbs-java,smilewanted,smilewanted,add,2021-07-08,c4dcdc24b6712e1b8ff29434947321ae2e3bd444,1357,src/main/java/org/prebid/server/bidder/smilewanted,,,presence,
+pbs-java,sa_lunamedia,sa_lunamedia,add,2021-07-12,8aa92665441832acbbb9946a44bb66d566bc36d0,1364,src/main/java/org/prebid/server/bidder/salunamedia,,,presence,
+pbs-java,axonix,axonix,add,2021-07-19,d791566f9b446a40799936e7a3e1f72d68d49662,1376,src/main/java/org/prebid/server/bidder/axonix,,,presence,
+pbs-java,medianet,medianet,add,2021-08-04,3157843d2bd2753e93e57a4170d82053fc21ffff,1378,src/main/java/org/prebid/server/bidder/medianet,,,presence,
+pbs-java,verizonmedia,yahoossp,rename,2021-09-16,8eb748cad5301e19c013b9c77b5e13f59e8c2db3,1439,src/main/java/org/prebid/server/bidder/yahoossp,verizonmedia,,git-M,directory verizonmedia -> yahoossp; bidder code verizonmedia -> yahoossp; verizonmedia kept as alias
+pbs-java,verizonmedia,verizonmedia,alias_add,2021-09-16,8eb748cad5301e19c013b9c77b5e13f59e8c2db3,1439,src/main/java/org/prebid/server/bidder/yahoossp,,verizonmedia,config,former primary code kept as alias
+pbs-java,verizonmedia,yssp,alias_add,2021-09-16,8eb748cad5301e19c013b9c77b5e13f59e8c2db3,1439,src/main/java/org/prebid/server/bidder/yahoossp,,verizonmedia,config,yaml aliasOf
+pbs-java,indexexchange,indexexchange,alias_delete,2021-09-17,8235726878c695c8ec0d8280a088a78a0eb66042,1390,src/main/java/org/prebid/server/bidder/ix,,indexexchange,config,
+pbs-java,generic,generic,add,2021-09-20,4a4e071f02b6cfd8090ace6ef3100deaa7110485,1391,src/main/java/org/prebid/server/bidder/generic,,,presence,
+pbs-java,operaads,operaads,add,2021-09-24,1bc760e0d0d29ec95f7141b99aab8853b332bfb9,1393,src/main/java/org/prebid/server/bidder/operaads,,,presence,
+pbs-java,adview,adview,add,2021-09-24,b088aaef8e832f8049722a2890b107cc6c764325,1471,src/main/java/org/prebid/server/bidder/adview,,,presence,
+pbs-java,adagio,adagio,add,2021-09-27,d7670e49c596b587ba886e6bcc2debb1bc858ed1,1428,src/main/java/org/prebid/server/bidder/adagio,,,presence,
+pbs-java,smarthub,smarthub,add,2021-09-27,cba63ac4c6ed9e0c8e177f963a926ceecd87543a,1442,src/main/java/org/prebid/server/bidder/smarthub,,,presence,
+pbs-java,openweb,openweb,add,2021-09-27,b6daf4f5919f134fc5a33205c9ff81d32ee42b7b,1487,src/main/java/org/prebid/server/bidder/openweb,,,presence,
+pbs-java,aceex,aceex,add,2021-09-27,398dfa1e67373b326b2438d828c2aee90705e573,1477,src/main/java/org/prebid/server/bidder/aceex,,,presence,
+pbs-java,iqzone,iqzone,add,2021-09-27,25ac2571b1fad687be9847a6dedae9a7eaae3d0e,1479,src/main/java/org/prebid/server/bidder/iqzone,,,presence,
+pbs-java,adtelligent,viewdoes,alias_delete,2021-11-23,0bc7d5c47682558c6c460a8399706a4e1c702eb3,1586,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,
+pbs-java,adtelligent,viewdeos,alias_add,2021-11-23,0bc7d5c47682558c6c460a8399706a4e1c702eb3,1586,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,adtelligent,streamkey,alias_add,2021-11-23,c603ecc6c3356086d5e5389b2208e14c4471f3fe,1587,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,adform,adform,delete,2021-11-29,6ce3678a6aa050ceacae477a04ca5aae7042461a,1596,src/main/java/org/prebid/server/bidder/adform,,adf,presence,"absorbed: code removed, bidder code adform continues as alias of adf"
+pbs-java,adf,adform,alias_add,2021-11-29,6ce3678a6aa050ceacae477a04ca5aae7042461a,1596,src/main/java/org/prebid/server/bidder/adf,,adf,config,yaml aliasOf
+pbs-java,impactify,impactify,add,2021-11-29,4d87933fa64d1367ef540c4e0e05405e5480ffe2,1553,src/main/java/org/prebid/server/bidder/impactify,,,presence,
+pbs-java,nextmillenium,nextmillenium,add,2021-12-02,2a3d0c9b314c7dd5504a1b559c5940c0a8f6b934,1572,src/main/java/org/prebid/server/bidder/nextmillenium,,,presence,
+pbs-java,richaudience,richaudience,add,2021-12-03,04c65f2435cbcbce796bc695cf05b038b5007804,1584,src/main/java/org/prebid/server/bidder/richaudience,,,presence,
+pbs-java,pubmatic,groupm,alias_add,2022-01-11,f9c6e0c9ab12650ed376752056e2a15dd393c599,1640,src/main/java/org/prebid/server/bidder/pubmatic,,pubmatic,config,yaml aliasOf
+pbs-java,bizzclick,bizzclick,add,2022-01-21,e59986704cab2889132405d06389f302e6320dab,1673,src/main/java/org/prebid/server/bidder/bizzclick,,,presence,
+pbs-java,adnuntius,adnuntius,add,2022-01-25,86388b076c10e0163b4b5721807631ba03e85907,1615,src/main/java/org/prebid/server/bidder/adnuntius,,,presence,
+pbs-java,compass,compass,add,2022-01-25,04764b3851d9ae6c814730d83b054ed96d0603e9,1675,src/main/java/org/prebid/server/bidder/compass,,,presence,
+pbs-java,adagio,adagio,delete,2022-02-01,0257e8cd5c05a9f53c208b9c642e8c443213d813,1706,src/main/java/org/prebid/server/bidder/adagio,,,presence,
+pbs-java,videobyte,videobyte,add,2022-02-09,f465089393ff66ac8ea77bdbdcb8e46741d47808,1610,src/main/java/org/prebid/server/bidder/videobyte,,,presence,
+pbs-java,coinzilla,coinzilla,add,2022-02-09,d58c75af652ca6cf6161edff42611e00e5d67003,1711,src/main/java/org/prebid/server/bidder/coinzilla,,,presence,
+pbs-java,vidoomy,vidoomy,add,2022-02-11,d92dc5b86cfe06dbbdede297853082d8d416194e,1717,src/main/java/org/prebid/server/bidder/vidoomy,,,presence,
+pbs-java,ttx,thirtythreeacross,rename,2022-02-11,8b6cec0fed7521fa6e5bc417e0af3c509a94f257,1656,src/main/java/org/prebid/server/bidder/thirtythreeacross,ttx,,git-M,directory ttx -> thirtythreeacross; bidder code ttx -> thirtythreeacross
+pbs-java,ttx,ttx,alias_add,2022-02-16,6e7c9eea60607c6c5a398614483490c991ac4af0,1738,src/main/java/org/prebid/server/bidder/thirtythreeacross,,ttx,config,yaml aliasOf
+pbs-java,valueimpression,apacdex,rename,2022-02-21,f43125f69c329d0c83600a1ca32563cf3ef2a983,1685,src/main/java/org/prebid/server/bidder/apacdex,valueimpression,,config,"directory valueimpression -> apacdex; bidder code valueimpression -> apacdex; valueimpression kept as alias; code replaced in the same commit, below the git -M threshold"
+pbs-java,valueimpression,valueimpression,alias_add,2022-02-21,f43125f69c329d0c83600a1ca32563cf3ef2a983,1685,src/main/java/org/prebid/server/bidder/apacdex,,valueimpression,config,former primary code kept as alias
+pbs-java,valueimpression,quantumdex,alias_add,2022-02-21,f43125f69c329d0c83600a1ca32563cf3ef2a983,1685,src/main/java/org/prebid/server/bidder/apacdex,,valueimpression,config,yaml aliasOf
+pbs-java,somoaudience,somoaudience,delete,2022-02-21,b377d13b4a1eef078751e2f27469a67cd8f01776,1750,src/main/java/org/prebid/server/bidder/somoaudience,,,presence,
+pbs-java,adtelligent,janet,alias_add,2022-03-14,9fc7d08c85f16e4ea151ac2a44a1d6d557edebb7,1759,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,colossus,colossusssp,alias_add,2022-04-28,0c937bdb6abb4ea27bb72c56ab556c28a0cd4819,1824,src/main/java/org/prebid/server/bidder/colossus,,colossus,config,yaml aliasOf
+pbs-java,adtelligent,pgam,alias_add,2022-05-03,7cc41e4bbb1bf5324d37fb2d3e2c8f74b23fa248,1807,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,generic,aax,alias_add,2022-05-05,89f47da0c0eb565ac450f8ca5b9db835fb42f2de,1819,src/main/java/org/prebid/server/bidder/generic,,generic,config,code registration
+pbs-java,alkimi,alkimi,add,2022-05-16,30bdabdbd0282fec0ada189e861b8f81cc012190,1841,src/main/java/org/prebid/server/bidder/alkimi,,,presence,
+pbs-java,stroeercore,stroeercore,add,2022-05-23,51333afc3d5eee0942ca2b58531ea348eb330871,1870,src/main/java/org/prebid/server/bidder/stroeercore,,,presence,
+pbs-java,generic,adelement,alias_add,2022-06-15,5f45612ffceb2a09144214edb79b911ecf80f087,1905,src/main/java/org/prebid/server/bidder/generic,,generic,config,code registration
+pbs-java,kargo,kargo,add,2022-07-07,bc8f6b7876baed1ab9fb3b4bb2c5bd69cea6bae3,1933,src/main/java/org/prebid/server/bidder/kargo,,,presence,
+pbs-java,bliink,bliink,add,2022-07-08,29a2229a61b9faabe33880738be28b14175e7180,1938,src/main/java/org/prebid/server/bidder/bliink,,,presence,
+pbs-java,generic,automatad,alias_add,2022-07-19,6dae34b646191dba8c6652811c840da4a6c9b848,1946,src/main/java/org/prebid/server/bidder/generic,,generic,config,code registration
+pbs-java,generic,aax,alias_delete,2022-07-19,7cb183aa30a979ceca34053a826088dd3b291a89,1937,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to aax
+pbs-java,aax,aax,add,2022-07-19,7cb183aa30a979ceca34053a826088dd3b291a89,1937,src/main/java/org/prebid/server/bidder/aax,,,presence,
+pbs-java,nextmillenium,nextmillennium,rename,2022-07-19,4e640613c9e1f2cc4304a8333237e3a2d65fc87d,1960,src/main/java/org/prebid/server/bidder/nextmillennium,nextmillenium,,git-M,directory nextmillenium -> nextmillennium; bidder code nextmillenium -> nextmillennium
+pbs-java,adtelligent,oftmedia,alias_add,2022-09-08,a30a9e1cf6ec65f5cb459e0782cd8c59d16b1041,2016,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,trafficgate,trafficgate,add,2022-09-26,14378b0083c89753e3a0f2841dceaa1afcc1c204,2026,src/main/java/org/prebid/server/bidder/trafficgate,,,presence,
+pbs-java,dianomi,dianomi,add,2022-09-26,8c20bc66cf6d9e118f347ebc6e64966cfde8dca6,2024,src/main/java/org/prebid/server/bidder/dianomi,,,presence,
+pbs-java,andbeyondmedia,andbeyondmedia,add,2022-10-04,d897c40eb5b88a499fab87b0d3baacb5c8586e20,2041,src/main/java/org/prebid/server/bidder/andbeyondmedia,,,presence,
+pbs-java,boldwin,boldwin,add,2022-10-13,e97a30abf25a8206bb5c4617a2b9460fb7e37a33,2036,src/main/java/org/prebid/server/bidder/boldwin,,,presence,
+pbs-java,resetdigital,resetdigital,add,2022-10-25,9bd7295b29af423557df2f0d54922e72c4d3050e,2060,src/main/java/org/prebid/server/bidder/resetdigital,,,presence,
+pbs-java,undertone,undertone,add,2023-01-06,4778ca326342d3fb3b5373776fd5bc6c55f767e8,2106,src/main/java/org/prebid/server/bidder/undertone,,,presence,
+pbs-java,generic,genericalias,alias_add,2023-01-30,6b20ae8346751aff9a3e52730d1c33afea260a0b,2132,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,appush,appush,add,2023-02-09,4d22706c79d3c07b508f95fb8c71562ec01c55c5,2142,src/main/java/org/prebid/server/bidder/appush,,,presence,
+pbs-java,ccx,ccx,add,2023-02-16,5eb7fe15b9e461a8c1ea50e266ba70ed0091dbd3,2166,src/main/java/org/prebid/server/bidder/ccx,,,presence,
+pbs-java,logan,logan,add,2023-02-17,3b67283a0279250c22e61375f361ff26d5234ba2,2155,src/main/java/org/prebid/server/bidder/logan,,,presence,
+pbs-java,videoheroes,videoheroes,add,2023-02-17,1f5ca5f08f5645a958acd33572086fcc4d05d3fe,2177,src/main/java/org/prebid/server/bidder/videoheroes,,,presence,
+pbs-java,kiviads,kiviads,add,2023-02-20,2d8bbbb6600c75e57909dbb205b360790dee67a6,2156,src/main/java/org/prebid/server/bidder/kiviads,,,presence,
+pbs-java,sspbc,sspbc,add,2023-03-01,e1bbadb2dea4faf42a7916a91d398a63a66a9741,2185,src/main/java/org/prebid/server/bidder/sspbc,,,presence,
+pbs-java,adrino,adrino,add,2023-03-01,be8cd30dfeff5977c27ebcb5a262e823122fef78,2187,src/main/java/org/prebid/server/bidder/adrino,,,presence,
+pbs-java,bidstack,bidstack,add,2023-03-07,9a54e574669423fa61a839a7212c8dac5f9f90a9,2198,src/main/java/org/prebid/server/bidder/bidstack,,,presence,
+pbs-java,brave,brave,add,2023-03-07,44abbe33370ff90412eff33050627375ffb3c362,2186,src/main/java/org/prebid/server/bidder/brave,,,presence,
+pbs-java,definemedia,definemedia,add,2023-03-15,ce66cfd7ddd4a24dac34fc0ef8392b01f00d0c36,2220,src/main/java/org/prebid/server/bidder/definemedia,,,presence,
+pbs-java,limelightdigital,limelightdigital,add,2023-03-15,34f424ba5290cf6c1dc53eaa4e5c82bcfb79768a,2228,src/main/java/org/prebid/server/bidder/limelightdigital,,,presence,
+pbs-java,limelightdigital,iionads,alias_add,2023-03-15,34f424ba5290cf6c1dc53eaa4e5c82bcfb79768a,2228,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,visiblemeasures,visiblemeasures,add,2023-03-16,2f65e2132a6f7a7495d6599b54af843bfaf65a99,2222,src/main/java/org/prebid/server/bidder/visiblemeasures,,,presence,
+pbs-java,adtrgtme,adtrgtme,add,2023-03-23,7741ee304b95af0fe1417904ac2b9ba90e89efcc,2209,src/main/java/org/prebid/server/bidder/adtrgtme,,,presence,
+pbs-java,generic,cwire,alias_add,2023-03-23,944e199a5b9241652b5b618139ed70d707d4754c,2223,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,intertech,intertech,add,2023-03-23,c490b5d58de2f3a93042ec4e49ec756c15b61bc1,2217,src/main/java/org/prebid/server/bidder/intertech,,,presence,
+pbs-java,generic,blue,alias_add,2023-03-31,5a5371decc1110fee1bb4d5eb00c7f46488cac24,2243,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,freewheelssp,freewheelssp,add,2023-03-31,2868203ec0e020097c4992ddcdac6e49b6eff243,2251,src/main/java/org/prebid/server/bidder/freewheelssp,,,presence,
+pbs-java,taboola,taboola,add,2023-04-04,79d1fb9cecc05ac7c6e859621da45dd9c13c9e3e,2208,src/main/java/org/prebid/server/bidder/taboola,,,presence,
+pbs-java,infytv,infytv,add,2023-04-07,2998976d4ed5f7808127474718b7e7d04d753d66,2252,src/main/java/org/prebid/server/bidder/infytv,,,presence,
+pbs-java,seedingalliance,seedingalliance,add,2023-04-10,367a521844508f28c037ead61c80f43c01d232c0,2235,src/main/java/org/prebid/server/bidder/seedingAlliance,,,presence,
+pbs-java,seedingalliance,suntcontent,alias_add,2023-04-10,367a521844508f28c037ead61c80f43c01d232c0,2235,src/main/java/org/prebid/server/bidder/seedingAlliance,,seedingalliance,config,code registration
+pbs-java,zeta_global_ssp,zeta_global_ssp,add,2023-04-10,cd55b98e03d375ef89c4d0a484d71e487d53c391,2267,src/main/java/org/prebid/server/bidder/zeta_global_ssp,,,presence,
+pbs-java,globalsun,globalsun,add,2023-04-10,59c1511e74c688817a820303106af740dd71e51c,2237,src/main/java/org/prebid/server/bidder/globalsun,,,presence,
+pbs-java,adtelligent,oftmedia,alias_delete,2023-04-11,fee578f25841cdab46c25d784ca1b79078d7a0b7,2273,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,
+pbs-java,limelightdigital,evtech,alias_add,2023-04-11,9676017381c6ea930b27245b85eacce6df9257ca,2265,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,yandex,yandex,add,2023-04-12,081c7072713c59e87bf9afb1f3db79ba938ab346,1801,src/main/java/org/prebid/server/bidder/yandex,,,presence,
+pbs-java,pwbid,pwbid,add,2023-04-13,4ee8b65992398d495a695646e99ae218496aec4c,2278,src/main/java/org/prebid/server/bidder/pwbid,,,presence,
+pbs-java,generic,adsinteractive,alias_add,2023-04-25,2410fae3c746db0664331987ed8ebef85d8b3954,2303,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,limelightdigital,adsyield,alias_add,2023-05-15,ab97ad517978a5efa3fd88d0d6f837e63895c960,2345,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,axis,axis,add,2023-05-15,581e2545f710a93e2b38ead0b75ce098b967984a,2350,src/main/java/org/prebid/server/bidder/axis,,,presence,
+pbs-java,frvradn,frvradn,add,2023-05-17,cef90c01490958f778d93bc5676270c1e809c803,2357,src/main/java/org/prebid/server/bidder/frvradn,,,presence,
+pbs-java,emtv,emtv,add,2023-05-23,04788a004fe7cb915676464bbd2b7c9ad5c45910,2374,src/main/java/org/prebid/server/bidder/emtv,,,presence,
+pbs-java,adtelligent,copper6,alias_add,2023-05-23,0714acf0d55ddabac2835b8d7ed82add52413573,2380,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,flipp,flipp,add,2023-06-06,794dab7079eaaf7abfe9468aab4f04fbffcacec2,2385,src/main/java/org/prebid/server/bidder/flipp,,,presence,
+pbs-java,xeworks,xeworks,add,2023-06-09,86a906ae23745416d5038f3ce9407f3a95dd8844,2396,src/main/java/org/prebid/server/bidder/xeworks,,,presence,
+pbs-java,verizonmedia,verizonmedia,alias_delete,2023-06-12,23d0b80f2625fb65f3f2d9412a49cdfe6495731b,2412,src/main/java/org/prebid/server/bidder/yahoossp,,verizonmedia,config,parent module removed
+pbs-java,verizonmedia,yahooadvertising,rename,2023-06-12,23d0b80f2625fb65f3f2d9412a49cdfe6495731b,2412,src/main/java/org/prebid/server/bidder/yahooadvertising,yahoossp,,git-M,directory yahoossp -> yahooadvertising; bidder code yahoossp -> yahooadvertising; yahoossp kept as alias
+pbs-java,verizonmedia,yahoossp,alias_add,2023-06-12,23d0b80f2625fb65f3f2d9412a49cdfe6495731b,2412,src/main/java/org/prebid/server/bidder/yahooadvertising,,verizonmedia,config,former primary code kept as alias
+pbs-java,motorik,motorik,add,2023-06-26,f23176f8e5d33df2a5ab73fcf767fb5513884c76,2449,src/main/java/org/prebid/server/bidder/motorik,,,presence,
+pbs-java,mgidx,mgidx,add,2023-06-27,9103d387cc92d27565693442fa1cb2076c784c3b,2457,src/main/java/org/prebid/server/bidder/mgidx,,,presence,
+pbs-java,rise,rise,add,2023-06-27,4b0aa71570c40493ec8909fe9a9256de60b37eb4,2455,src/main/java/org/prebid/server/bidder/rise,,,presence,
+pbs-java,preciso,preciso,add,2023-07-04,e28c7b3217f37bc223d143692b77a088d0017d9d,2433,src/main/java/org/prebid/server/bidder/preciso,,,presence,
+pbs-java,brightroll,brightroll,delete,2023-07-04,128cc0f5ac4f9a6a97c91075ee1cd0c38e450b3e,2474,src/main/java/org/prebid/server/bidder/brightroll,,,presence,
+pbs-java,synacormedia,imds,rename,2023-07-11,96d8ba5d738c967f3e029b0496864022a6f9900d,2371,src/main/java/org/prebid/server/bidder/imds,synacormedia,,git-M,directory synacormedia -> imds; bidder code synacormedia -> imds; synacormedia kept as alias
+pbs-java,synacormedia,synacormedia,alias_add,2023-07-11,96d8ba5d738c967f3e029b0496864022a6f9900d,2371,src/main/java/org/prebid/server/bidder/imds,,synacormedia,config,former primary code kept as alias
+pbs-java,bluesea,bluesea,add,2023-07-12,185953727d360361ec2a60d0e7f4e2f944a82034,2493,src/main/java/org/prebid/server/bidder/bluesea,,,presence,
+pbs-java,aidem,aidem,add,2023-07-13,fa932f3fafbe58548f1eada4fe280f09fed65784,2496,src/main/java/org/prebid/server/bidder/aidem,,,presence,
+pbs-java,verizonmedia,yahooads,rename,2023-08-11,0237d5f209b571ca022f569278293f98aeb66b51,2460,src/main/java/org/prebid/server/bidder/yahooads,yahooadvertising,,git-M,directory yahooadvertising -> yahooads; bidder code yahooadvertising -> yahooads; yahooadvertising kept as alias
+pbs-java,verizonmedia,yahooadvertising,alias_add,2023-08-11,0237d5f209b571ca022f569278293f98aeb66b51,2460,src/main/java/org/prebid/server/bidder/yahooads,,verizonmedia,config,former primary code kept as alias
+pbs-java,gothamads,gothamads,add,2023-08-18,953dc029a560ae27d256400df0d8f930421fb0cf,2536,src/main/java/org/prebid/server/bidder/gotthamads,,,presence,
+pbs-java,vox,vox,add,2023-08-21,226607228e0e2dea0c08f1832518d066c9052bfc,2539,src/main/java/org/prebid/server/bidder/vox,,,presence,
+pbs-java,screencore,screencore,add,2023-08-21,a302022acd35383c1ceacbad59455b0cac4c0cc3,2549,src/main/java/org/prebid/server/bidder/screencore,,,presence,
+pbs-java,silverpush,silverpush,add,2023-09-11,3c8087466252f97432973f3320a036cedaff9054,2615,src/main/java/org/prebid/server/bidder/silverpush,,,presence,
+pbs-java,rhythmone,rhythmone,delete,2023-09-26,76d3923bffe16ad4b3ccdedc25104f31f7620237,2647,src/main/java/org/prebid/server/bidder/rhythmone,,,presence,
+pbs-java,engagebdr,engagebdr,delete,2023-09-26,de5a8aaa98dc31a443a46b25b8b2633b3c7c1d71,2648,src/main/java/org/prebid/server/bidder/engagebdr,,,presence,
+pbs-java,applogy,applogy,delete,2023-09-26,2d23400a1da42241d863d7f14c3641f7e0af75a4,2653,src/main/java/org/prebid/server/bidder/applogy,,,presence,
+pbs-java,andbeyondmedia,beyondmedia,rename,2023-09-28,c8fd8d9840e44eeadf2920cd1f57a4abd9040ba7,2656,src/main/java/org/prebid/server/bidder/beyondmedia,andbeyondmedia,,git-M,directory andbeyondmedia -> beyondmedia; bidder code andbeyondmedia -> beyondmedia; andbeyondmedia kept as alias
+pbs-java,andbeyondmedia,andbeyondmedia,alias_add,2023-09-28,c8fd8d9840e44eeadf2920cd1f57a4abd9040ba7,2656,src/main/java/org/prebid/server/bidder/beyondmedia,,andbeyondmedia,config,former primary code kept as alias
+pbs-java,ninthdecimal,ninthdecimal,delete,2023-09-29,de82abfc27e76d0f1ce466650ebf5ac459aba288,2664,src/main/java/org/prebid/server/bidder/ninthdecimal,,,presence,
+pbs-java,yeahmobi,yeahmobi,delete,2023-09-29,6434566bd8ff3ef65780ed9a46d2102e07dfecb1,2665,src/main/java/org/prebid/server/bidder/yeahmobi,,,presence,
+pbs-java,nanointeractive,nanointeractive,delete,2023-09-29,9c151c06d94c578ea7335e660d159e039716918a,2663,src/main/java/org/prebid/server/bidder/nanointeractive,,,presence,
+pbs-java,kubient,kubient,delete,2023-09-29,28415f7d2dbfd2367b26e9a467efe0fe20120076,2662,src/main/java/org/prebid/server/bidder/kubient,,,presence,
+pbs-java,definemedia,definemedia,delete,2023-09-29,043c52990f0554888bd8b2eafec98afea7ae4af9,2661,src/main/java/org/prebid/server/bidder/definemedia,,,presence,
+pbs-java,mabidder,mabidder,add,2023-10-16,9719abc2f8e54dd7708f9ce6129454cab9dea408,2673,src/main/java/org/prebid/server/bidder/mabidder,,,presence,
+pbs-java,pubmatic,groupm,alias_delete,2023-10-18,dfae86c6332e965045f6a08e0364eba7cd991cd8,2705,src/main/java/org/prebid/server/bidder/pubmatic,,pubmatic,config,
+pbs-java,dxkulture,dxkulture,add,2023-10-23,7a031c02c9a8a373ed4b01bd2fbfd97737683efb,2721,src/main/java/org/prebid/server/bidder/dxkulture,,,presence,
+pbs-java,limelightdigital,greedygame,alias_add,2023-10-26,be1aba444e2bacce1f79c77903dcddc493a840d7,2711,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,smartx,smartx,add,2023-10-26,e0b8ab32f8ab3fb0c0c700330d6c741a8b8f55ed,2722,src/main/java/org/prebid/server/bidder/smartx,,,presence,
+pbs-java,iqx,iqx,add,2023-10-26,5653efc8226e8c417643d9d6e77031d7dea02dcf,2726,src/main/java/org/prebid/server/bidder/iqx,,,presence,
+pbs-java,edge226,edge226,add,2023-10-27,a6f9362a3624d1dc2a8a06f7c441110c28ce66c8,2727,src/main/java/org/prebid/server/bidder/edge226,,,presence,
+pbs-java,limelightdigital,appstock,alias_add,2023-10-30,dc7a0a97750f0302131fd2a0f9d8bc6b30236f4d,2731,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,yeahmobi,yeahmobi,add,2023-10-30,bb1f26746fd1ddd9096dff9983d932702fbce875,2723,src/main/java/org/prebid/server/bidder/yeahmobi,,,presence,re-entry; last exit 2023-09-29
+pbs-java,pgamssp,pgamssp,add,2023-10-30,11c143e680530f5065a31eb5201a75cfafadcc2e,2690,src/main/java/org/prebid/server/bidder/pgamssp,,,presence,
+pbs-java,teads,teads,add,2023-11-07,13dcee6797a8bf4c914c7a60f81b6e41843a2bec,2738,src/main/java/org/prebid/server/bidder/teads,,,presence,
+pbs-java,huaweiads,huaweiads,add,2023-11-07,d2dc5fdd19ead981f9ab114dea33ae6b49bb020c,2609,src/main/java/org/prebid/server/bidder/huaweiads,,,presence,
+pbs-java,rubicon,magnite,alias_add,2023-11-26,4fa6ea578814353eef5125bdc754db37ecdd2a1e,2784,src/main/java/org/prebid/server/bidder/rubicon,,rubicon,config,yaml aliasOf
+pbs-java,rubicon,magnite,alias_delete,2023-11-27,4d05ce8e4e9cde964ae141fa3b5464e4634bd2a4,2784,src/main/java/org/prebid/server/bidder/rubicon,,rubicon,config,
+pbs-java,liftoff,liftoff,add,2023-11-30,24b22a265dedbb05f8be0bde7f88c82f20029c5a,2760,src/main/java/org/prebid/server/bidder/liftoff,,,presence,
+pbs-java,conversant,epsilon,rename,2023-12-06,eeac9c94aa79d95d974389b047151c2f7f7af58d,2654,src/main/java/org/prebid/server/bidder/epsilon,conversant,,git-M,directory conversant -> epsilon; bidder code conversant -> epsilon; conversant kept as alias
+pbs-java,conversant,conversant,alias_add,2023-12-06,eeac9c94aa79d95d974389b047151c2f7f7af58d,2654,src/main/java/org/prebid/server/bidder/epsilon,,conversant,config,former primary code kept as alias
+pbs-java,appnexus,districtm,alias_delete,2023-12-06,5108de36ce0d8a51605ad9281e133f4956448105,2797,src/main/java/org/prebid/server/bidder/appnexus,,appnexus,config,
+pbs-java,adtelligent,mediafuse,alias_delete,2023-12-06,5108de36ce0d8a51605ad9281e133f4956448105,2797,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,moved to appnexus
+pbs-java,appnexus,mediafuse,alias_add,2023-12-06,5108de36ce0d8a51605ad9281e133f4956448105,2797,src/main/java/org/prebid/server/bidder/appnexus,,appnexus,config,yaml aliasOf
+pbs-java,generic,nativo,alias_add,2023-12-11,bcef4bcfbecdbdabdf76af01b5626bad0d4d3a4d,2827,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,rubicon,magnite,alias_add,2023-12-18,9ad5d0f2b86284f181d3b73c4fc6ac75e92d726f,2839,src/main/java/org/prebid/server/bidder/rubicon,,rubicon,config,yaml aliasOf
+pbs-java,adtelligent,indicue,alias_add,2023-12-27,c274410495c4d035139f9f74d27aa14a55a6fea1,2866,src/main/java/org/prebid/server/bidder/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-java,tpmn,tpmn,add,2023-12-29,e240a9bf20013540ac77e511b4fa796d7ecdb4d3,2869,src/main/java/org/prebid/server/bidder/tpmn,,,presence,
+pbs-java,limelightdigital,xtrmqb,alias_add,2024-01-02,5fa273f5846c8baba7329957494c859cc8b5c6f6,2870,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,limelightdigital,embimedia,alias_add,2024-01-08,8095edadea67f0a3a07ddbc34a37003f0f290377,2885,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,oms,oms,add,2024-01-10,5f4ddb86339ca132375e29e6d5112ed5b3def1fd,2888,src/main/java/org/prebid/server/bidder/oms,,,presence,
+pbs-java,sovrnxsp,sovrnxsp,add,2024-01-18,77b5b3cdf2162e4ed486c17a40169607e28a9814,2909,src/main/java/org/prebid/server/bidder/sovrnxsp,,,presence,
+pbs-java,lmkiviads,lmkiviads,add,2024-01-18,5358485e6dde5edf24f9f9d577b65ef7fe4e149a,2897,src/main/java/org/prebid/server/bidder/lmkiviads,,,presence,
+pbs-java,emx_digital,cadent_aperture_mx,alias_add,2024-01-23,962ca5820c163e38aa192c971b7eedcca2eb59a3,2896,src/main/java/org/prebid/server/bidder/emxdigital,,emx_digital,config,yaml aliasOf
+pbs-java,bematterfull,bematterfull,add,2024-01-24,d96897133c306a51bb05d2b4aa4ebfefa9f1635f,2902,src/main/java/org/prebid/server/bidder/bematterfull,,,presence,
+pbs-java,seedingalliance,finative,alias_add,2024-01-24,4b9c766dc6813c92176533fe4a7893be14dd0c5b,2895,src/main/java/org/prebid/server/bidder/seedingAlliance,,seedingalliance,config,yaml aliasOf
+pbs-java,lemmadigital,lemmadigital,add,2024-01-24,4061fe4039c262cbf2ea6dac6612b3effae1d094,2903,src/main/java/org/prebid/server/bidder/lemmadigital,,,presence,
+pbs-java,relevantdigital,relevantdigital,add,2024-01-29,f0489f6262946cb6973f52c36ac58651028da09d,2915,src/main/java/org/prebid/server/bidder/relevantdigital,,,presence,
+pbs-java,generic,adelement,alias_delete,2024-02-04,89f6cd47564f3efaeda084cb805d06e9ba607b6d,2949,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to adelement
+pbs-java,adelement,adelement,add,2024-02-04,89f6cd47564f3efaeda084cb805d06e9ba607b6d,2949,src/main/java/org/prebid/server/bidder/adelement,,,presence,
+pbs-java,yearxero,yearxero,add,2024-02-06,3d33c069dc9ee19f726c16ae3d2847e8c895c2f2,2948,src/main/java/org/prebid/server/bidder/yearxero,,,presence,
+pbs-java,adquery,adquery,add,2024-02-07,0e8c1822fc79b8dd5be0b99100781f61e7f56302,2922,src/main/java/org/prebid/server/bidder/adquery,,,presence,
+pbs-java,minutemedia,minutemedia,add,2024-03-01,28ae7cff1d6508250df42bd1d172b84eb857e055,3019,src/main/java/org/prebid/server/bidder/minutemedia,,,presence,
+pbs-java,zmaticoo,zmaticoo,add,2024-03-27,fe98db21a2dfdbbb1c988dda546c2ccfd85c1771,3055,src/main/java/org/prebid/server/bidder/zmaticoo,,,presence,
+pbs-java,smrtconnect,smrtconnect,add,2024-03-27,9418842b6cbc08ea85f0de7d57e3653db6fafab0,3060,src/main/java/org/prebid/server/bidder/smrtconnect,,,presence,
+pbs-java,adrino,adrino,delete,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/adrino,,generic,presence,"absorbed: code removed, bidder code adrino continues as alias of generic"
+pbs-java,ccx,ccx,delete,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/ccx,,generic,presence,"absorbed: code removed, bidder code ccx continues as alias of generic"
+pbs-java,infytv,infytv,delete,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/infytv,,generic,presence,"absorbed: code removed, bidder code infytv continues as alias of generic"
+pbs-java,loopme,loopme,delete,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/loopme,,generic,presence,"absorbed: code removed, bidder code loopme continues as alias of generic"
+pbs-java,zeta_global_ssp,zeta_global_ssp,delete,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/zeta_global_ssp,,,presence,
+pbs-java,generic,adrino,alias_add,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,generic,ccx,alias_add,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,generic,infytv,alias_add,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,generic,loopme,alias_add,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,generic,zeta-global-ssp,alias_add,2024-05-07,dc42b0bc8ccdaf5df172fd2c69b1cd829416e351,2828,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,generic,zeta-global-ssp,alias_delete,2024-05-10,36bd261b6d19db702e50785dbbb8302748220542,3187,src/main/java/org/prebid/server/bidder/generic,,generic,config,
+pbs-java,generic,zeta_global_ssp,alias_add,2024-05-10,36bd261b6d19db702e50785dbbb8302748220542,3187,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,roulax,roulax,add,2024-05-21,5991bcf33de3c90552b56078a10c68ebf2c37d67,3094,src/main/java/org/prebid/server/bidder/roulax,,,presence,
+pbs-java,aso,aso,add,2024-05-22,8a6ca71e4bd49df03fb15914ac281e770f480084,3087,src/main/java/org/prebid/server/bidder/aso,,,presence,
+pbs-java,aso,bcmint,alias_add,2024-05-22,8a6ca71e4bd49df03fb15914ac281e770f480084,3087,src/main/java/org/prebid/server/bidder/aso,,aso,config,yaml aliasOf
+pbs-java,aso,bidagency,alias_add,2024-05-22,8a6ca71e4bd49df03fb15914ac281e770f480084,3087,src/main/java/org/prebid/server/bidder/aso,,aso,config,yaml aliasOf
+pbs-java,trustedstack,trustedstack,add,2024-05-24,1b062b4e163c5edc95a6eb44e16aaa9dc3900fc6,3111,src/main/java/org/prebid/server/bidder/trustedstack,,,presence,
+pbs-java,theadx,theadx,add,2024-05-24,0ea7194d08d76ea80a0af453d9fb4b490421600a,3093,src/main/java/org/prebid/server/bidder/theadx,,,presence,
+pbs-java,bwx,bwx,add,2024-05-24,38e6aad2dabe2254786bdec2d9536954a1bc5309,3095,src/main/java/org/prebid/server/bidder/bwx,,,presence,
+pbs-java,loyal,loyal,add,2024-06-03,2319ff7f4003e6d2e84dd67bb54b7adf52f88c85,3183,src/main/java/org/prebid/server/bidder/loyal,,,presence,
+pbs-java,playdigo,playdigo,add,2024-06-03,4626c55d06d66f901ceba58d7d2cf5c1b677afeb,3210,src/main/java/org/prebid/server/bidder/playdigo,,,presence,
+pbs-java,readpeak,readpeak,add,2024-07-02,2a90a68691ec4e6c0b5bf2fa352260ad839e7d77,3198,src/main/java/org/prebid/server/bidder/readpeak,,,presence,
+pbs-java,concert,concert,add,2024-07-02,1776bdf20dccb88e07b3ef9fb161a224f2294cb4,3271,src/main/java/org/prebid/server/bidder/concert,,,presence,
+pbs-java,definemedia,definemedia,add,2024-07-05,9e8cf37601cc32f0b5e0d7ce0952cb604ebe7ffd,3284,src/main/java/org/prebid/server/bidder/definemedia,,,presence,re-entry; last exit 2023-09-29
+pbs-java,smarthub,markapp,alias_add,2024-07-10,172a85dfc0d42aa43086c369a372115e1a1b4bdd,3293,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,smarthub,jdpmedia,alias_add,2024-07-10,c5f29396060db0776b5dfd0d37457d35a119c0a8,3297,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,admatic,admatic,add,2024-07-17,004a9d7e78eb2494f7f23bd1f82273f87d58bd65,3300,src/main/java/org/prebid/server/bidder/admatic,,,presence,
+pbs-java,driftpixel,driftpixel,add,2024-07-17,d74596513b39d8f0ce1d4ae5f822d1edb766c9bf,3301,src/main/java/org/prebid/server/bidder/driftpixel,,,presence,
+pbs-java,cointraffic,cointraffic,add,2024-07-17,013c15542400029cec19dc2ef7028ebb8bc4d463,3306,src/main/java/org/prebid/server/bidder/cointraffic,,,presence,
+pbs-java,vidazoo,vidazoo,add,2024-07-17,2dd8e0a6c5772dcffbfe612b88e429c9fcf6f3ba,3304,src/main/java/org/prebid/server/bidder/vidazoo,,,presence,
+pbs-java,mediago,mediago,add,2024-07-17,41791195d5d38d88dc6ef3f92bbf6c1436b90b7e,3303,src/main/java/org/prebid/server/bidder/mediago,,,presence,
+pbs-java,smarthub,tredio,alias_add,2024-07-17,6181118a774b5e0b51ca8a9f47ab5b5f3299c449,3308,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,displayio,displayio,add,2024-07-24,b40181a8784725f29534a7260b542cdb48fdbd86,3319,src/main/java/org/prebid/server/bidder/displayio,,,presence,
+pbs-java,bigoad,bigoad,add,2024-07-30,5c2c4d836fdf48021b03ef2bffc3eebb99aea7ab,3328,src/main/java/org/prebid/server/bidder/bigoad,,,presence,
+pbs-java,qt,qt,add,2024-08-09,68cc8421e6ede87de3b269931f243bcddf3ee14c,3355,src/main/java/org/prebid/server/bidder/qt,,,presence,
+pbs-java,ownadx,ownadx,add,2024-08-13,f486ca5c23529af1785b33bbe7e6a7a82ee1e8ad,2868,src/main/java/org/prebid/server/bidder/ownadx,,,presence,
+pbs-java,thetradedesk,thetradedesk,add,2024-08-13,344cb98dbba1bf346db029fbc31267d0dcd2ca13,3370,src/main/java/org/prebid/server/bidder/thetradedesk,,,presence,
+pbs-java,limelightdigital,filmzie,alias_add,2024-08-20,e034cae60a845af9e4315ba1658ba7c30ee1a475,3384,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,liftoff,vungle,rename,2024-08-20,796ee5758ff5fdb2b070036764567d0a0c8d986d,3383,src/main/java/org/prebid/server/bidder/vungle,liftoff,,git-M,directory liftoff -> vungle; bidder code liftoff -> vungle; liftoff kept as alias
+pbs-java,liftoff,liftoff,alias_add,2024-08-20,796ee5758ff5fdb2b070036764567d0a0c8d986d,3383,src/main/java/org/prebid/server/bidder/vungle,,liftoff,config,former primary code kept as alias
+pbs-java,metax,metax,add,2024-08-21,4f0d564c7d45d373d081847d11171e5bc2d2325c,3386,src/main/java/org/prebid/server/bidder/metax,,,presence,
+pbs-java,melozen,melozen,add,2024-08-21,b8dac64380da2279c900735bbd7e3f3a6f011e40,3381,src/main/java/org/prebid/server/bidder/melozen,,,presence,
+pbs-java,smarthub,felixads,alias_add,2024-08-23,4deacab809c2faae6b60987ee4df443fd2dd2bfd,3403,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,smarthub,vimayx,alias_add,2024-08-23,4deacab809c2faae6b60987ee4df443fd2dd2bfd,3403,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,pubrise,pubrise,add,2024-08-26,d718aa128e6ffcc3eccf7a655eee2f5bf3eaebc8,3405,src/main/java/org/prebid/server/bidder/pubrise,,,presence,
+pbs-java,generic,loopme,alias_delete,2024-08-27,60e20c466c6196e96e161c7f7d7bce2d8b3e001c,3394,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to loopme
+pbs-java,loopme,loopme,add,2024-08-27,60e20c466c6196e96e161c7f7d7bce2d8b3e001c,3394,src/main/java/org/prebid/server/bidder/loopme,,,presence,re-entry; last exit 2024-05-07
+pbs-java,oraki,oraki,add,2024-09-09,509d2a4c074219598aff8166d0ec4013c8ec917f,3423,src/main/java/org/prebid/server/bidder/oraki,,,presence,
+pbs-java,copper6ssp,copper6ssp,add,2024-09-09,411bd33763e3545f72b221363099a57af650d014,3428,src/main/java/org/prebid/server/bidder/copper6ssp,,,presence,
+pbs-java,escalax,escalax,add,2024-09-09,d5c1ae61ade884749e203ebb7cffc20f0e75d5d1,3429,src/main/java/org/prebid/server/bidder/escalax,,,presence,
+pbs-java,bizzclick,blasto,rename,2024-09-12,bfe348b810f82771f82057f21a30bb5280df2782,3435,src/main/java/org/prebid/server/bidder/blasto,bizzclick,,git-M,directory bizzclick -> blasto; bidder code bizzclick -> blasto
+pbs-java,adtonos,adtonos,add,2024-09-17,1afd0a1062fa97da7212cf30da55b4749cbf9807,3446,src/main/java/org/prebid/server/bidder/adtonos,,,presence,
+pbs-java,limelightdigital,tgm,alias_add,2024-09-23,4b2929a99fff1f71e074f3c05c77134e745f862d,3455,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,limelightdigital,streamlyn,alias_add,2024-09-30,a813112b8810ae6cf5b76747e9f5612440526631,3473,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,missena,missena,add,2024-10-15,6cac67b5868b599ef56128835d46c462ba6c54dd,3501,src/main/java/org/prebid/server/bidder/missena,,,presence,
+pbs-java,bidmatic,bidmatic,add,2024-10-15,351657db1df7e73c7839228894d2553d894ca305,3489,src/main/java/org/prebid/server/bidder/bidmatic,,,presence,
+pbs-java,tradplus,tradplus,add,2024-10-28,7269ba834393308423b64760d5d459ca1b3257b4,3508,src/main/java/org/prebid/server/bidder/tradplus,,,presence,
+pbs-java,insticator,insticator,add,2025-01-03,30d7cc3ad41f54b6e8bd60f9e6203928895656f0,3647,src/main/java/org/prebid/server/bidder/insticator,,,presence,
+pbs-java,adkernel,rxnetwork,alias_add,2025-01-06,c926cb7bad546692ba5cd5f6838c3cba23e783e1,3656,src/main/java/org/prebid/server/bidder/adkernel,,adkernel,config,yaml aliasOf
+pbs-java,xeworks,connektai,alias_add,2025-02-20,b5a9b28df74e797acebc45440d81cb62a0cd539b,3738,src/main/java/org/prebid/server/bidder/xeworks,,xeworks,config,yaml aliasOf
+pbs-java,admatic,adt,alias_add,2025-03-03,09bddf405815c65d1b900810444a8cf9a50f0cce,3778,src/main/java/org/prebid/server/bidder/admatic,,admatic,config,yaml aliasOf
+pbs-java,smarthub,artechnology,alias_add,2025-03-03,d9a645825817f76b5dbf7a796b02dce45d0b50ed,3795,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,smarthub,adinify,alias_add,2025-03-04,124bc78b282a445241b33bb23e6af054cc9ecd43,3794,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,smarthub,jambojar,alias_add,2025-03-04,aab3e842ed7a8390f2d5a7315766816e868e1ae3,3792,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,limelightdigital,streamvision,alias_add,2025-03-17,aa63a1a96ce77e74837da4ee260e78e9abe64069,3805,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,adverxo,adverxo,add,2025-03-17,fc6613f122e3424dc13968f70a757d1f4dd47a74,3705,src/main/java/org/prebid/server/bidder/adverxo,,,presence,
+pbs-java,adverxo,adport,alias_add,2025-03-17,fc6613f122e3424dc13968f70a757d1f4dd47a74,3705,src/main/java/org/prebid/server/bidder/adverxo,,adverxo,config,yaml aliasOf
+pbs-java,adverxo,bidsmind,alias_add,2025-03-17,fc6613f122e3424dc13968f70a757d1f4dd47a74,3705,src/main/java/org/prebid/server/bidder/adverxo,,adverxo,config,yaml aliasOf
+pbs-java,adverxo,mobupps,alias_add,2025-03-17,fc6613f122e3424dc13968f70a757d1f4dd47a74,3705,src/main/java/org/prebid/server/bidder/adverxo,,adverxo,config,yaml aliasOf
+pbs-java,connatix,connatix,add,2025-03-18,0944054cf298ed5f05338ff0e3a2d0b33fd6d4d9,3781,src/main/java/org/prebid/server/bidder/connatix,,,presence,
+pbs-java,limelightdigital,orangeclickmedia,alias_add,2025-04-01,bf6bab6b7a4c73b03bd5fb6a8c936fb7e8aa4668,3838,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,admatic,yobee,alias_add,2025-04-01,628c6b797bbac9ca9ba02278ada80f21d2bbd949,3875,src/main/java/org/prebid/server/bidder/admatic,,admatic,config,yaml aliasOf
+pbs-java,admatic,admaticde,alias_add,2025-04-01,edccca3865fc0e3cd4cda204cc4e11a70ee382ff,3874,src/main/java/org/prebid/server/bidder/admatic,,admatic,config,yaml aliasOf
+pbs-java,admatic,monetixads,alias_add,2025-04-01,c29bd297453cbb05c293fa74938d16e6666ad326,3873,src/main/java/org/prebid/server/bidder/admatic,,admatic,config,yaml aliasOf
+pbs-java,admatic,pixad,alias_add,2025-04-01,08bef4e193ae8cfb83dc49bd6b83cd78979d732f,3872,src/main/java/org/prebid/server/bidder/admatic,,admatic,config,yaml aliasOf
+pbs-java,ogury,ogury,add,2025-04-01,b6efb777b63088fb75d4ced0d1c71f82fe145bdd,3788,src/main/java/org/prebid/server/bidder/ogury,,,presence,
+pbs-java,kobler,kobler,add,2025-04-03,4c8bcc01dd6557ab3f3d2b302f7e9a92b56673ad,3684,src/main/java/org/prebid/server/bidder/kobler,,,presence,
+pbs-java,feedad,feedad,add,2025-04-17,6b736641e49c0e78858ace9edd0fadf5c57c6815,3869,src/main/java/org/prebid/server/bidder/feedad,,,presence,
+pbs-java,limelightdigital,adtg_org,alias_add,2025-04-25,9210a3e22915060b441d9bcd670db5e3e55c0b5d,3909,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,smarthub,addigi,alias_add,2025-04-25,14fe866f4237750e7ca74c9260be616677219d5a,3848,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,limelightdigital,velonium,alias_add,2025-04-25,f4826ac2ffe231840f83d956c77754639f2565fc,3840,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,seedtag,seedtag,add,2025-05-16,fc6a3c1fff2c30f3827577fe6b5b898e6910418b,3916,src/main/java/org/prebid/server/bidder/seedtag,,,presence,
+pbs-java,generic,zeta_global_ssp,alias_delete,2025-05-19,159efa6e1e897b4d03e731d2c55eb4a74c452992,3865,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to zeta_global_ssp
+pbs-java,zeta_global_ssp,zeta_global_ssp,add,2025-05-19,159efa6e1e897b4d03e731d2c55eb4a74c452992,3865,src/main/java/org/prebid/server/bidder/zeta_global_ssp,,,presence,re-entry; last exit 2024-05-07
+pbs-java,zeta_global_ssp,zeta_global_ssp,delete,2025-05-20,b0fde7760a2c51ed691606c0736fe31e45270d85,3966,src/main/java/org/prebid/server/bidder/zeta_global_ssp,,generic,presence,"absorbed: code removed, bidder code zeta_global_ssp continues as alias of generic"
+pbs-java,generic,zeta_global_ssp,alias_add,2025-05-20,b0fde7760a2c51ed691606c0736fe31e45270d85,3966,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,adkernel,152media,alias_add,2025-06-03,5aeaea2acb74f21c42707ca2cf4e913a4c1efe5a,3829,src/main/java/org/prebid/server/bidder/adkernel,,adkernel,config,yaml aliasOf
+pbs-java,kueezrtb,kueezrtb,add,2025-06-03,7a3fc81f71ab6f67e771cc215c016565f0245c71,3930,src/main/java/org/prebid/server/bidder/kueezrtb,,,presence,
+pbs-java,thetradedesk,ttd,alias_add,2025-06-04,df8f69dd338708cc98e59f1f9affc9863eb7e81d,3979,src/main/java/org/prebid/server/bidder/thetradedesk,,thetradedesk,config,yaml aliasOf
+pbs-java,mobkoi,mobkoi,add,2025-06-04,7e2cacfc956ea3f6623bbfc534f434b73e093c48,3942,src/main/java/org/prebid/server/bidder/mobkoi,,,presence,
+pbs-java,startio,startio,add,2025-06-10,c26640f271d68c6b5b439c16a8adefb1680854da,3941,src/main/java/org/prebid/server/bidder/startio,,,presence,
+pbs-java,gothamads,intenze,alias_add,2025-07-08,eb2fef614959ffd367461ca45b321f4c27d9f699,4042,src/main/java/org/prebid/server/bidder/gotthamads,,gothamads,config,yaml aliasOf
+pbs-java,admatic,netaddiction,alias_add,2025-07-08,81bd38f73fd2d524c6795d1daafe62f8cf0f4739,4018,src/main/java/org/prebid/server/bidder/admatic,,admatic,config,yaml aliasOf
+pbs-java,freewheelssp,fwssp,alias_add,2025-07-09,2d2d3398b8ecc82d7e902492181cecc63793a064,4019,src/main/java/org/prebid/server/bidder/freewheelssp,,freewheelssp,config,yaml aliasOf
+pbs-java,adagio,adagio,add,2025-07-09,50a74bb8c61f24e5bc6c3efba6412686f6a983a5,4027,src/main/java/org/prebid/server/bidder/adagio,,,presence,re-entry; last exit 2022-02-01
+pbs-java,aduptech,aduptech,add,2025-07-09,6e977ecea03c5e877063f51a3ab14e0589ad52ac,4024,src/main/java/org/prebid/server/bidder/aduptech,,,presence,
+pbs-java,smoot,smoot,add,2025-07-09,f26254f2e9ab55528a54b94d55109e112ea834fa,4021,src/main/java/org/prebid/server/bidder/smoot,,,presence,
+pbs-java,bidtheatre,bidtheatre,add,2025-07-09,35b656225d32c7a3a98e466bae73bce98308ecd5,4023,src/main/java/org/prebid/server/bidder/bidtheatre,,,presence,
+pbs-java,flatads,flatads,add,2025-07-09,a9d01440d1dc5ca68c7559cc8d02c0b8f4d607c9,4045,src/main/java/org/prebid/server/bidder/flatads,,,presence,
+pbs-java,zentotem,zentotem,add,2025-07-28,6d77904c3c8b6217bfc8f573912779316715602c,4078,src/main/java/org/prebid/server/bidder/zentotem,,,presence,
+pbs-java,optidigital,optidigital,add,2025-07-28,67ef251f921e055bb35fb6395bb63b3d8737a236,4054,src/main/java/org/prebid/server/bidder/optidigital,,,presence,
+pbs-java,nexx360,nexx360,add,2025-07-28,1dd6e6b2b68a33f4c3ad3a4ae1430b6bf4367ded,4053,src/main/java/org/prebid/server/bidder/nexx360,,,presence,
+pbs-java,nexx360,1accord,alias_add,2025-07-28,1dd6e6b2b68a33f4c3ad3a4ae1430b6bf4367ded,4053,src/main/java/org/prebid/server/bidder/nexx360,,nexx360,config,yaml aliasOf
+pbs-java,nexx360,easybid,alias_add,2025-07-28,1dd6e6b2b68a33f4c3ad3a4ae1430b6bf4367ded,4053,src/main/java/org/prebid/server/bidder/nexx360,,nexx360,config,yaml aliasOf
+pbs-java,nexx360,prismassp,alias_add,2025-07-28,1dd6e6b2b68a33f4c3ad3a4ae1430b6bf4367ded,4053,src/main/java/org/prebid/server/bidder/nexx360,,nexx360,config,yaml aliasOf
+pbs-java,mediasquare,mediasquare,add,2025-07-28,a5bb6bb807370173a9e03c8d77868ae7063fee4a,4031,src/main/java/org/prebid/server/bidder/mediasquare,,,presence,
+pbs-java,rediads,rediads,add,2025-07-28,98b7a771e9c1f95b04acb3e63f19aef4a05a75ee,4082,src/main/java/org/prebid/server/bidder/rediads,,,presence,
+pbs-java,akcelo,akcelo,add,2025-07-28,6554a1fc86e722a7a7dca612277e098bc8a0c2c8,4087,src/main/java/org/prebid/server/bidder/akcelo,,,presence,
+pbs-java,madsense,madsense,add,2025-07-29,7e97ae70e5c4711b51cbe2b2721aef20a1bf0801,3972,src/main/java/org/prebid/server/bidder/madsense,,,presence,
+pbs-java,generic,zeta_global_ssp,alias_delete,2025-07-29,794c62f7757e8418992c969cdac832cc29bfed49,4055,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to zeta_global_ssp
+pbs-java,zeta_global_ssp,zeta_global_ssp,add,2025-07-29,794c62f7757e8418992c969cdac832cc29bfed49,4055,src/main/java/org/prebid/server/bidder/zeta_global_ssp,,,presence,re-entry; last exit 2025-05-20
+pbs-java,zeta_global_ssp,zeta_global_ssp,delete,2025-07-30,ff51661e645f7f369a43707955a8525559c7c356,4104,src/main/java/org/prebid/server/bidder/zeta_global_ssp,,generic,presence,"absorbed: code removed, bidder code zeta_global_ssp continues as alias of generic"
+pbs-java,generic,zeta_global_ssp,alias_add,2025-07-30,ff51661e645f7f369a43707955a8525559c7c356,4104,src/main/java/org/prebid/server/bidder/generic,,generic,config,yaml aliasOf
+pbs-java,smartadserver,equativ,alias_add,2025-08-01,e3216fba9a5eaa2ddf50933dc69e7f3d6122c2a2,3678,src/main/java/org/prebid/server/bidder/smartadserver,,smartadserver,config,yaml aliasOf
+pbs-java,aso,kuantyx,alias_add,2025-08-01,25558abfd851a744f30142dfc592d6cb17d261c7,4097,src/main/java/org/prebid/server/bidder/aso,,aso,config,yaml aliasOf
+pbs-java,vidazoo,progx,alias_add,2025-08-01,4849c1024f968f566255f07dc8593845de380c48,4098,src/main/java/org/prebid/server/bidder/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-java,vidazoo,omnidex,alias_add,2025-08-20,0fe0e27e2a1167c08bdb305674014f015e9c6381,4128,src/main/java/org/prebid/server/bidder/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-java,vidazoo,tagoras,alias_add,2025-08-20,0fe0e27e2a1167c08bdb305674014f015e9c6381,4128,src/main/java/org/prebid/server/bidder/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-java,blis,blis,add,2025-08-20,627586d0ddf50bb70cb8402f2897a2632bbbfcb9,4107,src/main/java/org/prebid/server/bidder/blis,,,presence,
+pbs-java,sparteo,sparteo,add,2025-08-20,e5c548002b8060e3197618c5441ed86af20bfeb8,3985,src/main/java/org/prebid/server/bidder/sparteo,,,presence,
+pbs-java,exco,exco,add,2025-08-20,b897da33c72a20cd220bd5558ed21af0c704559c,4111,src/main/java/org/prebid/server/bidder/exco,,,presence,
+pbs-java,afront,afront,add,2025-09-03,c3b56263a402e686c1ee0c35f25c4f75de976129,4153,src/main/java/org/prebid/server/bidder/afront,,,presence,
+pbs-java,xeworks,adipolo,alias_add,2025-09-03,2f94f921f9dea125666fa8d49ea3c1e41a2e6ad7,4169,src/main/java/org/prebid/server/bidder/xeworks,,xeworks,config,yaml aliasOf
+pbs-java,teqblaze,teqblaze,add,2025-09-19,81c237caf4d5222a1fdfcefd6c896d3947f78f8a,4161,src/main/java/org/prebid/server/bidder/teqblaze,,,presence,
+pbs-java,teqblaze,pinklion,alias_add,2025-09-19,81c237caf4d5222a1fdfcefd6c896d3947f78f8a,4161,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,teqblaze,rocketlab,alias_add,2025-09-19,81c237caf4d5222a1fdfcefd6c896d3947f78f8a,4161,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,adkernel,xapads,alias_add,2025-10-21,624fa647951f7c2ccd462b474c20dffb91e2c6d7,4242,src/main/java/org/prebid/server/bidder/adkernel,,adkernel,config,yaml aliasOf
+pbs-java,contxtful,contxtful,add,2025-10-21,10adab921dd2e4188c75e47faeedd22248e018e2,4240,src/main/java/org/prebid/server/bidder/contxtful,,,presence,
+pbs-java,showheroes,showheroes,add,2025-10-21,010555c46df5abfe34456a7286a369878e5bbfe2,4190,src/main/java/org/prebid/server/bidder/showheroes,,,presence,
+pbs-java,showheroes,showheroes-bs,alias_add,2025-10-21,010555c46df5abfe34456a7286a369878e5bbfe2,4190,src/main/java/org/prebid/server/bidder/showheroes,,showheroes,config,yaml aliasOf
+pbs-java,showheroes,showheroesbs,alias_add,2025-10-21,010555c46df5abfe34456a7286a369878e5bbfe2,4190,src/main/java/org/prebid/server/bidder/showheroes,,showheroes,config,yaml aliasOf
+pbs-java,teqblaze,appstockssp,alias_add,2025-10-31,d5f53a43f3502f01da2f3c272f242e9e7c31e28f,4265,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,limelightdigital,performist,alias_add,2025-11-05,acd1faf8adb60898fba17d2e224842eb08c0a917,4272,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,teqblaze,gravite,alias_add,2025-11-05,e0b8e4e2256a2c79877332102f79c5306cd365d1,4273,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,nativery,nativery,add,2025-11-18,edc2453a793a7ed7ce145c7ef3ad8bddd2464cb3,4223,src/main/java/org/prebid/server/bidder/nativery,,,presence,
+pbs-java,boldwin_rapid,boldwin_rapid,add,2025-11-18,9200613723bf3de762a54ff6b759f464d9f531bf,4285,src/main/java/org/prebid/server/bidder/boldwinrapid,,,presence,
+pbs-java,adoppler,elementaltv,rename,2026-01-12,3aaf9571b38492eb869b4245a5edcd3a18653810,4326,src/main/java/org/prebid/server/bidder/elementaltv,adoppler,,git-M,directory adoppler -> elementaltv; bidder code adoppler -> elementaltv; adoppler kept as alias
+pbs-java,adoppler,adoppler,alias_add,2026-01-12,3aaf9571b38492eb869b4245a5edcd3a18653810,4326,src/main/java/org/prebid/server/bidder/elementaltv,,adoppler,config,former primary code kept as alias
+pbs-java,smarthub,radianfusion,alias_add,2026-02-04,4d9af22ecf0269c188ca69d33f7123ffc363ff96,4365,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,adverxo,mobupps,alias_delete,2026-02-04,e1f5e96d6e4772bae3a6d308c0436c4f1d1cc632,4364,src/main/java/org/prebid/server/bidder/adverxo,,adverxo,config,
+pbs-java,smarthub,vimayx,alias_delete,2026-02-04,5ecd269707c878f0dfb70d6d73064076fb4fed4c,4363,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,
+pbs-java,vidazoo,progx,alias_delete,2026-02-04,3934e336fb820f39397c970cd59c9ee68f7c3e1c,4356,src/main/java/org/prebid/server/bidder/vidazoo,,vidazoo,config,moved to teqblaze
+pbs-java,teqblaze,progx,alias_add,2026-02-04,3934e336fb820f39397c970cd59c9ee68f7c3e1c,4356,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,adocean,adocean,delete,2026-02-04,6f8483d984d0822bcae05604ec284ceab2296c20,4355,src/main/java/org/prebid/server/bidder/adocean,,,presence,
+pbs-java,clydo,clydo,add,2026-02-04,9e9bf59404062aa21738297c3c4af9a95958ea98,4299,src/main/java/org/prebid/server/bidder/clydo,,,presence,
+pbs-java,teal,teal,add,2026-02-05,a974b78fe881548b62115f3c9365a433526a0614,4350,src/main/java/org/prebid/server/bidder/teal,,,presence,
+pbs-java,teal,tealplus,alias_add,2026-02-05,a974b78fe881548b62115f3c9365a433526a0614,4350,src/main/java/org/prebid/server/bidder/teal,,teal,config,yaml aliasOf
+pbs-java,generic,adsinteractive,alias_delete,2026-03-02,38ce90b620a7d0b461dae40eb2ee0fb69ae2643c,4362,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to teqblaze
+pbs-java,teqblaze,adsinteractive,alias_add,2026-03-02,38ce90b620a7d0b461dae40eb2ee0fb69ae2643c,4362,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,teqblaze,bidfuse,alias_add,2026-03-03,4fe45e859797e6e059148c97c4ebeceab8babd38,4370,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,trustx,trustx,add,2026-03-23,a938b83cf674d58a0b03d096c1e9200e948df552,4428,src/main/java/org/prebid/server/bidder/trustx,,,presence,
+pbs-java,teqblaze,360playvid,alias_add,2026-04-22,e6e13af570ae71a5d3f71b289c147f786f34a6cb,4361,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,generic,nativo,alias_delete,2026-04-22,c2a86cff78046f27fcac2348b7f5a17f73116ccd,4380,src/main/java/org/prebid/server/bidder/generic,,generic,config,moved to nativo
+pbs-java,nativo,nativo,add,2026-04-22,c2a86cff78046f27fcac2348b7f5a17f73116ccd,4380,src/main/java/org/prebid/server/bidder/nativo,,,presence,
+pbs-java,nexx360,ybidder,alias_add,2026-04-27,7a61e9f3567b365f9608cedb51747dc0bc5dfdd1,4467,src/main/java/org/prebid/server/bidder/nexx360,,nexx360,config,yaml aliasOf
+pbs-java,teqblaze,harion,alias_add,2026-04-27,9458ac2ccc02bb54b7c2ddb180529d4150ae9baf,4473,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,adverxo,harrenmedia,alias_add,2026-04-27,69b1993c39ed3212ca63012a8c0924fdfa0b5d4a,4472,src/main/java/org/prebid/server/bidder/adverxo,,adverxo,config,yaml aliasOf
+pbs-java,teqblaze,mycodemedia,alias_add,2026-04-30,78dc73d5203a7df418d6b3fca58c56f2646bac1d,4471,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,beop,beop,add,2026-05-19,c86aa479391668e983eb51c19c31f45830ff4e45,4476,src/main/java/org/prebid/server/bidder/beop,,,presence,
+pbs-java,alliance_gravity,alliance_gravity,add,2026-05-20,ad2101436b7487b692c18efb7ee0e9bbc36ffc8c,4502,src/main/java/org/prebid/server/bidder/alliancegravity,,,presence,
+pbs-java,teqblaze,adsmovil,alias_add,2026-05-22,43d3fb964afdefae930f575fb0270e792c25b288,4504,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,msft,msft,add,2026-07-15,385f68a3b0468eeb1f6fef8a32958819a17fecfd,4310,src/main/java/org/prebid/server/bidder/msft,,,presence,
+pbs-java,msft,msft,succession,2026-07-15,385f68a3b0468eeb1f6fef8a32958819a17fecfd,4310,src/main/java/org/prebid/server/bidder/msft,appnexus,,curated,"Microsoft adds an OpenRTB adapter (msft, PR #4310) alongside its AppNexus adapter; Microsoft announced AppNexus adapter retirement for March 2027 (PPC Land 2026-12-16, citing a Microsoft post of 2026-12-10); predecessor still present at head"
+pbs-java,telaria,telaria,delete,2026-07-23,05f953aaf288948ca8fc5546b52c7ddd0f3d01d2,4566,src/main/java/org/prebid/server/bidder/telaria,,,presence,
+pbs-java,teqblaze,adsinteractive,alias_delete,2026-07-23,431de1454ff50f9b4dbd98562c551ed11fb6716b,4567,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,
+pbs-java,dxkulture,dxkulture,delete,2026-07-23,16687eff2490f73f37051bbfa1ac60bef55c2c50,4434,src/main/java/org/prebid/server/bidder/dxkulture,,,presence,
+pbs-java,intertech,intertech,delete,2026-07-23,05eee2701e154f9e14cdf135042f0435b1bd4ec6,4433,src/main/java/org/prebid/server/bidder/intertech,,,presence,
+pbs-java,rubicon,magnite,alias_delete,2026-07-27,9cc44efdde98b7d439d1184ef5443c8e2a07d99b,4573,src/main/java/org/prebid/server/bidder/magnite,,rubicon,config,alias promoted to primary code
+pbs-java,rubicon,magnite,rename,2026-07-27,9cc44efdde98b7d439d1184ef5443c8e2a07d99b,4573,src/main/java/org/prebid/server/bidder/magnite,rubicon,,git-M,directory rubicon -> magnite; bidder code rubicon -> magnite; rubicon kept as alias
+pbs-java,rubicon,rubicon,alias_add,2026-07-27,9cc44efdde98b7d439d1184ef5443c8e2a07d99b,4573,src/main/java/org/prebid/server/bidder/magnite,,rubicon,config,former primary code kept as alias
+pbs-java,aso,bidagency,alias_delete,2026-07-30,0ae16ade9fbb646120f81b9058abf2b582ef94d5,4578,src/main/java/org/prebid/server/bidder/aso,,aso,config,
+pbs-java,aso,bidgency,alias_add,2026-07-30,0ae16ade9fbb646120f81b9058abf2b582ef94d5,4578,src/main/java/org/prebid/server/bidder/aso,,aso,config,yaml aliasOf
+pbs-java,smarthub,radianfusion,alias_delete,2026-07-30,8966d7ab4334c8e56454a40339b43a541e6727af,4579,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,
+pbs-java,smarthub,radiantfusion,alias_add,2026-07-30,8966d7ab4334c8e56454a40339b43a541e6727af,4579,src/main/java/org/prebid/server/bidder/smarthub,,smarthub,config,yaml aliasOf
+pbs-java,emx_digital,emxdigital,rename,2026-08-11,b2a24a0def5224bb1e7dd19c78bdbb4dd1ffb6a7,4590,src/main/java/org/prebid/server/bidder/emxdigital,emx_digital,,config,bidder code emx_digital -> emxdigital; emx_digital kept as alias
+pbs-java,emx_digital,emx_digital,alias_add,2026-08-11,b2a24a0def5224bb1e7dd19c78bdbb4dd1ffb6a7,4590,src/main/java/org/prebid/server/bidder/emxdigital,,emx_digital,config,former primary code kept as alias
+pbs-java,freewheelssp,freewheel-ssp,alias_add,2026-08-11,44177616b6f0794eca129893f6ccd9c2c9d0e157,4591,src/main/java/org/prebid/server/bidder/freewheelssp,,freewheelssp,config,yaml aliasOf
+pbs-java,bidwave,bidwave,add,2026-08-26,d6d67a694814780b764f843fa2495b3f97d23c44,4523,src/main/java/org/prebid/server/bidder/bidwave,,,presence,
+pbs-java,floxis,floxis,add,2026-08-26,0c4e046fbbc2d2ebc27debfbbb885efe13d7c624,4529,src/main/java/org/prebid/server/bidder/floxis,,,presence,
+pbs-java,teqblaze,appmonstamedia,alias_add,2026-08-26,b128f85d5baae4f4dd2485d3fa5fca28254ce6da,4508,src/main/java/org/prebid/server/bidder/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-java,adswag,adswag,add,2026-08-26,f875a2ae04d40348cdc002c51d7da70fabc8d084,4597,src/main/java/org/prebid/server/bidder/adswag,,,presence,
+pbs-java,sevio,sevio,add,2026-08-26,9deabdd2ffae093c5bd08b7827db7135d1ef5d98,4528,src/main/java/org/prebid/server/bidder/sevio,,,presence,
+pbs-java,scalibur,scalibur,add,2026-08-27,4592dc507d36158e3d4b4e8ab3a52fc2d96bc1c5,4596,src/main/java/org/prebid/server/bidder/scalibur,,,presence,
+pbs-java,synapsehx,synapsehx,add,2026-08-27,9397712a6827828ef109db1bd51a6d23c5d1cfdd,4620,src/main/java/org/prebid/server/bidder/synapsehx,,,presence,
+pbs-java,eskimi,eskimi,add,2026-09-23,81da96c60e8d12e1cf8c652462bbfd258b769cab,4637,src/main/java/org/prebid/server/bidder/eskimi,,,presence,
+pbs-java,mediago,mgtechnology,alias_add,2026-09-30,638e02bd2d9bd08540dfcaa0b4cd0e5a1b3be577,4644,src/main/java/org/prebid/server/bidder/mediago,,mediago,config,yaml aliasOf
+pbs-java,rtbstack,rtbstack,add,2026-09-30,689db29cf9643c67cdec2e9d3fa7b3cf103cd00d,4639,src/main/java/org/prebid/server/bidder/rtbstack,,,presence,
+pbs-java,limelightdigital,pgamrtb,alias_add,2026-09-30,dbfe837040ad2e038b14092cb4b7f42ebc9277dc,4641,src/main/java/org/prebid/server/bidder/limelightdigital,,limelightdigital,config,yaml aliasOf
+pbs-java,aps,aps,add,2026-10-06,842e69a9b6f61fa2d19d03f221524198efb124ce,4638,src/main/java/org/prebid/server/bidder/aps,,,presence,
+pbs-java,adplayx,adplayx,add,2026-10-27,76807c5a6565f1a99a1a28d481842f03995f6174,4582,src/main/java/org/prebid/server/bidder/adplayx,,,presence,
+pbs-java,hypelab,hypelab,add,2026-10-27,0ed50f4d7cb478c6f45afba15e3c80bafa6d6ab0,4488,src/main/java/org/prebid/server/bidder/hypelab,,,presence,
+pbs-java,hypelab,hype,alias_add,2026-10-27,0ed50f4d7cb478c6f45afba15e3c80bafa6d6ab0,4488,src/main/java/org/prebid/server/bidder/hypelab,,hypelab,config,yaml aliasOf
+pbs-java,floxis,adapex,alias_add,2026-10-27,69e2de5b608343f44a8815c626b118a4c243c8f2,4649,src/main/java/org/prebid/server/bidder/floxis,,floxis,config,yaml aliasOf
+pbs-java,viant,viant,add,2026-11-24,fe17c4a40592fd2c93d940fef7650c73f076fbd3,4696,src/main/java/org/prebid/server/bidder/viant,,,presence,
+pbs-java,peak226,peak226,add,2026-11-24,83809929f4fbaa6656c8c420c67ef8415f81c012,4700,src/main/java/org/prebid/server/bidder/peak226,,,presence,
+pbs-java,zeroclickfraud,zeroclickfraud,delete,2026-11-26,ef34fb4552f57cc52e7a3c9a2114a07716150ef8,4722,src/main/java/org/prebid/server/bidder/zeroclickfraud,,,presence,
+pbs-java,sellwild,sellwild,add,2026-12-11,2d8befbd02a6327df31349281e1d33ff187717db,4701,src/main/java/org/prebid/server/bidder/sellwild,,,presence,
+pbs-java,sspbc,gopl,alias_add,2026-12-11,017e70bfcb15a3c8938505070670677c657f44f9,4737,src/main/java/org/prebid/server/bidder/sspbc,,sspbc,config,yaml aliasOf
+pbs-java,matterfullrtb,matterfullrtb,add,2026-12-11,4aaffef1d433c44ad576d412220bcffe40aba500,4702,src/main/java/org/prebid/server/bidder/matterfullrtb,,,presence,
+pbs-java,clickio,clickio,add,2026-12-11,03b8977eabfa4849ac0e1cf543e8577611daf375,4724,src/main/java/org/prebid/server/bidder/clickio,,,presence,
+pbs-java,ocm,ocm,add,2026-12-11,99c8082fddccde96b3c617b49ba3afb06546f87b,4652,src/main/java/org/prebid/server/bidder/ocm,,,presence,
+pbs-java,optout,optout,add,2026-12-14,e2f63c31b4ee2a2a249f5ee972b6ec3c4642027f,4726,src/main/java/org/prebid/server/bidder/optout,,,presence,

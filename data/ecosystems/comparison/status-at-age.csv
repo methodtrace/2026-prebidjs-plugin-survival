@@ -1,0 +1,37 @@
+ecosystem,years,followed,never_removed,back,out
+prebid.js,2,567,374,79,114
+prebid.js,5,416,151,105,160
+pbs-go,2,234,231,1,2
+pbs-go,5,131,120,2,9
+otel,2,252,234,1,17
+otel,5,126,99,1,26
+telegraf,2,347,347,0,0
+telegraf,5,296,296,0,0
+home-assistant,2,682,659,0,23
+home-assistant,5,348,315,0,33
+activemerchant,2,248,243,0,5
+activemerchant,5,225,216,1,8
+superset,2,54,54,0,0
+superset,5,38,37,0,1
+authjs,2,90,88,0,2
+authjs,5,50,47,1,2
+segment,2,163,161,0,2
+segment,5,161,158,0,3
+rudderstack,2,185,184,0,1
+rudderstack,5,0,0,0,0
+n8n,2,302,301,0,1
+n8n,5,252,249,0,3
+airbyte,2,639,611,0,28
+airbyte,5,182,158,0,24
+llamaindex,2,514,463,0,51
+llamaindex,5,0,0,0,0
+langchain,2,36,12,0,24
+langchain,5,0,0,0,0
+coreboot,2,562,528,3,31
+coreboot,5,460,382,2,76
+u-boot,2,1383,1356,0,27
+u-boot,5,1183,1067,2,114
+camel,2,562,509,1,52
+camel,5,482,401,1,80
+other 16,2,6253,5981,6,266
+other 16,5,3934,3545,10,379

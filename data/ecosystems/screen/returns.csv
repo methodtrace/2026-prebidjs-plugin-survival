@@ -1,0 +1,25 @@
+ecosystem,module,exit_date,exit_commit,exit_reason,return_date,return_commit,return_subject,gap_days,our_verdict,basis
+activemerchant,adyen,2015-05-15,5512ac26,firm_request,2017-03-14,f17c4da5,Adyen: Add Adyen v18 gateway,669,real_other,firm asked for removal; vendor added a new v18 gateway under the same key two years later
+authjs,atlassian,2024-04-07,22860bb1,rule_noncompliant,2024-10-08,2d67f117,feat(providers): re-introduce Atlassian (with OAuth 2) (#11987),184,prebid_like,removed for OAuth 1 (rule); re-introduced on OAuth 2
+segment,doubleclick_floodlight,2019-06-14,36bf302,unstated,2019-06-21,f1043f7,Migrate doubleclick (#141),7,artifact,monorepo migration a week later
+airbyte,source_hubspot_singer,2021-03-23,0b9b038ca4,superseded,2021-03-23,de66bf010d,"Revert ""Merge branch 'master' of github.com:airbytehq/airbyte""",0,artifact,revert of a branch merge the same day
+airbyte,source_salesforce_singer,2021-09-08,fdb4c852a8,superseded,2023-04-13,ebc907cdf7,create metadata files for all connectors (#24964),582,artifact,metadata-only directory created for all connectors
+airbyte,source_quickbooks_singer,2023-04-11,a992167f90,superseded,2023-04-13,ebc907cdf7,create metadata files for all connectors (#24964),2,artifact,metadata-only directory created for all connectors
+airbyte,source_alloydb,2023-10-06,e3e231e371,unstated,2024-01-29,3bec4f0dec,"Revert ""Remove AlloyDB phase 2: Remove entirely"" (#34624)",115,reversal,removal reverted
+airbyte,destination_kvdb,2024-02-16,588ce5627e,relocated,2024-02-16,8d924388c1,re-add destination-kvdb as archived connector (#35377),0,artifact,re-added as archived connector
+airbyte,source_mongodb,2024-03-29,4a661bb816,superseded,2026-10-27,422f6a78bf,"feat(source-mongodb)!: 3.0.0 Bulk CDK rewrite, image renamed to `airbyte/source-mongodb` (#89773)",942,successor,Bulk CDK rewrite inherits the key; not the removed implementation
+llamaindex,llama_index_embeddings_ibm,2024-06-21,a7dd0d709,unstated,2024-06-21,cae9303f8,Logan/fix ibm docs again (#14305),0,artifact,docs fix the same day
+llamaindex,llama_index_llms_ibm,2024-06-21,a7dd0d709,unstated,2024-06-21,cae9303f8,Logan/fix ibm docs again (#14305),0,artifact,docs fix the same day
+llamaindex,llama_index_graph_rag_cognee,2025-08-08,c6c5e124f,rule_noncompliant,2025-08-12,fe3c613c3,Update and fix cognee integration (#19650),4,prebid_like,removed for failing tests (rule); fixed and restored four days later
+langchain,astradb,2024-04-22,eb18f4e15,relocated,2024-08-13,ebbe60919,Add README for astradb package (#25345),113,artifact,README pointer for a relocated package
+coreboot,amd/bimini_fam10,2011-01-18,078efb5a6f,defunct,2011-01-20,8210e8972c,Features of Bimini board: RS785 SB800,2,real_other,board re-added with its feature set two days after removal
+coreboot,intel/cougar_canyon2,2015-10-03,fb50124d22,superseded,2015-10-22,bf6b83abe0,"Revert ""Remove sandybridge and ivybridge FSP code path""",19,reversal,FSP removal reverted
+coreboot,intel/mohonpeak,2015-10-03,959478a763,unmaintained,2015-10-14,58562405c8,"Revert ""Remove FSP Rangeley SOC and mohonpeak board support""",11,reversal,FSP removal reverted
+coreboot,google/slippy,2016-07-27,bc24b85e6a,defunct,2016-12-05,c12e5ae1a5,Add/Combine Haswell Chromebooks using variant board scheme,131,artifact,folded into the variant board scheme
+coreboot,aopen/dxplplusu,2022-11-07,eb76a455cd,rule_noncompliant,2022-11-09,7b73e85283,"Revert ""mb/aopen/dxplplusu: Remove board""",2,reversal,removal reverted after two days
+u-boot,lwmon5,2015-09-02,8fe11b8901,rule_noncompliant,2015-10-11,04386f656b,"Revert ""powerpc: ppc4xx: remove lwmon5 support""",39,prebid_like,maintainer reverted the removal and fixed the board to meet the rule
+u-boot,marvell/openrd,2015-09-11,7a2c1b13d7,rule_noncompliant,2015-11-10,cad0499071,Merge branch 'master' of git://git.denx.de/u-boot-arm,60,prebid_like,Revive OpenRD targets (3562936373) after conversion; merged in cad0499071
+u-boot,zipitz2,2015-09-11,49d8899ba9,rule_noncompliant,2016-03-27,f19eb15426,zipitz2: restore board support,198,prebid_like,zipitz2: restore board support after conversion
+u-boot,aries/mcvevk,2018-07-02,03b54997d5,unmaintained,2019-05-16,b51d103cab,Merge branch 'master' of git://git.denx.de/u-boot-socfpga,318,prebid_like,owner re-added the SoM and board (990ed4452c) after conversion
+u-boot,armltd/vexpress,2021-04-11,c6c26a05b8,rule_noncompliant,2021-10-04,50c84208ad,Merge branch 'next',176,real_other,reintroduced by another developer for QEMU use (15e30106ce)
+u-boot,zyxel/nsa310s,2021-07-07,aa697e6904,rule_noncompliant,2021-07-07,4ee73b00ba,"Revert ""arm: Remove nsa310s board""",0,reversal,removal reverted the same day because conversion was under way

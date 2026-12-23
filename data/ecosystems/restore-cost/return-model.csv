@@ -1,0 +1,31 @@
+model,factor,n,returned,odds_ratio,lo,hi
+main,release 3.0,280,153,6.16,2.2,17.21
+main,release 5.0,280,153,8.85,2.42,32.38
+main,commits_prior_year,280,153,2.74,1.69,4.44
+main,age_days,280,153,0.66,0.51,0.86
+main,removed_lines,280,153,0.64,0.44,0.93
+main,pbs_live,280,153,6.09,1.96,18.92
+main,adstxt_listed,280,153,1.87,0.9,3.89
+with firm size,release 3.0,280,153,5.26,1.9,14.55
+with firm size,release 5.0,280,153,7.47,2.05,27.31
+with firm size,commits_prior_year,280,153,2.77,1.7,4.5
+with firm size,age_days,280,153,0.68,0.52,0.88
+with firm size,removed_lines,280,153,0.65,0.44,0.95
+with firm size,pbs_live,280,153,5.72,1.69,19.36
+with firm size,adstxt_listed,280,153,1.64,0.77,3.48
+with firm size,firm_codes,280,153,2.53,1.39,4.61
+targeted activity,release 3.0,280,153,4.0,1.54,10.41
+targeted activity,release 5.0,280,153,2.47,1.05,5.84
+targeted activity,targeted_commit_prior_year,280,153,7.73,3.57,16.72
+targeted activity,age_days,280,153,0.91,0.68,1.21
+targeted activity,removed_lines,280,153,0.61,0.41,0.9
+targeted activity,pbs_live,280,153,6.13,1.98,18.95
+targeted activity,adstxt_listed,280,153,1.8,0.85,3.79
+both activity measures,release 3.0,280,153,4.62,1.68,12.67
+both activity measures,release 5.0,280,153,3.39,1.01,11.38
+both activity measures,targeted_commit_prior_year,280,153,5.97,1.88,18.93
+both activity measures,commits_prior_year,280,153,1.23,0.66,2.29
+both activity measures,age_days,280,153,0.88,0.65,1.19
+both activity measures,removed_lines,280,153,0.6,0.41,0.9
+both activity measures,pbs_live,280,153,6.11,1.93,19.38
+both activity measures,adstxt_listed,280,153,1.76,0.83,3.74

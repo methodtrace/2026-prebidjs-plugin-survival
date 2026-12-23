@@ -1,0 +1,309 @@
+platform,lens,year,date,units,firms,top1_share,top4_share,top10_share,hhi,firms_with_one_unit,top_firm,top_firm_units,firms_tied_at_top,top_firm_name
+pbjs,brand_modules,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_codes,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,parent_codes,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_modules,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_codes,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+all,parent_codes,2015,2015-12-31,10,10,0.1,0.4,1.0,1000.0,10,appnexus,1,10,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_modules,2016,2016-12-31,41,40,0.0488,0.122,0.2683,255.8,39,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_codes,2016,2016-12-31,46,43,0.0652,0.1522,0.2826,255.2,41,appnexus,3,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,parent_codes,2016,2016-12-31,46,43,0.0652,0.1522,0.2826,255.2,41,appnexus,3,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_modules,2016,2016-12-31,41,40,0.0488,0.122,0.2683,255.8,39,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_codes,2016,2016-12-31,46,43,0.0652,0.1522,0.2826,255.2,41,appnexus,3,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,2016,2016-12-31,46,40,0.1304,0.2174,0.3478,368.6,38,appnexus,6,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,parent_codes,2016,2016-12-31,46,43,0.0652,0.1522,0.2826,255.2,41,appnexus,3,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_modules,2017,2017-12-31,50,49,0.04,0.1,0.22,208.0,48,adkernel,2,1,AdKernel
+pbjs,brand_codes,2017,2017-12-31,75,60,0.04,0.1333,0.2933,193.8,47,appnexus,3,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes,2017,2017-12-31,75,49,0.12,0.2667,0.4267,353.8,35,appnexus,9,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,2017,2017-12-31,75,49,0.12,0.2667,0.4267,353.8,35,appnexus,9,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,2017,2017-12-31,75,49,0.12,0.2667,0.4267,353.8,35,appnexus,9,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,2017,2017-12-31,75,49,0.12,0.2667,0.4267,353.8,35,appnexus,9,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,parent_codes,2017,2017-12-31,75,59,0.04,0.1333,0.2933,197.3,45,appnexus,3,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,brand_modules,2017,2017-12-31,8,8,0.125,0.5,1.0,1250.0,8,appnexus,1,8,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,brand_codes,2017,2017-12-31,9,9,0.1111,0.4444,1.0,1111.1,9,appnexus,1,9,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes,2017,2017-12-31,9,8,0.2222,0.5556,1.0,1358.0,7,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_alias_only,2017,2017-12-31,9,8,0.2222,0.5556,1.0,1358.0,7,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_backdated,2017,2017-12-31,9,8,0.2222,0.5556,1.0,1358.0,7,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_with_unowned_libraries,2017,2017-12-31,9,8,0.2222,0.5556,1.0,1358.0,7,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,parent_codes,2017,2017-12-31,9,9,0.1111,0.4444,1.0,1111.1,9,alliance_data,1,9,alliance_data
+pbs-java,brand_modules,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,brand_codes,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_alias_only,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_backdated,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_with_unowned_libraries,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,parent_codes,2017,2017-12-31,2,2,0.5,1.0,1.0,5000.0,2,appnexus,1,2,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_modules,2017,2017-12-31,60,52,0.05,0.1667,0.3,222.2,46,appnexus,3,2,"Microsoft Advertising (AppNexus, Xandr)"
+all,brand_codes,2017,2017-12-31,86,64,0.0581,0.186,0.3256,210.9,50,appnexus,5,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes,2017,2017-12-31,86,52,0.1395,0.2907,0.4535,394.8,37,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,2017,2017-12-31,86,52,0.1395,0.2907,0.4535,394.8,37,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,2017,2017-12-31,86,52,0.1395,0.2907,0.4535,394.8,37,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,2017,2017-12-31,86,52,0.1395,0.2907,0.4535,394.8,37,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,parent_codes,2017,2017-12-31,86,63,0.0581,0.186,0.3256,213.6,48,appnexus,5,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,brand_modules,2018,2018-12-31,161,158,0.0124,0.0435,0.0807,64.4,155,adkernel,2,3,AdKernel
+pbjs,brand_codes,2018,2018-12-31,220,173,0.0227,0.0636,0.1273,69.4,134,serverbid,5,1,serverbid
+pbjs,host_codes,2018,2018-12-31,220,158,0.05,0.1273,0.2,107.9,120,appnexus,11,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,2018,2018-12-31,220,158,0.05,0.1273,0.2,107.9,120,appnexus,11,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,2018,2018-12-31,220,157,0.05,0.1273,0.2,108.3,118,appnexus,11,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,2018,2018-12-31,220,158,0.05,0.1273,0.2,107.9,120,appnexus,11,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,parent_codes,2018,2018-12-31,220,173,0.0227,0.0636,0.1227,69.0,133,serverbid,5,1,serverbid
+pbs-go,brand_modules,2018,2018-12-31,21,21,0.0476,0.1905,0.4762,476.2,21,33across,1,21,33Across
+pbs-go,brand_codes,2018,2018-12-31,22,22,0.0455,0.1818,0.4545,454.5,22,33across,1,22,33Across
+pbs-go,host_codes,2018,2018-12-31,22,21,0.0909,0.2273,0.5,495.9,20,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_alias_only,2018,2018-12-31,22,21,0.0909,0.2273,0.5,495.9,20,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_backdated,2018,2018-12-31,22,21,0.0909,0.2273,0.5,495.9,20,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,host_codes_with_unowned_libraries,2018,2018-12-31,22,21,0.0909,0.2273,0.5,495.9,20,appnexus,2,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-go,parent_codes,2018,2018-12-31,22,22,0.0455,0.1818,0.4545,454.5,22,33across,1,22,33Across
+pbs-java,brand_modules,2018,2018-12-31,21,21,0.0476,0.1905,0.4762,476.2,21,33across,1,21,33Across
+pbs-java,brand_codes,2018,2018-12-31,23,22,0.087,0.2174,0.4783,472.6,21,indexexchange,2,1,Index Exchange
+pbs-java,host_codes,2018,2018-12-31,23,21,0.087,0.2609,0.5217,510.4,19,appnexus,2,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_alias_only,2018,2018-12-31,23,21,0.087,0.2609,0.5217,510.4,19,appnexus,2,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_backdated,2018,2018-12-31,23,21,0.087,0.2609,0.5217,510.4,19,appnexus,2,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,host_codes_with_unowned_libraries,2018,2018-12-31,23,21,0.087,0.2609,0.5217,510.4,19,appnexus,2,2,"Microsoft Advertising (AppNexus, Xandr)"
+pbs-java,parent_codes,2018,2018-12-31,23,22,0.087,0.2174,0.4783,472.6,21,indexexchange,2,1,Index Exchange
+all,brand_modules,2018,2018-12-31,203,158,0.0197,0.069,0.1576,83.2,136,adkernel,4,2,AdKernel
+all,brand_codes,2018,2018-12-31,265,173,0.0189,0.0755,0.166,81.9,123,adkernel,5,4,AdKernel
+all,host_codes,2018,2018-12-31,265,158,0.0566,0.1358,0.2264,119.8,109,appnexus,15,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,2018,2018-12-31,265,158,0.0566,0.1358,0.2264,119.8,109,appnexus,15,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,2018,2018-12-31,265,157,0.0566,0.1358,0.2264,120.0,107,appnexus,15,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,2018,2018-12-31,265,158,0.0566,0.1358,0.2264,119.8,109,appnexus,15,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,parent_codes,2018,2018-12-31,265,173,0.0189,0.0717,0.1623,81.0,122,adkernel,5,3,AdKernel
+pbjs,brand_modules,2019,2019-12-31,170,165,0.0118,0.0471,0.0882,62.3,160,adkernel,2,5,AdKernel
+pbjs,brand_codes,2019,2019-12-31,231,180,0.0216,0.0649,0.1342,68.0,140,adkernel,5,1,AdKernel
+pbjs,host_codes,2019,2019-12-31,231,165,0.0519,0.1212,0.1991,102.9,125,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,2019,2019-12-31,231,165,0.0519,0.1212,0.1991,102.9,125,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,2019,2019-12-31,231,164,0.0519,0.1212,0.1991,103.6,124,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,2019,2019-12-31,231,165,0.0519,0.1212,0.1991,102.9,125,appnexus,12,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,parent_codes,2019,2019-12-31,231,181,0.0216,0.0649,0.1299,67.3,141,adkernel,5,1,AdKernel
+pbs-go,brand_modules,2019,2019-12-31,48,45,0.0417,0.1458,0.2708,234.4,42,adkernel,2,3,AdKernel
+pbs-go,brand_codes,2019,2019-12-31,49,46,0.0408,0.1429,0.2653,229.1,43,adkernel,2,3,AdKernel
+pbs-go,host_codes,2019,2019-12-31,49,45,0.0408,0.1633,0.2857,237.4,41,adkernel,2,4,AdKernel
+pbs-go,host_codes_alias_only,2019,2019-12-31,49,45,0.0408,0.1633,0.2857,237.4,41,adkernel,2,4,AdKernel
+pbs-go,host_codes_backdated,2019,2019-12-31,49,45,0.0408,0.1633,0.2857,237.4,41,adkernel,2,4,AdKernel
+pbs-go,host_codes_with_unowned_libraries,2019,2019-12-31,49,45,0.0408,0.1633,0.2857,237.4,41,adkernel,2,4,AdKernel
+pbs-go,parent_codes,2019,2019-12-31,49,46,0.0408,0.1429,0.2653,229.1,43,adkernel,2,3,AdKernel
+pbs-java,brand_modules,2019,2019-12-31,43,41,0.0465,0.1395,0.2791,254.2,39,adkernel,2,2,AdKernel
+pbs-java,brand_codes,2019,2019-12-31,45,42,0.0444,0.1556,0.2889,251.9,39,adkernel,2,3,AdKernel
+pbs-java,host_codes,2019,2019-12-31,45,41,0.0444,0.1778,0.3111,261.7,37,adkernel,2,4,AdKernel
+pbs-java,host_codes_alias_only,2019,2019-12-31,45,41,0.0444,0.1778,0.3111,261.7,37,adkernel,2,4,AdKernel
+pbs-java,host_codes_backdated,2019,2019-12-31,45,41,0.0444,0.1778,0.3111,261.7,37,adkernel,2,4,AdKernel
+pbs-java,host_codes_with_unowned_libraries,2019,2019-12-31,45,41,0.0444,0.1778,0.3111,261.7,37,adkernel,2,4,AdKernel
+pbs-java,parent_codes,2019,2019-12-31,45,42,0.0444,0.1556,0.2889,251.9,39,adkernel,2,3,AdKernel
+all,brand_modules,2019,2019-12-31,261,173,0.023,0.0728,0.1418,80.3,127,adkernel,6,2,AdKernel
+all,brand_codes,2019,2019-12-31,325,188,0.0277,0.0769,0.1538,77.2,115,adkernel,9,1,AdKernel
+all,host_codes,2019,2019-12-31,325,173,0.0492,0.1231,0.2,105.4,99,appnexus,16,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,2019,2019-12-31,325,173,0.0492,0.1231,0.2,105.4,99,appnexus,16,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,2019,2019-12-31,325,172,0.0492,0.1231,0.2,105.8,98,appnexus,16,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,2019,2019-12-31,325,173,0.0492,0.1231,0.2,105.4,99,appnexus,16,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,parent_codes,2019,2019-12-31,325,189,0.0277,0.0769,0.1508,76.4,116,adkernel,9,1,AdKernel
+pbjs,brand_modules,2020,2020-12-31,279,270,0.0108,0.0323,0.0681,38.4,262,bidphysics,3,1,bidphysics
+pbjs,brand_codes,2020,2020-12-31,380,294,0.0158,0.05,0.1026,42.7,227,adkernel,6,1,AdKernel
+pbjs,host_codes,2020,2020-12-31,380,270,0.0342,0.0921,0.15,62.5,201,appnexus,13,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_alias_only,2020,2020-12-31,380,270,0.0342,0.0921,0.15,62.5,201,appnexus,13,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_backdated,2020,2020-12-31,380,261,0.0342,0.1026,0.1684,68.0,192,appnexus,13,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,host_codes_with_unowned_libraries,2020,2020-12-31,380,270,0.0342,0.0921,0.15,62.5,201,appnexus,13,1,"Microsoft Advertising (AppNexus, Xandr)"
+pbjs,parent_codes,2020,2020-12-31,380,292,0.0158,0.05,0.1026,42.9,223,adkernel,6,1,AdKernel
+pbs-go,brand_modules,2020,2020-12-31,91,87,0.022,0.0879,0.1538,119.6,83,adkernel,2,4,AdKernel
+pbs-go,brand_codes,2020,2020-12-31,92,87,0.0217,0.087,0.163,120.5,82,adkernel,2,5,AdKernel
+pbs-go,host_codes,2020,2020-12-31,92,87,0.0217,0.087,0.163,120.5,82,adkernel,2,5,AdKernel
+pbs-go,host_codes_alias_only,2020,2020-12-31,92,87,0.0217,0.087,0.163,120.5,82,adkernel,2,5,AdKernel
+pbs-go,host_codes_backdated,2020,2020-12-31,92,87,0.0217,0.087,0.163,120.5,82,adkernel,2,5,AdKernel
+pbs-go,host_codes_with_unowned_libraries,2020,2020-12-31,92,87,0.0217,0.087,0.163,120.5,82,adkernel,2,5,AdKernel
+pbs-go,parent_codes,2020,2020-12-31,92,85,0.0217,0.087,0.1848,125.2,78,adkernel,2,7,AdKernel
+pbs-java,brand_modules,2020,2020-12-31,91,87,0.022,0.0879,0.1538,119.6,83,adkernel,2,4,AdKernel
+pbs-java,brand_codes,2020,2020-12-31,94,87,0.0213,0.0851,0.1809,122.2,80,33across,2,7,33Across
+pbs-java,host_codes,2020,2020-12-31,94,87,0.0213,0.0851,0.1809,122.2,80,33across,2,7,33Across
+pbs-java,host_codes_alias_only,2020,2020-12-31,94,87,0.0213,0.0851,0.1809,122.2,80,33across,2,7,33Across
+pbs-java,host_codes_backdated,2020,2020-12-31,94,87,0.0213,0.0851,0.1809,122.2,80,33across,2,7,33Across
+pbs-java,host_codes_with_unowned_libraries,2020,2020-12-31,94,87,0.0213,0.0851,0.1809,122.2,80,33across,2,7,33Across
+pbs-java,parent_codes,2020,2020-12-31,94,85,0.0213,0.0851,0.2021,126.8,76,33across,2,9,33Across
+all,brand_modules,2020,2020-12-31,461,283,0.013,0.0477,0.0911,48.5,192,adkernel,6,2,AdKernel
+all,brand_codes,2020,2020-12-31,566,306,0.0177,0.0495,0.1025,47.3,175,adkernel,10,1,AdKernel
+all,host_codes,2020,2020-12-31,566,283,0.03,0.0813,0.136,60.4,149,appnexus,17,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_alias_only,2020,2020-12-31,566,283,0.03,0.0813,0.136,60.4,149,appnexus,17,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_backdated,2020,2020-12-31,566,279,0.03,0.0866,0.1431,62.3,145,appnexus,17,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,host_codes_with_unowned_libraries,2020,2020-12-31,566,283,0.03,0.0813,0.136,60.4,149,appnexus,17,1,"Microsoft Advertising (AppNexus, Xandr)"
+all,parent_codes,2020,2020-12-31,566,304,0.0177,0.0512,0.1078,48.4,174,adkernel,10,1,AdKernel
+pbjs,brand_modules,2021,2021-12-31,251,242,0.012,0.0398,0.0757,43.3,235,gjirafa,3,2,Gjirafa
+pbjs,brand_codes,2021,2021-12-31,360,283,0.0306,0.0667,0.1167,49.5,229,adkernel,11,1,AdKernel
+pbjs,host_codes,2021,2021-12-31,360,242,0.0667,0.1417,0.2056,103.4,183,adkernel,24,1,AdKernel
+pbjs,host_codes_alias_only,2021,2021-12-31,360,242,0.0667,0.1417,0.2056,103.4,183,adkernel,24,1,AdKernel
+pbjs,host_codes_backdated,2021,2021-12-31,360,232,0.0667,0.1556,0.2278,111.9,172,adkernel,24,1,AdKernel
+pbjs,host_codes_with_unowned_libraries,2021,2021-12-31,360,242,0.0667,0.1417,0.2056,103.4,183,adkernel,24,1,AdKernel
+pbjs,parent_codes,2021,2021-12-31,360,279,0.0306,0.0667,0.1222,50.6,222,adkernel,11,1,AdKernel
+pbs-go,brand_modules,2021,2021-12-31,131,126,0.0153,0.0611,0.1145,82.2,121,adkernel,2,5,AdKernel
+pbs-go,brand_codes,2021,2021-12-31,141,131,0.0284,0.078,0.1418,85.0,124,yahoo,4,1,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-go,host_codes,2021,2021-12-31,141,126,0.0284,0.0922,0.1773,93.1,116,adtelligent,4,2,Adtelligent
+pbs-go,host_codes_alias_only,2021,2021-12-31,141,126,0.0284,0.0922,0.1773,93.1,116,adtelligent,4,2,Adtelligent
+pbs-go,host_codes_backdated,2021,2021-12-31,141,126,0.0284,0.0922,0.1773,93.1,116,adtelligent,4,2,Adtelligent
+pbs-go,host_codes_with_unowned_libraries,2021,2021-12-31,141,126,0.0284,0.0922,0.1773,93.1,116,adtelligent,4,2,Adtelligent
+pbs-go,parent_codes,2021,2021-12-31,141,128,0.0284,0.078,0.1631,88.0,118,yahoo,4,1,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,brand_modules,2021,2021-12-31,128,123,0.0156,0.0625,0.1172,84.2,118,adkernel,2,5,AdKernel
+pbs-java,brand_codes,2021,2021-12-31,136,127,0.0294,0.0735,0.1397,86.5,120,yahoo,4,1,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,host_codes,2021,2021-12-31,136,123,0.0294,0.0882,0.1691,94.1,114,adtelligent,4,2,Adtelligent
+pbs-java,host_codes_alias_only,2021,2021-12-31,136,123,0.0294,0.0882,0.1691,94.1,114,adtelligent,4,2,Adtelligent
+pbs-java,host_codes_backdated,2021,2021-12-31,136,123,0.0294,0.0882,0.1691,94.1,114,adtelligent,4,2,Adtelligent
+pbs-java,host_codes_with_unowned_libraries,2021,2021-12-31,136,123,0.0294,0.0882,0.1691,94.1,114,adtelligent,4,2,Adtelligent
+pbs-java,parent_codes,2021,2021-12-31,136,124,0.0294,0.0809,0.1618,90.8,115,yahoo,4,1,"Yahoo (AOL, Oath, Verizon Media)"
+all,brand_modules,2021,2021-12-31,510,274,0.0137,0.0451,0.0863,48.0,146,yahoo,7,1,"Yahoo (AOL, Oath, Verizon Media)"
+all,brand_codes,2021,2021-12-31,637,314,0.0235,0.0612,0.1099,48.4,157,adkernel,15,1,AdKernel
+all,host_codes,2021,2021-12-31,637,274,0.044,0.1115,0.1695,74.3,119,adkernel,28,1,AdKernel
+all,host_codes_alias_only,2021,2021-12-31,637,274,0.044,0.1115,0.1695,74.3,119,adkernel,28,1,AdKernel
+all,host_codes_backdated,2021,2021-12-31,637,271,0.044,0.1115,0.179,76.3,114,adkernel,28,1,AdKernel
+all,host_codes_with_unowned_libraries,2021,2021-12-31,637,274,0.044,0.1115,0.1695,74.3,119,adkernel,28,1,AdKernel
+all,parent_codes,2021,2021-12-31,637,310,0.0235,0.0675,0.1209,50.3,154,adkernel,15,1,AdKernel
+pbjs,brand_modules,2022,2022-12-31,304,292,0.0099,0.0296,0.0691,35.7,281,gjirafa,3,1,Gjirafa
+pbjs,brand_codes,2022,2022-12-31,440,341,0.0295,0.0636,0.1091,43.0,272,adkernel,13,1,AdKernel
+pbjs,host_codes,2022,2022-12-31,440,292,0.0659,0.1341,0.1955,92.4,218,adkernel,29,1,AdKernel
+pbjs,host_codes_alias_only,2022,2022-12-31,440,292,0.0659,0.1341,0.1955,92.4,218,adkernel,29,1,AdKernel
+pbjs,host_codes_backdated,2022,2022-12-31,440,271,0.0659,0.1545,0.2273,107.3,194,adkernel,29,1,AdKernel
+pbjs,host_codes_with_unowned_libraries,2022,2022-12-31,440,292,0.0659,0.1341,0.1955,92.4,218,adkernel,29,1,AdKernel
+pbjs,parent_codes,2022,2022-12-31,440,335,0.0295,0.0636,0.1114,44.2,265,adkernel,13,1,AdKernel
+pbs-go,brand_modules,2022,2022-12-31,152,144,0.0132,0.0526,0.1184,72.7,136,adkernel,2,8,AdKernel
+pbs-go,brand_codes,2022,2022-12-31,165,152,0.0182,0.0606,0.1333,71.6,141,apacdex,3,2,Apacdex (Valueimpression)
+pbs-go,host_codes,2022,2022-12-31,165,144,0.0364,0.0848,0.1576,84.8,129,adtelligent,6,1,Adtelligent
+pbs-go,host_codes_alias_only,2022,2022-12-31,165,144,0.0364,0.0848,0.1576,84.8,129,adtelligent,6,1,Adtelligent
+pbs-go,host_codes_backdated,2022,2022-12-31,165,144,0.0364,0.0848,0.1576,84.8,129,adtelligent,6,1,Adtelligent
+pbs-go,host_codes_with_unowned_libraries,2022,2022-12-31,165,144,0.0364,0.0848,0.1576,84.8,129,adtelligent,6,1,Adtelligent
+pbs-go,parent_codes,2022,2022-12-31,165,146,0.0182,0.0606,0.1333,76.0,129,apacdex,3,2,Apacdex (Valueimpression)
+pbs-java,brand_modules,2022,2022-12-31,142,136,0.0141,0.0563,0.1127,76.4,130,adkernel,2,6,AdKernel
+pbs-java,brand_codes,2022,2022-12-31,160,145,0.025,0.075,0.15,78.1,134,yahoo,4,1,"Yahoo (AOL, Oath, Verizon Media)"
+pbs-java,host_codes,2022,2022-12-31,160,136,0.0437,0.1062,0.1875,97.7,122,adtelligent,7,1,Adtelligent
+pbs-java,host_codes_alias_only,2022,2022-12-31,160,136,0.0437,0.1062,0.1875,97.7,122,adtelligent,7,1,Adtelligent
+pbs-java,host_codes_backdated,2022,2022-12-31,160,136,0.0437,0.1062,0.1875,97.7,122,adtelligent,7,1,Adtelligent
+pbs-java,host_codes_with_unowned_libraries,2022,2022-12-31,160,136,0.0437,0.1062,0.1875,97.7,122,adtelligent,7,1,Adtelligent
+pbs-java,parent_codes,2022,2022-12-31,160,139,0.025,0.0813,0.1562,83.6,123,yahoo,4,1,"Yahoo (AOL, Oath, Verizon Media)"
+all,brand_modules,2022,2022-12-31,598,325,0.01,0.0385,0.0819,40.9,180,adkernel,6,3,AdKernel
+all,brand_codes,2022,2022-12-31,765,374,0.0222,0.0549,0.0967,41.0,190,adkernel,17,1,AdKernel
+all,host_codes,2022,2022-12-31,765,325,0.0431,0.1059,0.1634,68.6,145,adkernel,33,1,AdKernel
+all,host_codes_alias_only,2022,2022-12-31,765,325,0.0431,0.1059,0.1634,68.6,145,adkernel,33,1,AdKernel
+all,host_codes_backdated,2022,2022-12-31,765,317,0.0431,0.1163,0.1778,72.5,133,adkernel,33,1,AdKernel
+all,host_codes_with_unowned_libraries,2022,2022-12-31,765,325,0.0431,0.1059,0.1634,68.6,145,adkernel,33,1,AdKernel
+all,parent_codes,2022,2022-12-31,765,367,0.0222,0.0549,0.1085,43.4,188,adkernel,17,1,AdKernel
+pbjs,brand_modules,2023,2023-12-31,349,332,0.0086,0.0287,0.063,31.8,317,brightcom,3,2,Compass
+pbjs,brand_codes,2023,2023-12-31,507,395,0.0237,0.0552,0.0927,35.9,316,adkernel,12,1,AdKernel
+pbjs,host_codes,2023,2023-12-31,507,332,0.0651,0.1243,0.1893,86.4,247,adkernel,33,1,AdKernel
+pbjs,host_codes_alias_only,2023,2023-12-31,507,332,0.0651,0.1243,0.1893,86.4,247,adkernel,33,1,AdKernel
+pbjs,host_codes_backdated,2023,2023-12-31,507,302,0.0651,0.1598,0.2367,113.2,218,adkernel,33,1,AdKernel
+pbjs,host_codes_with_unowned_libraries,2023,2023-12-31,507,332,0.0651,0.1243,0.1893,86.4,247,adkernel,33,1,AdKernel
+pbjs,parent_codes,2023,2023-12-31,507,390,0.0237,0.0552,0.0947,36.7,310,adkernel,12,1,AdKernel
+pbs-go,brand_modules,2023,2023-12-31,188,179,0.0106,0.0426,0.1011,58.3,170,adkernel,2,9,AdKernel
+pbs-go,brand_codes,2023,2023-12-31,215,196,0.014,0.0419,0.0977,55.2,178,apacdex,3,1,Apacdex (Valueimpression)
+pbs-go,host_codes,2023,2023-12-31,215,179,0.0372,0.0977,0.1581,79.0,157,project_limelight,8,1,Limelight Digital
+pbs-go,host_codes_alias_only,2023,2023-12-31,215,179,0.0372,0.0977,0.1581,79.0,157,project_limelight,8,1,Limelight Digital
+pbs-go,host_codes_backdated,2023,2023-12-31,215,179,0.0372,0.0977,0.1581,79.0,157,project_limelight,8,1,Limelight Digital
+pbs-go,host_codes_with_unowned_libraries,2023,2023-12-31,215,179,0.0372,0.0977,0.1581,79.0,157,project_limelight,8,1,Limelight Digital
+pbs-go,parent_codes,2023,2023-12-31,215,190,0.014,0.0465,0.1023,58.2,167,apacdex,3,2,Apacdex (Valueimpression)
+pbs-java,brand_modules,2023,2023-12-31,182,174,0.011,0.044,0.0989,59.8,166,adkernel,2,8,AdKernel
+pbs-java,brand_codes,2023,2023-12-31,215,193,0.014,0.0512,0.107,57.3,174,33across,3,3,33Across
+pbs-java,host_codes,2023,2023-12-31,215,174,0.0372,0.1163,0.1814,86.3,152,prebid_genericbidder,8,1,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_alias_only,2023,2023-12-31,215,174,0.0372,0.1163,0.1814,86.3,152,prebid_genericbidder,8,1,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_backdated,2023,2023-12-31,215,174,0.0372,0.1163,0.1814,86.3,152,prebid_genericbidder,8,1,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_with_unowned_libraries,2023,2023-12-31,215,174,0.0372,0.1163,0.1814,86.3,152,prebid_genericbidder,8,1,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,parent_codes,2023,2023-12-31,215,188,0.014,0.0558,0.1116,59.9,165,33across,3,4,33Across
+all,brand_modules,2023,2023-12-31,719,370,0.0083,0.0334,0.0737,35.5,187,adkernel,6,4,AdKernel
+all,brand_codes,2023,2023-12-31,937,438,0.0171,0.0416,0.08,33.6,206,adkernel,16,1,AdKernel
+all,host_codes,2023,2023-12-31,937,370,0.0395,0.1003,0.1558,60.1,151,adkernel,37,1,AdKernel
+all,host_codes_alias_only,2023,2023-12-31,937,370,0.0395,0.1003,0.1558,60.1,151,adkernel,37,1,AdKernel
+all,host_codes_backdated,2023,2023-12-31,937,363,0.0395,0.1099,0.175,66.8,144,adkernel,37,1,AdKernel
+all,host_codes_with_unowned_libraries,2023,2023-12-31,937,370,0.0395,0.1003,0.1558,60.1,151,adkernel,37,1,AdKernel
+all,parent_codes,2023,2023-12-31,937,431,0.0171,0.0448,0.0864,35.3,204,adkernel,16,1,AdKernel
+pbjs,brand_modules,2024,2024-12-31,405,386,0.0074,0.0222,0.0519,27.1,368,gjirafa,3,1,Gjirafa
+pbjs,brand_codes,2024,2024-12-31,610,473,0.023,0.0492,0.082,30.6,378,adkernel,14,1,AdKernel
+pbjs,host_codes,2024,2024-12-31,610,341,0.0689,0.1754,0.2492,129.4,243,adkernel,42,1,AdKernel
+pbjs,host_codes_alias_only,2024,2024-12-31,610,386,0.0689,0.1246,0.1902,87.1,285,adkernel,42,1,AdKernel
+pbjs,host_codes_backdated,2024,2024-12-31,610,338,0.0689,0.1803,0.2541,134.2,240,adkernel,42,1,AdKernel
+pbjs,host_codes_with_unowned_libraries,2024,2024-12-31,610,338,0.0689,0.1754,0.2492,129.6,238,adkernel,42,1,AdKernel
+pbjs,parent_codes,2024,2024-12-31,610,467,0.023,0.0492,0.0852,31.2,370,adkernel,14,1,AdKernel
+pbs-go,brand_modules,2024,2024-12-31,224,213,0.0089,0.0357,0.0893,49.0,202,adkernel,2,11,AdKernel
+pbs-go,brand_codes,2024,2024-12-31,263,238,0.0114,0.038,0.0837,45.8,215,adkernel,3,2,AdKernel
+pbs-go,host_codes,2024,2024-12-31,263,213,0.0418,0.1027,0.1635,74.2,186,project_limelight,11,1,Limelight Digital
+pbs-go,host_codes_alias_only,2024,2024-12-31,263,213,0.0418,0.1027,0.1635,74.2,186,project_limelight,11,1,Limelight Digital
+pbs-go,host_codes_backdated,2024,2024-12-31,263,213,0.0418,0.1027,0.1635,74.2,186,project_limelight,11,1,Limelight Digital
+pbs-go,host_codes_with_unowned_libraries,2024,2024-12-31,263,213,0.0418,0.1027,0.1635,74.2,186,project_limelight,11,1,Limelight Digital
+pbs-go,parent_codes,2024,2024-12-31,263,230,0.0152,0.0494,0.0951,49.3,202,equativ,4,1,Equativ (Smart AdServer)
+pbs-java,brand_modules,2024,2024-12-31,220,209,0.0091,0.0364,0.0909,50.0,198,adkernel,2,11,AdKernel
+pbs-java,brand_codes,2024,2024-12-31,271,242,0.0111,0.0406,0.0849,45.6,216,33across,3,3,33Across
+pbs-java,host_codes,2024,2024-12-31,271,209,0.0406,0.1292,0.1956,87.0,180,prebid_genericbidder,11,2,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_alias_only,2024,2024-12-31,271,209,0.0406,0.1292,0.1956,87.0,180,prebid_genericbidder,11,2,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_backdated,2024,2024-12-31,271,209,0.0406,0.1292,0.1956,87.0,180,prebid_genericbidder,11,2,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,host_codes_with_unowned_libraries,2024,2024-12-31,271,209,0.0406,0.1292,0.1956,87.0,180,prebid_genericbidder,11,2,Prebid Server Java GenericBidder (shared code; not a firm)
+pbs-java,parent_codes,2024,2024-12-31,271,234,0.0111,0.0443,0.0923,48.3,202,33across,3,5,33Across
+all,brand_modules,2024,2024-12-31,849,430,0.0071,0.0283,0.066,30.4,210,adkernel,6,6,AdKernel
+all,brand_codes,2024,2024-12-31,1144,523,0.0166,0.0367,0.0708,28.5,236,adkernel,19,1,AdKernel
+all,host_codes,2024,2024-12-31,1144,415,0.0411,0.1189,0.1827,69.2,153,adkernel,47,1,AdKernel
+all,host_codes_alias_only,2024,2024-12-31,1144,430,0.0411,0.1014,0.1617,59.2,169,adkernel,47,1,AdKernel
+all,host_codes_backdated,2024,2024-12-31,1144,414,0.0411,0.1206,0.1853,70.5,152,adkernel,47,1,AdKernel
+all,host_codes_with_unowned_libraries,2024,2024-12-31,1144,412,0.0411,0.1189,0.1827,69.2,148,adkernel,47,1,AdKernel
+all,parent_codes,2024,2024-12-31,1144,516,0.0166,0.0411,0.0795,30.2,237,adkernel,19,1,AdKernel
+pbjs,brand_modules,2025,2025-12-31,455,434,0.0066,0.0242,0.0505,24.3,416,gjirafa,3,3,Gjirafa
+pbjs,brand_codes,2025,2025-12-31,702,552,0.0199,0.0456,0.0769,26.4,451,adkernel,14,1,AdKernel
+pbjs,host_codes,2025,2025-12-31,702,374,0.0783,0.1994,0.2835,152.7,265,teqblaze,55,1,TeqBlazeSalesAgent
+pbjs,host_codes_alias_only,2025,2025-12-31,702,434,0.067,0.1425,0.2151,91.3,324,adkernel,47,1,AdKernel
+pbjs,host_codes_backdated,2025,2025-12-31,702,374,0.0783,0.1994,0.2835,152.7,265,teqblaze,55,1,TeqBlazeSalesAgent
+pbjs,host_codes_with_unowned_libraries,2025,2025-12-31,702,367,0.0783,0.1994,0.2835,153.4,255,teqblaze,55,1,TeqBlazeSalesAgent
+pbjs,parent_codes,2025,2025-12-31,702,547,0.0199,0.0456,0.0798,26.8,444,adkernel,14,1,AdKernel
+pbs-go,brand_modules,2025,2025-12-31,262,247,0.0115,0.0344,0.0802,42.8,233,bold_win,3,1,Boldwin
+pbs-go,brand_codes,2025,2025-12-31,341,304,0.0088,0.0352,0.0792,36.9,274,adkernel,3,7,AdKernel
+pbs-go,host_codes,2025,2025-12-31,341,247,0.0469,0.1173,0.1994,82.3,210,project_limelight,16,1,Limelight Digital
+pbs-go,host_codes_alias_only,2025,2025-12-31,341,247,0.0469,0.1173,0.1994,82.3,210,project_limelight,16,1,Limelight Digital
+pbs-go,host_codes_backdated,2025,2025-12-31,341,247,0.0469,0.1173,0.1994,82.3,210,project_limelight,16,1,Limelight Digital
+pbs-go,host_codes_with_unowned_libraries,2025,2025-12-31,341,247,0.0469,0.1173,0.1994,82.3,210,project_limelight,16,1,Limelight Digital
+pbs-go,parent_codes,2025,2025-12-31,341,295,0.0117,0.0381,0.0909,39.3,260,equativ,4,1,Equativ (Smart AdServer)
+pbs-java,brand_modules,2025,2025-12-31,251,239,0.012,0.0359,0.0837,44.0,228,bold_win,3,1,Boldwin
+pbs-java,brand_codes,2025,2025-12-31,342,301,0.0088,0.0351,0.0819,37.6,268,33across,3,8,33Across
+pbs-java,host_codes,2025,2025-12-31,342,239,0.0468,0.1287,0.2135,89.4,199,project_limelight,16,1,Limelight Digital
+pbs-java,host_codes_alias_only,2025,2025-12-31,342,239,0.0468,0.1287,0.2135,89.4,199,project_limelight,16,1,Limelight Digital
+pbs-java,host_codes_backdated,2025,2025-12-31,342,239,0.0468,0.1287,0.2135,89.4,199,project_limelight,16,1,Limelight Digital
+pbs-java,host_codes_with_unowned_libraries,2025,2025-12-31,342,239,0.0468,0.1287,0.2135,89.4,199,project_limelight,16,1,Limelight Digital
+pbs-java,parent_codes,2025,2025-12-31,342,292,0.0117,0.038,0.0906,40.0,254,equativ,4,1,Equativ (Smart AdServer)
+all,brand_modules,2025,2025-12-31,968,481,0.0072,0.0258,0.0599,27.2,229,bold_win,7,1,Boldwin
+all,brand_codes,2025,2025-12-31,1385,610,0.0144,0.0361,0.0686,24.8,260,adkernel,20,1,AdKernel
+all,host_codes,2025,2025-12-31,1385,455,0.0484,0.1458,0.231,89.5,159,teqblaze,67,1,TeqBlazeSalesAgent
+all,host_codes_alias_only,2025,2025-12-31,1385,481,0.0412,0.1213,0.1949,69.6,187,adkernel,57,1,AdKernel
+all,host_codes_backdated,2025,2025-12-31,1385,455,0.0484,0.1458,0.231,89.5,159,teqblaze,67,1,TeqBlazeSalesAgent
+all,host_codes_with_unowned_libraries,2025,2025-12-31,1385,448,0.0484,0.1458,0.231,89.7,149,teqblaze,67,1,TeqBlazeSalesAgent
+all,parent_codes,2025,2025-12-31,1385,603,0.0144,0.039,0.0751,26.1,262,adkernel,20,1,AdKernel
+pbjs,brand_modules,2026,2026-12-20,557,521,0.0108,0.0269,0.0485,21.1,492,nexx360,6,1,Nexx360
+pbjs,brand_codes,2026,2026-12-20,806,648,0.0174,0.0323,0.0596,20.9,536,nexx360,14,1,Nexx360
+pbjs,host_codes,2026,2026-12-20,806,445,0.0881,0.1985,0.2816,148.2,330,teqblaze,71,1,TeqBlazeSalesAgent
+pbjs,host_codes_alias_only,2026,2026-12-20,806,521,0.0484,0.1303,0.1948,69.5,401,adkernel,39,1,AdKernel
+pbjs,host_codes_backdated,2026,2026-12-20,806,445,0.0881,0.1985,0.2816,148.2,330,teqblaze,71,1,TeqBlazeSalesAgent
+pbjs,host_codes_with_unowned_libraries,2026,2026-12-20,806,435,0.0881,0.1985,0.2816,149.0,316,teqblaze,71,1,TeqBlazeSalesAgent
+pbjs,parent_codes,2026,2026-12-20,806,643,0.0174,0.0323,0.062,21.3,529,nexx360,14,1,Nexx360
+pbs-go,brand_modules,2026,2026-12-07,287,270,0.0105,0.0314,0.0732,39.2,254,bold_win,3,1,Boldwin
+pbs-go,brand_codes,2026,2026-12-07,415,366,0.0072,0.0289,0.0699,30.8,326,adkernel,3,9,AdKernel
+pbs-go,host_codes,2026,2026-12-07,415,270,0.0651,0.1855,0.2795,135.5,231,teqblaze,27,1,TeqBlazeSalesAgent
+pbs-go,host_codes_alias_only,2026,2026-12-07,415,270,0.0651,0.1855,0.2795,135.5,231,teqblaze,27,1,TeqBlazeSalesAgent
+pbs-go,host_codes_backdated,2026,2026-12-07,415,270,0.0651,0.1855,0.2795,135.5,231,teqblaze,27,1,TeqBlazeSalesAgent
+pbs-go,host_codes_with_unowned_libraries,2026,2026-12-07,415,270,0.0651,0.1855,0.2795,135.5,231,teqblaze,27,1,TeqBlazeSalesAgent
+pbs-go,parent_codes,2026,2026-12-07,415,357,0.0096,0.0313,0.0747,32.5,312,equativ,4,1,Equativ (Smart AdServer)
+pbs-java,brand_modules,2026,2026-12-17,271,255,0.0111,0.0332,0.0775,41.5,240,bold_win,3,1,Boldwin
+pbs-java,brand_codes,2026,2026-12-17,376,326,0.008,0.0319,0.0771,34.9,285,33across,3,9,33Across
+pbs-java,host_codes,2026,2026-12-17,376,255,0.0452,0.1277,0.2128,86.2,206,project_limelight,17,1,Limelight Digital
+pbs-java,host_codes_alias_only,2026,2026-12-17,376,255,0.0452,0.1277,0.2128,86.2,206,project_limelight,17,1,Limelight Digital
+pbs-java,host_codes_backdated,2026,2026-12-17,376,255,0.0452,0.1277,0.2128,86.2,206,project_limelight,17,1,Limelight Digital
+pbs-java,host_codes_with_unowned_libraries,2026,2026-12-17,376,255,0.0452,0.1277,0.2128,86.2,206,project_limelight,17,1,Limelight Digital
+pbs-java,parent_codes,2026,2026-12-17,376,318,0.0106,0.0346,0.0824,36.6,272,equativ,4,1,Equativ (Smart AdServer)
+all,brand_modules,2026,head,1115,565,0.0072,0.0242,0.0565,23.8,285,nexx360,8,1,Nexx360
+all,brand_codes,2026,head,1597,706,0.0113,0.0288,0.0595,21.1,298,nexx360,18,1,Nexx360
+all,host_codes,2026,head,1597,521,0.0689,0.1678,0.2492,109.5,201,teqblaze,110,1,TeqBlazeSalesAgent
+all,host_codes_alias_only,2026,head,1597,565,0.0407,0.124,0.206,70.7,245,project_limelight,65,1,Limelight Digital
+all,host_codes_backdated,2026,head,1597,521,0.0689,0.1678,0.2492,109.5,201,teqblaze,110,1,TeqBlazeSalesAgent
+all,host_codes_with_unowned_libraries,2026,head,1597,513,0.0689,0.1678,0.2492,109.7,189,teqblaze,110,1,TeqBlazeSalesAgent
+all,parent_codes,2026,head,1597,699,0.0113,0.0313,0.0639,22.0,299,nexx360,18,1,Nexx360

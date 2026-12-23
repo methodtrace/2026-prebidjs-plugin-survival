@@ -1,0 +1,58 @@
+platform,adapter_id,exit_date,reason,marked_date,detail,source
+otel-contrib,exporter/awsxrayexporter,2019-12-16,reverted,,revert of the initial add (#41); re-added two days later,#72 subject
+otel-contrib,receiver/jaegerlegacyreceiver,2020-07-07,superseded,,legacy TChannel Jaeger protocol dropped,#397 subject
+otel-contrib,receiver/zipkinscribereceiver,2020-07-07,superseded,,Zipkin Scribe transport dropped,#410 subject
+otel-contrib,exporter/lightstepexporter,2020-08-26,firm_request,,"Lightstep employee: remove legacy exporter, we accept OTLP natively now",#828 body and author
+otel-contrib,exporter/signalfxcorrelationexporter,2020-12-14,merged_same_firm,,correlation moved into the Splunk signalfx exporter config,#1795 body
+otel-contrib,receiver/stanzareceiver,2021-02-18,restructure,,moved into an internal package (pkg/stanza); not a user-facing exit,#2376 subject
+otel-contrib,exporter/jaegerthrifthttpexporter,2021-07-02,superseded,,removed by a maintainer; restored 2021-11-01 on user request for platforms without gRPC (#5666),#4089 and #5666
+otel-contrib,exporter/uptraceexporter,2021-08-09,firm_request,,Uptrace (in PR text): we added native OTLP support,#4458 body
+otel-contrib,exporter/stackdriverexporter#2,2022-04-14,alias_removed,2021-03-16,deprecated wrapper kept after the rename to googlecloudexporter (#2677) and then removed,#9274 subject
+otel-contrib,exporter/newrelicexporter,2022-05-10,firm_request,2022-01-21,deprecation notice added by a New Relic engineer (#7284),#7284 and #9894
+otel-contrib,receiver/couchbasereceiver,2022-06-01,unfinished,,never finished,#10482 subject
+otel-contrib,exporter/observiqexporter,2022-07-14,firm_request,2022-06-13,deprecated by the vendor (observIQ/Blue Medora),#10977 and #12408
+otel-contrib,exporter/awsprometheusremotewriteexporter,2022-08-10,unstated,,removed in a batch of deprecated components; who deprecated it not traced,#13173 body
+otel-contrib,exporter/elasticexporter,2022-08-10,unstated,,removed in a batch of deprecated components; who deprecated it not traced,#13173 body
+otel-contrib,exporter/honeycombexporter,2022-08-10,unstated,,removed in a batch of deprecated components; who deprecated it not traced,#13173 body
+otel-contrib,extension/headerssetter,2022-10-19,alias_removed,,old module path removed after the rename to headerssetterextension,#14973 subject
+otel-contrib,exporter/humioexporter,2023-01-24,unstated,2022-12-15,deprecated by a maintainer without a stated reason (#17023),#17023 and #17438
+otel-contrib,extension/fluentbitextension,2023-02-10,superseded,,deprecated over 6 months and not shipped in the contrib image,#18505 body
+otel-contrib,receiver/promtailreceiver,2023-02-14,unstated,2023-02-13,deprecated one day before removal; reason not in commit text,#18534 and #18524
+otel-contrib,receiver/dotnetdiagnosticsreceiver,2023-05-03,unmaintained,2023-04-10,unmaintained component removed,#20740 and #20346
+otel-contrib,receiver/prometheusexecreceiver,2023-08-02,superseded,,deprecated over a year before removal,#24740 body
+otel-contrib,exporter/jaegerexporter,2023-09-12,superseded,2023-02-13,Jaeger exporters deprecated after Jaeger accepted OTLP (spec issue 3551),#18503 and #26546
+otel-contrib,exporter/jaegerthrifthttpexporter,2023-09-12,superseded,2023-02-13,Jaeger exporters deprecated after Jaeger accepted OTLP (spec issue 3551),#18503 and #26546
+otel-contrib,extension/encodingextension,2023-09-29,restructure,,split into extension/encoding/* codec extensions in the same commit,#27092 file list
+otel-contrib,exporter/parquetexporter,2023-10-10,unstated,2023-10-03,deprecated a week before removal; reason not in commit text,#27290 and #27285
+otel-contrib,exporter/tanzuobservabilityexporter,2024-01-03,firm_request,2023-08-23,deprecated by a VMware engineer with a removal date,#25904 and #30184
+otel-contrib,processor/servicegraphprocessor,2024-02-02,superseded,2023-11-17,replaced by servicegraphconnector; code moved into the connector,#29324 and #30149
+otel-contrib,processor/datadogprocessor,2024-02-05,merged_same_firm,2023-08-18,deprecated in favor of the Datadog connector,#25437 and #31037
+otel-contrib,receiver/filereceiver,2024-02-08,unfinished,,never advanced beyond development status,#31051 body
+otel-contrib,processor/spanmetricsprocessor,2024-02-29,superseded,2023-03-17,replaced by spanmetricsconnector,#19751 and #31508
+otel-contrib,extension/httpforwarder,2024-02-29,alias_removed,,old module path removed; httpforwarderextension continues,#31501 body
+otel-contrib,exporter/f5cloudexporter,2024-03-01,firm_abandoned,2024-02-12,deprecated after F5 said it no longer maintains the component,#31186 body
+otel-contrib,exporter/dynatraceexporter,2024-04-11,firm_request,2023-07-06,deprecation note added by a Dynatrace engineer,#23992 and #32278
+otel-contrib,exporter/skywalkingexporter,2024-07-05,unmaintained,2024-01-26,marked unmaintained then removed,#30781 and #33907
+otel-contrib,exporter/instanaexporter,2024-09-24,unstated,2024-09-09,deprecated by an outside contributor following the Jaeger precedent; vendor role not traced,#35052 and #35367
+otel-contrib,receiver/googlecloudspannerreceiver,2024-10-22,unmaintained,2024-06-04,removed as unmaintained; restored 8 days later by a Google engineer with new code owners (#35998),#33382 #35724 #35998
+otel-contrib,extension/tpmextension,2025-05-21,unfinished,,unused scaffolding,#40125 subject
+otel-contrib,exporter/kineticaexporter,2025-07-22,unmaintained,2025-05-14,unmaintained component removed,#40064 and #41427
+otel-contrib,exporter/lokiexporter,2025-07-26,superseded,2025-03-03,deprecated after Loki accepted OTLP natively (core issue 12359),#38311 and #41413
+otel-contrib,processor/routingprocessor,2025-08-20,unmaintained,2025-07-18,no active code owners; routingconnector replaces it,#41425 and #42154
+otel-contrib,receiver/awscloudwatchmetricsreceiver,2025-08-26,unmaintained,2025-01-21,marked unmaintained then removed,#36570 and #42238
+otel-contrib,exporter/opencensusexporter,2025-08-28,superseded,2025-08-22,OpenCensus sunset; deprecated for 6 months,#42172 and #42239
+otel-contrib,receiver/opencensusreceiver,2025-08-28,superseded,2025-08-22,OpenCensus sunset; deprecated for 6 months,#42172 and #42239
+otel-contrib,receiver/sapmreceiver,2025-09-05,firm_request,2025-03-03,Splunk's own SAPM protocol deprecated by a Splunk engineer,#38144 and #41411
+otel-contrib,extension/observer/ecstaskobserver,2025-11-04,unmaintained,2025-05-14,unmaintained component removed,#40064 and #43818
+otel-contrib,exporter/carbonexporter,2025-11-27,unmaintained,2023-06-14,lost its code owner; followed the unmaintained process,#23379 and #44532
+otel-contrib,receiver/bigipreceiver,2026-02-19,unmaintained,,unmaintained component removed,#46040 subject
+otel-contrib,exporter/sapmexporter,2026-03-02,firm_request,2025-12-19,Splunk's own SAPM exporter deprecated by a Splunk engineer,#45062 and #46555
+otel-contrib,receiver/k8slogreceiver,2026-03-03,unmaintained,2025-11-27,marked unmaintained; removed after the 3-month window,#44578 and #46544
+otel-contrib,processor/datadogsemanticsprocessor,2026-03-13,firm_request,2026-02-12,never left development; removed without replacement with a pointer to Datadog support,#46052 and #46893
+otel-contrib,processor/dnslookupprocessor,2026-04-23,unfinished,,skeleton that never left development,#47874 body
+otel-contrib,exporter/googlesecopsexporter,2026-05-29,reverted,,donation cancelled; revert of the skeleton add,#48740 body
+otel-contrib,extension/jmxmetricsextension,2026-07-10,unstated,2026-01-30,JMX receiver deprecated by an outside contributor; replacement not stated in commit text,#45741 and #49478
+otel-contrib,extension/observer/kafkatopicsobserver,2026-08-07,superseded,2026-05-08,replaced by kafkareceiver topic regex; code owner approved,#48218 and #50025
+otel-contrib,exporter/mezmoexporter,2026-09-11,firm_request,2026-07-31,Mezmo accepts OTLP/HTTP directly,#49977 and #50932
+otel-contrib,receiver/wavefrontreceiver,2026-09-25,unstated,2026-02-15,deprecated by a maintainer; reason not in commit text,#46087 and #51397
+otel-contrib,receiver/signalfxreceiver,2026-10-26,firm_request,2026-08-12,Splunk's own SignalFx receiver deprecated by a Splunk engineer,#50201 and #51934

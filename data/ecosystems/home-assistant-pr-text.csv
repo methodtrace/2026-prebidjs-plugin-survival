@@ -1,0 +1,229 @@
+pr,title,labels
+13663,Enable config entries,cla-signed|core|integration: config|integration: config\_entry\_example|small-pr
+22175,Remove iliad_italy,breaking-change|cla-signed|in progress|integration: iliad\_italy|remove-platform|small-pr
+22698,Remove aws_* notify platforms,cla-signed|in progress|integration: aws\_lambda|integration: aws\_sns|integration: aws\_sqs|remove-platform|small-pr
+22699,Add manifests,cla-signed|in progress
+22710,Remove deprecated Insteon components,breaking-change|cla-signed|in progress|integration: insteon\_local|integration: insteon\_plm|integration: mobile\_app|small-pr
+22944,Remove introduction component,breaking-change|cla-signed|core|has-tests|in progress|integration: introduction|small-pr
+23531,Merge netatmo_public sensor into the netatmo integration,breaking-change|cla-signed|docs-missing|integration: netatmo|integration: netatmo\_public|remove-platform
+24468,"Uber API is going away on June 13, 2019, remove component",breaking-change|cla-signed|integration: uber|remove-platform|small-pr
+25971,edp_redy: remove component,breaking-change|cla-signed|integration: edp\_redy|remove-platform|small-pr
+26035,Remove the googlehome integration,breaking-change|cla-signed|integration: googlehome|remove-platform|small-pr
+26041,Remove the ruter integration,breaking-change|cla-signed|integration: ruter|remove-platform|small-pr
+26762,"Revert ""Add transport data from maps.yandex.ru api""",cla-signed|core|has-tests|integration: yandex\_transport|remove-platform|small-pr
+26819,Remove deprecated sytadin integration (ADR-0004),breaking-change|cla-signed|docs-missing|integration: sytadin|remove-platform|small-pr
+26822,Remove deprecated fedex integration (ADR-0004),breaking-change|cla-signed|docs-missing|integration: fedex|remove-platform|small-pr
+26823,Remove deprecated usps integration (ADR-0004),breaking-change|cla-signed|integration: usps|remove-platform|small-pr
+26824,Remove deprecated ups integration (ADR-0004),breaking-change|cla-signed|integration: ups|remove-platform|small-pr
+26826,Remove deprecated srp_energy integration (ADR-0004),breaking-change|cla-signed|has-tests|integration: srp\_energy|remove-platform|small-pr
+26847,Remove deprecated linksys_ap integration (ADR-0004),breaking-change|cla-signed|docs-missing|integration: linksys\_ap|remove-platform|small-pr
+27399,Remove hipchat,Hacktoberfest|breaking-change|cla-signed|integration: hipchat|remove-platform|small-pr
+27407,Remove hydroquebec integration (ADR-0004),Hacktoberfest|cla-signed|has-tests|integration: hydroquebec|remove-platform|small-pr
+27934,Remove stride,Hacktoberfest|breaking-change|cla-signed|integration: stride|remove-platform|small-pr
+28286,Remove GTT component,Hacktoberfest|cla-signed|integration: gtt|remove-platform|small-pr
+29745,Remove Tahoma component ,breaking-change|cla-signed|integration: tahoma|remove-platform|small-pr
+30738,Removes Cisco Spark integration,breaking-change|cla-signed|integration: ciscospark|remove-platform|small-pr
+30902,Remove PostNL component as it is no longer working,breaking-change|cla-signed|integration: postnl|remove-platform|small-pr
+31046,Remove hook integration,breaking-change|cla-signed|integration: hook|remove-platform|small-pr
+31160,Remove Owlet component,breaking-change|by-code-owner|cla-signed|integration: owlet|remove-platform|small-pr
+31359,Drop fritzdect integration,breaking-change|cla-signed|integration: fritzdect|remove-platform|small-pr
+31525,Remove the liveboxplaytv integration (ADR0004),breaking-change|cla-signed|integration: liveboxplaytv|remove-platform|small-pr
+31921,Remove duke_energy integration (ADR-0004),breaking-change|cla-signed|integration: duke\_energy|remove-platform|small-pr
+32024,Remove weblink integration,breaking-change|cla-signed|core|has-tests|integration: demo|integration: weblink|small-pr
+32028,Remove history_graph integration,breaking-change|cla-signed|core|has-tests|integration: demo|integration: history\_graph|small-pr
+33056,Remove alarmdotcom integration (ADR-0004),breaking-change|cla-signed|integration: alarmdotcom|remove-platform|small-pr
+33066,Remove mopar integration (ADR-0004),breaking-change|cla-signed|integration: mopar|remove-platform|small-pr
+34497,Remove Pushetta integration,breaking-change|cla-signed|integration: pushetta|remove-platform|small-pr|type: breaking-change
+34501,Remove Yahoo Weather integration,breaking-change|cla-signed|has-tests|integration: yweather|remove-platform|small-pr|type: breaking-change
+34586,Remove fortigate integration,breaking-change|by-code-owner|cla-signed|docs-missing|integration: fortigate|remove-platform|small-pr|stale|type: breaking-change
+35029,Remove Automatic integration,breaking-change|breaking-change old|cla-signed|has-tests|integration: automatic|remove-platform|small-pr
+35926,Remove WWLLN integration,breaking-change|by-code-owner|cla-signed|integration: wwlln|remove-platform|small-pr
+36347,Remove gearbest integration (ADR-0004),breaking-change|cla-signed|integration: gearbest|remove-platform|small-pr
+36380,"Remove wunderlist, platform is decommissioned",breaking-change|cla-signed|integration: wunderlist|small-pr
+37012,Remove lockitron integration,breaking-change|cla-signed|integration: lockitron|remove-platform|small-pr
+38565,Remove Linky integration,breaking-change|by-code-owner|cherry-picked|cla-signed|integration: linky|remove-platform|small-pr
+38736,Remove prezzibenzina integration (ADR-0004),breaking-change|cla-signed|integration: prezzibenzina|remove-platform|small-pr
+39247,Remove yr integration after a request from yr.no,breaking-change|by-code-owner|cla-signed|has-tests|integration: yr|remove-platform|small-pr
+40762,"Remove TekSavvy Component, no longer available",breaking-change|cla-error|cla-recheck|cla-signed|has-tests|integration: teksavvy|remove-platform|small-pr
+41941,Remove BOM integration because it uses webscraping,Hacktoberfest|cla-signed|integration: bom|remove-platform|small-pr
+43010,Remove iAlarm integration (ADR-0004),breaking-change|cla-signed|integration: ialarm|remove-platform|small-pr
+43200,Remove yessssms integration,bugfix|by-code-owner|cla-signed|docs-missing|has-tests|integration: yessssms|small-pr
+43452,Remove salt integration for webscraping,breaking-change|cla-signed|integration: salt|remove-platform|small-pr
+43809,Remove Ubee Router integration (ADR-0004),breaking-change|cla-signed|integration: ubee|remove-platform|small-pr
+44478,Fully remove Avri integration,breaking-change|by-code-owner|cla-signed|has-tests|integration: avri|remove-platform|small-pr
+44748,Remove deprecated PTVSD integration,breaking-change|cla-signed|core|has-tests|integration: ptvsd|small-pr
+45600,Remove Nuimo integration,breaking-change|cla-needed|cla-signed|integration: nuimo\_controller|small-pr
+46312,Remove defunct Crime Reports integration,breaking-change|cla-signed|integration: crimereports|remove-platform|small-pr
+46482,Remove deprecated Synology integration,breaking-change|cla-signed|integration: synology|remove-platform|small-pr
+46484,Remove deprecated xfinity integration,breaking-change|cla-signed|code-quality|integration: xfinity|remove-platform|small-pr
+46615,Remove defunct CoinMarketCap integration,cla-signed|has-tests|integration: coinmarketcap|remove-platform|small-pr
+47218,Remove griddy integration,by-code-owner|cla-signed|docs-missing|integration: griddy|remove-platform|small-pr
+48594,Remove Geizhals integration (ADR-0004),breaking-change|cla-signed|integration: geizhals|remove-platform|small-pr
+48677,Remove Social Blade integration (ADR-0004),breaking-change|cla-signed|integration: socialblade|remove-platform|small-pr
+50069,Remove deprecated LIFX Legacy integration,breaking-change|cla-signed|integration: lifx\_legacy|remove-platform|small-pr
+50292,Remove the N26 integration,breaking-change|cla-signed|integration: n26|remove-platform|small-pr
+50361,Remove defunct Spot Crime integration,breaking-change|cla-signed|integration: spotcrime|remove-platform|small-pr
+52264,Merge fritzbox_netmonitor integration into fritz,breaking-change|by-code-owner|cla-signed|docs-missing|integration: fritz|integration: fritzbox\_netmonitor|new-feature|remove-platform
+52808,Remove garmin_connect integration,almost-done|breaking-change|by-code-owner|cla-signed|integration: garmin\_connect|remove-platform|small-pr
+52999,Remove defunct Weather Underground integration,breaking-change|cla-signed|has-tests|integration: wunderground|remove-platform|small-pr
+53704,"Revert ""Add Automate Pulse Hub v2 support (#39501)""",cherry-picked|cla-signed|docs-missing|has-tests|integration: automate|remove-platform|small-pr
+55917,Remove Trackr integration (API removed),breaking-change|cla-signed|integration: trackr|remove-platform|small-pr
+55988,Remove Tesla integration,breaking-change|by-code-owner|cla-signed|integration: tesla|remove-platform|small-pr
+56991,Remove Essent integration,Hacktoberfest|breaking-change|by-code-owner|cla-signed|integration: essent|remove-platform|small-pr|smash
+57136,Remove Huawei Router (ADR-0004),Hacktoberfest|any opened issues|breaking-change|cla-signed|docs-missing|integration: huawei\_router|remove-platform|second-opinion-wanted|small-pr|smash
+57634,Remove deprecated Wink integration,Hacktoberfest|breaking-change|cla-signed|core|integration: discovery|integration: wink|remove-platform|small-pr|smash
+57638,Remove deprecated Lyft integration,Hacktoberfest|breaking-change|cla-signed|integration: lyft|remove-platform|small-pr|smash
+57926,Nello removal,Hacktoberfest|breaking-change|cla-signed|integration: nello|remove-platform|small-pr|smash
+59380,IOTA removal,breaking-change|cla-error|cla-signed|integration: iota|remove-platform|small-pr
+59401,Remove Dyson integration,breaking-change|cla-signed|has-tests|integration: dyson|remove-platform|small-pr
+59629,Remove mychevy component,breaking-change|cla-signed|docs-missing|integration: mychevy|remove-platform|small-pr|smash
+61130,"Revert ""Add Open-Meteo integration (#60379)""",cla-signed|has-tests|integration: open\_meteo|remove-platform|small-pr
+61175,Remove loopenergy integration,breaking-change|cherry-picked|cla-signed|integration: loopenergy|remove-platform|small-pr
+62607,Remove TaHoma integration,breaking-change|cla-signed|integration: tahoma|remove-platform|small-pr
+63406,Remove deprecated Arduino integration,breaking-change|cla-signed|integration: arduino|remove-platform|small-pr|smash
+63839,Remove ee brightbox integration,breaking-change|cla-signed|has-tests|remove-platform|small-pr
+65741,Remove deprecated GNTP integration,breaking-change|cla-signed|integration: gntp|remove-platform|small-pr
+67158,Remove deprecated APNS integration,breaking-change|cla-signed|core|integration: apns|integration: notify|remove-platform|small-pr|smash
+67160,Remove deprecated BeagleBone Black GPIO integration,breaking-change|cla-signed|integration: bbb\_gpio|remove-platform|small-pr
+67161,Remove deprecated BH1750 integration,breaking-change|cla-signed|integration: bh1750|remove-platform|small-pr
+67165,Remove deprecated Blinkt! integration,breaking-change|cla-signed|integration: blinkt|remove-platform|small-pr
+67167,Remove deprecated Time of Flight integration,breaking-change|cla-signed|integration: tof|remove-platform|small-pr
+67176,Remove deprecated Sensirion SHT31 integration,breaking-change|cla-signed|integration: sht31|remove-platform|small-pr|smash
+67177,Remove deprecated Orange Pi GPIO integration,breaking-change|cla-signed|integration: orangepi\_gpio|remove-platform|small-pr
+67185,Remove deprecated Bosch BME280 Environmental Sensor integration,breaking-change|cla-signed|integration: bme280|remove-platform|small-pr
+67186,Remove deprecated MH-Z19 CO2 Sensor integration,breaking-change|cla-signed|has-tests|integration: mhz19|remove-platform|small-pr
+67187,Remove deprecated pigpio Daemon PWM LED integration,breaking-change|cla-signed|integration: rpi\_gpio\_pwm|remove-platform|small-pr|smash
+67188,Remove deprecated pi4ioe5v9xxxx IO Expander integration,breaking-change|cla-signed|integration: pi4ioe5v9xxxx|remove-platform|small-pr|smash
+67189,Remove deprecated Media Player Classic Home Cinema (MPC-HC) integration,breaking-change|cla-signed|integration: mpchc|remove-platform|small-pr|smash
+67221,Remove deprecated (old) Z-Wave integration,breaking-change|cla-signed|core|integration: config|integration: zwave|remove-platform|small-pr
+67227,Remove deprecated Piglow integration,breaking-change|cla-signed|integration: piglow|remove-platform|small-pr|smash
+67272,Remove deprecated Sense HAT integration,breaking-change|cla-signed|integration: sensehat|remove-platform|small-pr
+67273,Remove deprecated Bosch BME680 Environmental Sensor integration,breaking-change|cla-signed|integration: bme680|remove-platform|small-pr
+67274,Remove deprecated PCAL9535A I/O Expander integration,breaking-change|cla-signed|integration: pcal9535a|remove-platform|small-pr|smash
+67276,Remove deprecated DHT Sensor integration,breaking-change|cla-signed|integration: dht|remove-platform|small-pr
+67277,Remove deprecated Enviro pHAT integration,breaking-change|cla-signed|integration: envirophat|remove-platform|small-pr
+67279,Remove deprecated HTU21D(F) Sensor integration,breaking-change|cla-signed|integration: htu21d|remove-platform|small-pr
+67280,Remove deprecated Bosch BMP280 Environmental Sensor integration,breaking-change|cla-signed|integration: bmp280|remove-platform|small-pr
+67281,Remove deprecated MCP23017 I/O Expander integration,breaking-change|cla-signed|integration: mcp23017|remove-platform|small-pr
+67282,Remove deprecated PiFace Digital I/O (PFIO) integration,breaking-change|cla-signed|integration: rpi\_pfio|remove-platform|small-pr|smash
+67283,Remove deprecated Raspberry Pi RF integration,breaking-change|cla-signed|integration: rpi\_rf|remove-platform|small-pr
+67380,Remove deprecated Raspihats integration,breaking-change|cla-signed|integration: raspihats|remove-platform|small-pr
+67641,"Revert ""Add update integration (#66552)""",cla-signed|core|has-tests|integration: default\_config|integration: update|small-pr
+67874,Remove SmartHab integration,breaking-change|by-code-owner|cla-signed|integration: smarthab|remove-platform|small-pr|smash
+68054,Remove deprecated OpenZWave integration,breaking-change|cla-signed|integration: ozw|remove-platform|small-pr|smash
+68981,Remove deprecated Updater integration,breaking-change|cla-signed|core|integration: updater|remove-platform|small-pr|smash
+69939,Remove digital loggers integration,breaking-change|cla-signed|integration: digitalloggers|remove-platform|small-pr
+70330,Remove broken Arlo component,breaking-change|cla-signed|code-quality|has-tests|integration: arlo|remove-platform|small-pr
+71777,Remove deprecated Raspberry Pi GPIO integration,breaking-change|cla-signed|integration: rpi\_gpio|remove-platform|small-pr
+73083,Remove iAlarm XR integration,breaking-change|by-code-owner|cla-signed|has-tests|integration: ialarm\_xr|remove-platform|small-pr
+73527,Remove Somfy integration,breaking-change|by-code-owner|cla-signed|integration: somfy|remove-platform|small-pr
+75502,Remove XBee integration,breaking-change|cla-signed|integration: xbee|remove-platform|small-pr|smash
+75505,Remove SoChain integration,breaking-change|cla-signed|integration: sochain|remove-platform|small-pr|smash
+75508,Remove Google Play Music Desktop Player (GPMDP) integration,breaking-change|cla-signed|integration: gpmdp|remove-platform|small-pr|smash
+78427,Remove Ambee integration,breaking-change|by-code-owner|cla-signed|integration: ambee|remove-platform|small-pr|smash
+78432,Remove U.S. Citizenship and Immigration Services (USCIS) integration,breaking-change|cla-signed|integration: uscis|remove-platform|small-pr|smash
+78700,Remove deprecated Flu Near You integration,breaking-change|by-code-owner|cla-signed|integration: flunearyou|remove-platform|small-pr
+78901,Retire climacell entirely,breaking-change|by-code-owner|cla-signed|code-quality|docs-missing|has-tests|integration: climacell|integration: tomorrowio|new-feature|remove-platform|small-pr
+82645,Remove Google Chat/Hangouts integration,Quality Scale: No score|breaking-change|cla-signed|core|integration: hangouts|remove-platform|small-pr
+84236,Remove Deutsche Bahn integration,Quality Scale: No score|breaking-change|cla-signed|integration: deutsche\_bahn|remove-platform|small-pr
+85544,Removes OpenALPR Local integration,Quality Scale: No score|Quality Scale: internal|breaking-change|cla-signed|core|integration: demo|integration: openalpr\_local|remove-platform|small-pr
+86616,Remove Almond integration,Quality Scale: No score|breaking-change|cla-signed|integration: almond|small-pr
+90277,Remove Magicseaweed,Quality Scale: No score|breaking-change|cla-signed|integration: magicseaweed|remove-platform|small-pr
+90322,Remove Darksky integration,Quality Scale: No score|breaking-change|cherry-picked|cla-signed|deprecation|integration: darksky
+90592,Remove xbox_live integration,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|core|integration: xbox\_live|remove-platform|small-pr
+90934,Remove the coronavirus integration,Quality Scale: No score|breaking-change|cla-signed|has-tests|integration: coronavirus|remove-platform|small-pr|smash
+94129,Remove goalfeed integration,Quality Scale: No score|breaking-change|cherry-picked|cla-signed|integration: goalfeed|noteworthy|small-pr
+94363,Remove senseme integration,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|integration: senseme|remove-platform|small-pr
+94698,Remove eq3btsmart integration,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|core|integration: eq3btsmart|remove-platform|small-pr|smash|stale
+96355,Remove the virtual integration for ultraloq,Quality Scale: No score|bugfix|cla-signed|core|integration: ultraloq|small-pr
+96856,Remove legacy discovery integration,Quality Scale: internal|breaking-change|ci-full-run|cla-signed|core|has-tests|integration: discovery|small-pr
+96868,Remove miflora integration,Quality Scale: No score|breaking-change|cla-signed|integration: miflora|remove-platform|small-pr|smash
+96869,Remove mitemp_bt integration,Quality Scale: No score|breaking-change|cla-signed|integration: mitemp\_bt|remove-platform|small-pr|smash
+99484,Remove imap_email_content integration,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|has-tests|integration: imap|integration: imap\_email\_content|remove-platform|small-pr
+101233,Remove imap_email_content integration,Hacktoberfest|Quality Scale: No score|breaking-change|by-code-owner|cla-signed|cleanup|has-tests|integration: imap|integration: imap\_email\_content|remove-platform|small-pr
+102224,Remove Shiftr integration,Hacktoberfest|Quality Scale: No score|breaking-change|cla-signed|integration: shiftr|small-pr
+104819,"Revert ""Add Komfovent (#95722)""",Quality Scale: No score|cherry-picked|cla-signed|has-tests|integration: komfovent|remove-platform|small-pr
+107005,Drop facebox integration,Quality Scale: No score|breaking-change|cla-signed|has-tests|integration: facebox|remove-platform|small-pr
+113455,Remove OpenCV integration,Quality Scale: No score|breaking-change|cla-signed|integration: opencv|remove-platform|small-pr
+115201,Remove Epson Workforce integration,Quality Scale: No score|breaking-change|cla-signed|core|docs-missing|integration: epsonworkforce|remove-platform|small-pr
+116410,Remove ambiclimate integration,Quality Scale: No score|breaking-change|cla-signed|has-tests|integration: ambiclimate|remove-platform|small-pr
+117477,"Revert ""Add Viam image processing integration""",Quality Scale: No score|cla-signed|has-tests|integration: viam|small-pr
+119921,Remove circuit integration,Quality Scale: No score|breaking-change|cla-signed|integration: circuit|remove-platform|small-pr
+122578,Remove UE Smart Radio integration,Quality Scale: No score|breaking-change|cla-signed|core|deprecation|integration: ue\_smart\_radio|remove-platform|small-pr|smash
+123174,Remove deprecated asterisk_mbox integration,Quality Scale: No score|breaking-change|cla-signed|integration: asterisk\_mbox|remove-platform|small-pr
+123180,Remove deprecated asterisk_cdr integration,Quality Scale: No score|breaking-change|cla-signed|core|integration: asterisk\_cdr|remove-platform|small-pr
+123727,Remove deprecated logi_circle integration,Quality Scale: No score|breaking-change|cla-signed|has-tests|integration: logi\_circle|remove-platform|small-pr
+123740,Remove deprecated mailbox platform,Quality Scale: internal|awaiting-frontend|breaking-change|cla-signed|core|has-tests|integration: mailbox|small-pr
+125900,Remove LG Thinq,Quality Scale: No score|cla-signed|core|has-tests|integration: lg\_thinq|new-feature|remove-platform|small-pr
+127278,Remove the Google Domains integration,Hacktoberfest|Quality Scale: No score|breaking-change|cla-signed|core|has-tests|integration: google\_domains|parent-merged|small-pr
+128529,Remove deprecated map integration,Hacktoberfest|Quality Scale: internal|breaking-change|cla-signed|core|has-tests|integration: map|small-pr
+128532,Remove deprecated panel_iframe integration,Hacktoberfest|Quality Scale: internal|breaking-change|cla-signed|core|has-tests|integration: panel\_iframe|small-pr
+129073,Remove bloomsky integration,Hacktoberfest|Quality Scale: No score|breaking-change|cla-signed|code-quality|integration: bloomsky
+132111,Removes previously deprecated simulated integration,Quality Scale: internal|breaking-change|cla-signed|docs-missing|has-tests|integration: simulated|remove-platform|small-pr
+132276,Remove deprecated integration dte_energy_bridge,Quality Scale: legacy|breaking-change|cla-signed|docs-missing|has-tests|integration: dte\_energy\_bridge|remove-platform|small-pr
+132569,Remove Stookalert integration,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|has-tests|integration: stookalert|remove-platform|small-pr
+144328,Remove RTSPtoWebRTC,Quality Scale: No score|breaking-change|cla-signed|has-tests|integration: rtsp\_to\_webrtc|small-pr
+147645,Remove dweet.io integration,Quality Scale: legacy|cherry-picked|cla-signed|deprecation|has-tests|integration: dweet|small-pr
+150109,Remove previously deprecated linear_garage_door,Quality Scale: No score|breaking-change|cla-signed|integration: linear\_garage\_door|remove-platform|small-pr
+150316,Remove Mercury NZ Limited virtual integration,Quality Scale: No score|breaking-change|cla-signed|integration: mercury\_nz|small-pr
+150944,Remove Arizona Public Service (APS) virtual integration,Quality Scale: No score|breaking-change|cla-signed|integration: aps|small-pr
+151504,Remove the vulcan integration,Quality Scale: No score|breaking-change|by-code-owner|cherry-picked|cla-signed|has-tests|integration: analytics\_insights|integration: vulcan|remove-platform|small-pr
+151653,Rename Google Gen AI to Google Gemini,Quality Scale: No score|cla-signed|core|integration: google\_gemini|integration: google\_generative\_ai\_conversation|new-feature|small-pr
+153560,Remove Vultr integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: vultr|remove-platform|small-pr
+153567,Remove IBM Watson IoT Platform integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|core|integration: watson\_iot|small-pr
+154902,Remove neato integration,Hacktoberfest|Quality Scale: No score|Quality Scale: internal|breaking-change|cla-signed|docs-missing|has-tests|integration: analytics\_insights|integration: homeassistant\_alerts|integration: neato|remove-platform|small-pr
+155448,Remove cups integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: cups|remove-platform|small-pr
+155449,Remove decora integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: decora|remove-platform|small-pr
+155450,Remove dlib face integrations,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: dlib\_face\_detect|integration: dlib\_face\_identify|remove-platform|small-pr
+155452,Remove eddystone temperature integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: eddystone\_temperature|remove-platform|small-pr
+155455,Remove gstreamer integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: gstreamer|remove-platform|small-pr
+155456,Remove keyboard integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: keyboard|small-pr
+155457,Remove lirc integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: lirc|small-pr
+155458,Remove pandora integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: pandora|remove-platform|small-pr
+155460,Remove sms integration,Hacktoberfest|Quality Scale: No score|breaking-change|cla-signed|has-tests|integration: sms|remove-platform|small-pr
+155461,Remove snips integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: snips|small-pr
+155462,Remove tensorflow integration,Hacktoberfest|Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: tensorflow|remove-platform|small-pr
+155469,Remove Flick Electric integration,Hacktoberfest|Quality Scale: No score|breaking-change|by-code-owner|cla-signed|has-tests|integration: analytics\_insights|integration: flick\_electric|remove-platform|small-pr
+155475,Remove Enmax Energy virtual integration,Hacktoberfest|Quality Scale: No score|breaking-change|bugfix|cherry-picked|cla-signed|integration: enmax|small-pr
+155686,Split Yale brand,cla-signed|code-quality|core|small-pr
+156879,Remove Domino's Pizza integration,Quality Scale: legacy|breaking-change|cla-signed|integration: dominos|small-pr
+157245,Remove rpi_camera,Quality Scale: legacy|breaking-change|cla-signed|integration: rpi\_camera|remove-platform|small-pr
+157246,Remove bluetooth_tracker integration,Quality Scale: legacy|breaking-change|cla-signed|integration: bluetooth\_tracker|remove-platform|small-pr
+164282,Remove Duke Energy,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|has-tests|integration: duke\_energy|small-pr
+164966,Remove disabled Tfiac integration,Quality Scale: legacy|breaking-change|cla-signed|integration: tfiac|remove-platform|small-pr
+165075,Remove broken BMW & Mini integrations,Quality Scale: No score|breaking-change|by-code-owner|cla-signed|has-tests|integration: bmw\_connected\_drive|integration: mini\_connected|quality-scale|remove-platform|small-pr
+166986,Pull out Dropbox integration,Quality Scale: bronze|bugfix|cherry-picked|cla-signed|has-tests|integration: dropbox|quality-scale|small-pr
+168232,Remove UniFi LED (`unifiled`) integration,Quality Scale: No score|Quality Scale: legacy|breaking-change|cla-signed|core|has-tests|integration: analytics\_insights|integration: unifiled|issue search|remove-platform|small-pr
+171204,Remove National Grid US virtual integration,Quality Scale: No score|breaking-change|cla-signed|integration: national\_grid\_us|small-pr
+173080,Remove broken Ampio Smog integration,Quality Scale: legacy|breaking-change|cla-signed|integration: ampio|remove-platform|small-pr
+174423,Remove tikteck integration,Quality Scale: legacy|breaking-change|cla-signed|integration: tikteck|remove-platform|small-pr
+174538,Remove Eliqonline integration,Quality Scale: legacy|breaking-change|cla-signed|integration: eliqonline|remove-platform|small-pr
+174571,Remove SCSGate integration,Quality Scale: legacy|breaking-change|cla-signed|integration: scsgate|remove-platform|small-pr
+174579,Remove Acer projector integration,Quality Scale: legacy|breaking-change|cla-signed|integration: acer\_projector|remove-platform|small-pr
+174649,Remove Avi-on integration,Quality Scale: legacy|breaking-change|cla-signed|integration: avion|remove-platform|small-pr
+174651,Remove BeeWi SmartClim,Quality Scale: legacy|breaking-change|cla-signed|integration: beewi\_smartclim|remove-platform|small-pr
+174845,Remove ThermoWorks Smoke,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: thermoworks\_smoke|remove-platform|small-pr
+174849,Remove Mycroft integration,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: mycroft|remove-platform|small-pr
+174929,Remove Greenwave Reality,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: greenwave|remove-platform|small-pr
+174933,Remove Dovado integration,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: dovado|remove-platform|small-pr
+174939,Remove Logentries,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|has-tests|integration: logentries|small-pr
+174940,Remove ATEN Rack PDU integration,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: aten\_pe|remove-platform|small-pr
+174961,Remove BlinkStick,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: blinksticklight|remove-platform|small-pr
+174967,Remove Watson TTS integration,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: watson\_tts|remove-platform|small-pr
+174970,Remove Clementine Music Player,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: clementine|remove-platform|small-pr
+174977,Remove Microsoft Face,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|core|has-tests|integration: microsoft\_face|integration: microsoft\_face\_detect|integration: microsoft\_face\_identify|remove-platform|small-pr
+175044,Remove Gitter and replace with virtual integration supported,Quality Scale: legacy|breaking-change|cherry-picked|cla-signed|integration: gitter|remove-platform|small-pr
+175677,Remove volvooncall integration,Quality Scale: legacy|breaking-change|cla-signed|integration: volvooncall|small-pr
+176618,Remove Modbus Connection integration,Quality Scale: bronze|cla-signed|code-quality|has-tests|integration: modbus\_connection|quality-scale|small-pr
+177619,Remove VLC integration,Quality Scale: legacy|breaking-change|cla-signed|core|docs-missing|integration: vlc|remove-platform|small-pr
+179929,Remove portlandgeneral virtual integration,Quality Scale: No score|cla-signed|code-quality|integration: portlandgeneral|small-pr
+183446,Remove SolarEdge Local integration,Quality Scale: legacy|breaking-change|cla-signed|core|integration: solaredge\_local|remove-platform|small-pr
+183474,Remove Travis-CI integration,Quality Scale: legacy|breaking-change|cla-signed|integration: travisci|remove-platform|small-pr
+183477,Remove Sigfox integration,Quality Scale: legacy|breaking-change|cla-signed|has-tests|integration: sigfox|remove-platform|small-pr
+183481,Remove Dublin Bus integration,Quality Scale: legacy|breaking-change|cla-signed|integration: dublin\_bus\_transport|remove-platform|small-pr
+183483,Remove Orange and Rockland Utility (ORU) integration,Quality Scale: legacy|breaking-change|cla-signed|integration: oru|remove-platform|small-pr
+183505,Remove Melnor RainCloud integration,Quality Scale: legacy|breaking-change|cla-signed|core|integration: raincloud|remove-platform|small-pr
+183507,Remove Zestimate integration,Quality Scale: legacy|breaking-change|cla-signed|integration: zestimate|remove-platform|small-pr
+183509,Remove Etherscan integration,Quality Scale: legacy|breaking-change|cla-signed|integration: etherscan|remove-platform|small-pr
+183545,Remove De Dietrich integration,Quality Scale: bronze|by-code-owner|cla-signed|code-quality|docs-missing|has-tests|integration: de\_dietrich|quality-scale|remove-platform|small-pr
+194580,"Revert ""Add Bambu Lab integration (#192828)""",Quality Scale: bronze|by-code-owner|cherry-picked|code-quality|has-tests|integration: bambu\_lab|quality-scale|remove-platform|small-pr

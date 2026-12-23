@@ -1,0 +1,121 @@
+ecosystem,pr,title
+airbyte,1103,Revive REST API Source
+airbyte,1158,Remove Braintree 
+airbyte,12595,remove base-singer and update or remove dependent modules
+airbyte,1318,rename zendesk -> zendesk support
+airbyte,1558,kill source stock ticker
+airbyte,1794,Remove Facebook Marketing API source (singer-based)
+airbyte,18011,Fix multiple breakages in the platform build
+airbyte,18179,New Source: Zoom [low-code CDK]
+airbyte,18530,🎉 New Destination: Heap Analytics [python cdk]
+airbyte,2215,🎉 New source: Native Hubspot connector
+airbyte,23325,Remove Connector Heap Analytics Destination
+airbyte,24148,🎉 Source YoutubeAnalyticsBusiness Demo: remove the `source-youtube-analytics-business` from `OSS` part 2/3
+airbyte,24324,Source Quickbooks: migrate to low-code
+airbyte,25120,Shuffled `destination-jdbc` into `bases` folder
+airbyte,25661,qa-checks: check metadata version matches dockerfile version
+airbyte,25899,Bnchrch/metadata/add missing metadata files
+airbyte,25979,Revert metadata service upload to use env var over json file for creds
+airbyte,29325,Source Shopify-OAuth: Remove demo connector from repo
+airbyte,29969,✨ Source MongoDB V2: Support incremental syncs via Debezium
+airbyte,31062,source-mysql: merge strict encrypt variant into standard main mysql source
+airbyte,31144,Remove AlloyDB phase 1: Remove from registry
+airbyte,31145,Remove AlloyDB phase 2: Remove entirely
+airbyte,31146,remove strict encrypt variant of db2
+airbyte,31148,remove strict encrypt variant of cockroack db 
+airbyte,31477,🧹 remove source-file-secure
+airbyte,31616,Gut source-postgres-strict-encrypt
+airbyte,32187,🪓 source-salesforce-singer: Delete empty source-salesforce-singer
+airbyte,32882,source-mssql: enforce SSL on Airbyte Cloud
+airbyte,34642,remove alloydb once again
+airbyte,34745,"java CDK: clean up dependencies, refactor modules"
+airbyte,35370,Archive `destination-kvdb`
+airbyte,3621,Remove old Java integration test from Stripe Singer source.
+airbyte,36700,delete source-mongodb v1
+airbyte,41069,delete scaffold sources
+airbyte,4529,🎉 Publish airbyte-native twilio connector
+airbyte,45651,destination-dev-null: merge cloud and OSS
+airbyte,46951,source-orbit (archived): remove from connectors directory
+airbyte,48369,merge mysql v2 into v1
+airbyte,50857,Destination-S3: Migrate to Bulk Load CDK
+airbyte,50968,Destination S3 Data Lake: Easier beta logistics
+airbyte,5185,:hocho: Source HTTP Request: Remove connector
+airbyte,5241,🧹  delete unused singer modules
+airbyte,5362,:tada: Add Braintree source connector
+airbyte,55684,chore: 2.0.0 release
+airbyte,5619,:tada: Salesforce Native Connector: init version
+airbyte,5629,Add skeleton for databricks destination
+airbyte,60839,chore(source-declarative-manifest): remove unused SDM code from airbyte repo
+airbyte,62887,ClickHouse V2: Release
+airbyte,6378,"🎉 Remove deprecated Google  connectors: Adwords, Search Console, Analytics"
+airbyte,65554,redelete clickhouse v2
+airbyte,6800,🧹delete marketo singer source
+airbyte,71163,refactor(destination-postgres): clean up Postgres destination code
+airbyte,75298,feat(source-clickhouse): fold strict-encrypt variant into main connector
+airbyte,75410,feat(source-oracle): fold strict-encrypt variant into main connector
+airbyte,810,remove postgres singer source
+airbyte,82703,chore: docs and connector cleanup
+airbyte,89773,"feat(source-mongodb)!: 3.0.0 Bulk CDK rewrite, image renamed to `airbyte/source-mongodb`"
+superset,29911,fix: Rename database from 'couchbasedb' to 'couchbase' in documentation and db_engine_specs
+superset,33929,feat(db): remove Rockset DB support
+superset,43712,feat(db): remove deprecated ascend.io integration
+langchain,14770,[Documentation] Updates to NVIDIA Playground/Foundation Model naming.…
+langchain,19662,"Revert ""community: added `partners/package-name` folders"""
+langchain,20221,langchain-postgres: Remove remaining README.md file
+langchain,20756,infra: rm sep repo partner dirs
+langchain,25788,databricks: mv to partner repo
+langchain,25827,ai21: migrate to external repo
+langchain,26471,robocorp: rm package (now langchain-sema4)
+langchain,27837,airbyte: remove 0.3-compatible integration from 0.3-compatible branch (master)
+langchain,29014,box: remove box readme for api docs build
+langchain,33173,docs: v1 docs updates
+langchain,35044,chore(infra): delete prompty
+n8n,10042,docs: Branding tweaks for Cal and Citrix ADC (no-changelog)
+n8n,10400,fix: Remove node (no-changelog)
+n8n,11830,feat(Execute Workflow Node): Modify execute workflow parameters
+n8n,15542,feat(core): Evaluations backend (no-changelog)
+n8n,2206,Elastic Security node
+n8n,22553,chore: Initial V2 changes
+n8n,23183,chore: Clean up references to the Start node (no-changelog)
+n8n,34327,feat: Remove dead nodes
+n8n,37709,feat!: Remove the AI Transform node and Ask AI in the Code node
+n8n,6521,fix(Brevo Node): Rename SendInBlue node to Brevo node
+authjs,1178,chore(provider): remove Mixer
+authjs,1782,build(provider): auto-generate Providers submodule
+authjs,2411,feat: improve OAuth provider configuration
+authjs,3225,fix(providers): match filename with 42 Provider's `id`
+authjs,809,feat(provider): Add Azure Active Directory B2C
+rudderstack,1797,fix: products array mapping and rename impact_radius to impact
+rudderstack,3722,refactor: rename webhook v2 destination to http
+rudderstack,5611,refactor(warehouse): remove legacy transformation implementation
+rudderstack,5837,feat: Remove Accoil destination
+llamaindex,11056,"Astra DB Vector store, package rename for naming consistency"
+llamaindex,11354,remove helper classes
+llamaindex,12408,Updating README
+llamaindex,14303,v0.10.48
+llamaindex,14404,Correct IBM watsonx.ai docs and remove WatsonX
+llamaindex,15022,Removes gradient.ai integration
+llamaindex,15156,v0.10.61
+llamaindex,16799,Logan/sambanova fix
+llamaindex,16930,Improvement/sambanova integration sambastudio
+llamaindex,17235,Remove stale packages from `main`
+llamaindex,18305,chore: move llama-index-vector-stores-myscale to stale
+llamaindex,18391,Remove Managed Index ZillizCloudPipelineIndex
+llamaindex,19099,Remove Hive Reader from main
+llamaindex,19556,All v0.13.0 changes
+llamaindex,19571,v0.13.0 release
+llamaindex,19628,remove cognee from docs/repo
+llamaindex,19880,v0.14.2
+llamaindex,20161,chore: remove multi modal llms
+llamaindex,20164,remove kuzu from repo/docs (and into stale)
+llamaindex,20522,chore: remove gemini stale packages from main
+llamaindex,21415,Remove outdated llama-index-tools-scrapegraph integration
+llamaindex,22406,Remove deprecated ipex-llm and optimum-intel IPEX integrations
+llamaindex,22855,fix: resolve a ton of security alerts
+llamaindex,22885,chore: remove stale packages from main (2026-08 dependabot cleanup)
+llamaindex,24652,"chore: retire llama-index-readers-lilac (archived upstream, unfixable critical CVEs)"
+llamaindex,24666,chore: retire llama-index-llms-gaudi and llama-index-embeddings-gaudi
+llamaindex,24668,chore: retire llama-index-postprocessor-aimon-rerank
+segment,136,Improve monorepo
+segment,537,[DEST-2724] Update facade to 3.2.7 to mitigate ReDos in trim dep 
+segment,566,AJS-Next: fix destinations with wrong aliases

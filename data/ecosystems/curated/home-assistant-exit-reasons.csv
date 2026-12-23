@@ -1,0 +1,242 @@
+platform,adapter_id,exit_date,reason,marked_date,detail,source
+home-assistant,httpinterface,2015-03-03,restructure,,hand: 'replaced by http in the 2015 rewrite',commit 9616a2292
+home-assistant,scheduler,2015-09-15,unstated,,hand: 'no PR',commit 58c3b03b7
+home-assistant,garage_door,2016-10-25,superseded,,hand: 'entity domain replaced by cover',commit 79da1ec0d
+home-assistant,hvac,2016-10-25,superseded,,hand: 'entity domain replaced by climate',commit 79da1ec0d
+home-assistant,motor,2016-10-25,superseded,,hand: 'entity domain replaced by cover',commit 79da1ec0d
+home-assistant,thermostat,2016-10-25,superseded,,hand: 'entity domain replaced by climate',commit 79da1ec0d
+home-assistant,config_entry_example,2018-04-03,restructure,,rule: 'merged commit `92bd932` into',#13663
+home-assistant,iliad_italy,2019-03-19,rule_noncompliant,,rule: 'web scrap',#22175
+home-assistant,aws_lambda,2019-04-03,restructure,,rule: 'consolidat',#22698
+home-assistant,aws_sns,2019-04-03,restructure,,rule: 'consolidat',#22698
+home-assistant,aws_sqs,2019-04-03,restructure,,rule: 'consolidat',#22698
+home-assistant,api_streams,2019-04-03,restructure,,rule: 'split',#22699
+home-assistant,insteon_local,2019-04-04,alias_removed,,hand: 'placeholder that forwarded users to insteon',#22710
+home-assistant,insteon_plm#2,2019-04-04,alias_removed,,hand: 'placeholder that forwarded users to insteon',#22710
+home-assistant,introduction,2019-04-09,superseded,,hand: 'frontend shows the card; should not be an integration',#22944
+home-assistant,netatmo_public,2019-05-08,restructure,,rule: 'Merge netatmo_public sensor into',#23531
+home-assistant,uber,2019-06-11,defunct,,"hand: 'Uber API going away June 13, 2019'",#24468
+home-assistant,edp_redy,2019-08-15,defunct,,rule: 'does not work',#25971
+home-assistant,ruter,2019-08-18,defunct,,rule: 'shut down',#26041
+home-assistant,googlehome,2019-08-20,defunct,,rule: 'broken',#26035
+home-assistant,yandex_transport,2019-09-20,reverted,,rule: 'Revert',#26762
+home-assistant,ups,2019-09-23,rule_noncompliant,,rule: 'ADR-0004',#26824
+home-assistant,usps,2019-09-23,rule_noncompliant,,rule: 'ADR-0004',#26823
+home-assistant,sytadin,2019-09-23,rule_noncompliant,,rule: 'ADR-0004',#26819
+home-assistant,srp_energy,2019-09-23,rule_noncompliant,,rule: 'ADR-0004',#26826
+home-assistant,fedex,2019-09-23,rule_noncompliant,,rule: 'ADR-0004',#26822
+home-assistant,linksys_ap,2019-09-23,rule_noncompliant,,rule: 'ADR-0004',#26847
+home-assistant,hipchat,2019-10-10,defunct,,rule: 'discontinu',#27399
+home-assistant,hydroquebec,2019-10-10,rule_noncompliant,,rule: 'ADR-0004',#27407
+home-assistant,stride,2019-10-19,defunct,,rule: 'discontinu',#27934
+home-assistant,gtt,2019-10-28,rule_noncompliant,,rule: 'web scrap',#28286
+home-assistant,tahoma,2019-12-09,superseded,,rule: 'Use the Somfy integration instead',#29745
+home-assistant,ciscospark,2020-01-13,unmaintained,,rule: 'unmaintained',#30738
+home-assistant,postnl,2020-01-17,defunct,,rule: 'no longer work',#30902
+home-assistant,hook,2020-01-22,defunct,,rule: 'shutdown',#31046
+home-assistant,owlet,2020-01-25,defunct,,"hand: 'API deprecated by the vendor, no replacement'",#31160
+home-assistant,fritzdect,2020-01-31,superseded,,hand: 'duplicate of fritzbox',#31359
+home-assistant,liveboxplaytv,2020-02-06,rule_noncompliant,,rule: 'ADR0004',#31525
+home-assistant,duke_energy,2020-02-17,rule_noncompliant,,rule: 'ADR-0004',#31921
+home-assistant,weblink,2020-02-20,superseded,,hand: 'old states UI; Lovelace cards replace it',#32024
+home-assistant,history_graph,2020-02-20,superseded,,hand: 'old states UI; Lovelace card replaces it',#32028
+home-assistant,alarmdotcom,2020-03-20,rule_noncompliant,,rule: 'ADR-0004',#33056
+home-assistant,mopar,2020-03-21,rule_noncompliant,,rule: 'ADR-0004',#33066
+home-assistant,pushetta,2020-04-21,defunct,,hand: 'service offline since September 2019',#34497
+home-assistant,yweather,2020-04-21,defunct,,rule: 'discontinu',#34501
+home-assistant,automatic,2020-05-14,defunct,,rule: 'shut down',#35029
+home-assistant,wwlln,2020-05-25,defunct,,rule: 'no longer available',#35926
+home-assistant,gearbest,2020-06-01,rule_noncompliant,,rule: 'ADR-0004',#36347
+home-assistant,wunderlist,2020-06-02,defunct,,rule: 'no longer function',#36380
+home-assistant,lockitron,2020-06-22,defunct,,rule: 'shutdown',#37012
+home-assistant,fortigate,2020-06-24,superseded,,rule: 'in favor of',#34586
+home-assistant,linky,2020-08-06,defunct,,rule: 'discontinu',#38565
+home-assistant,prezzibenzina,2020-08-11,rule_noncompliant,,rule: 'ADR-0004',#38736
+home-assistant,yr,2020-08-25,firm_request,,hand: 'removed after a request from yr.no (rule matched 'not allowed')',#39247
+home-assistant,teksavvy,2020-09-30,defunct,,rule: 'no longer available',#40762
+home-assistant,bom,2020-10-17,rule_noncompliant,,rule: 'webscrap',#41941
+home-assistant,ialarm,2020-11-09,rule_noncompliant,,rule: 'ADR-0004',#43010
+home-assistant,yessssms,2020-11-15,unstated,,hand: 'no reason in PR text',#43200
+home-assistant,salt,2020-11-20,rule_noncompliant,,rule: 'webscrap',#43452
+home-assistant,ubee,2020-12-01,rule_noncompliant,,rule: 'ADR-0004',#43809
+home-assistant,avri,2020-12-27,defunct,,rule: 'broken',#44478
+home-assistant,ptvsd,2021-01-01,unmaintained,,rule: 'library',#44748
+home-assistant,nuimo_controller,2021-02-01,defunct,,rule: 'not working',#45600
+home-assistant,crimereports,2021-02-10,defunct,,rule: 'defunct',#46312
+home-assistant,synology,2021-02-13,superseded,,hand: 'synology_dsm replaces it',#46482
+home-assistant,xfinity,2021-02-13,unstated,,hand: 'deprecated earlier; reason not in removal PR',#46484
+home-assistant,coinmarketcap,2021-02-16,defunct,,rule: 'defunct',#46615
+home-assistant,griddy,2021-03-01,defunct,,rule: 'shut down',#47218
+home-assistant,geizhals,2021-04-02,rule_noncompliant,,rule: 'ADR-0004',#48594
+home-assistant,socialblade,2021-04-04,rule_noncompliant,,rule: 'ADR-0004',#48677
+home-assistant,lifx_legacy,2021-05-04,superseded,,rule: 'use the LIFX integration instead',#50069
+home-assistant,n26,2021-05-09,defunct,,rule: 'broken',#50292
+home-assistant,spotcrime,2021-05-09,defunct,,rule: 'defunct',#50361
+home-assistant,fritzbox_netmonitor,2021-07-03,restructure,,rule: 'Merge fritzbox_netmonitor integration into',#52264
+home-assistant,wunderground,2021-07-14,defunct,,rule: 'defunct',#52999
+home-assistant,garmin_connect,2021-07-27,rule_noncompliant,,rule: 'web scrap',#52808
+home-assistant,automate,2021-07-29,reverted,,rule: 'Revert',#53704
+home-assistant,trackr,2021-09-08,defunct,,rule: 'dead',#55917
+home-assistant,tesla,2021-09-08,defunct,,hand: 'Tesla login security blocks third-party logins',#55988
+home-assistant,essent,2021-10-04,defunct,,rule: 'no longer function',#56991
+home-assistant,wink,2021-10-14,unstated,,hand: 'deprecated earlier; reason not in removal PR',#57634
+home-assistant,lyft,2021-10-14,defunct,,hand: 'impossible to obtain the needed API keys',#57638
+home-assistant,nello,2021-10-22,defunct,,rule: 'bankrupt',#57926
+home-assistant,huawei_router,2021-10-26,rule_noncompliant,,rule: 'ADR-0004',#57136
+home-assistant,dyson,2021-11-09,unstated,,"hand: 'reason only in linked issues #46400, #53801'",#59401
+home-assistant,iota,2021-11-09,defunct,,hand: 'old IOTA network no longer maintained after Chrysalis',#59380
+home-assistant,mychevy,2021-11-14,defunct,,hand: 'not working for 6 months after GM auth changes',#59629
+home-assistant,open_meteo,2021-12-06,reverted,,rule: 'Revert',#61130
+home-assistant,loopenergy,2021-12-07,defunct,,rule: 'shut down',#61175
+home-assistant,tahoma,2021-12-23,defunct,,rule: 'broken',#62607
+home-assistant,arduino,2022-01-05,superseded,,rule: 'use the Firmata integration instead',#63406
+home-assistant,ee_brightbox,2022-01-10,unstated,,hand: 'follow-up to #51069/#52304',#63839
+home-assistant,gntp,2022-02-04,defunct,,rule: 'retired',#65741
+home-assistant,apns,2022-02-24,unstated,,hand: 'deprecated earlier; reason not in removal PR',#67158
+home-assistant,tof,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67167
+home-assistant,bbb_gpio,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67160
+home-assistant,bh1750,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67161
+home-assistant,blinkt,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67165
+home-assistant,orangepi_gpio,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67177
+home-assistant,mhz19,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67186
+home-assistant,bme280,2022-02-24,rule_noncompliant,,rule: 'ADR-0019',#67185
+home-assistant,sht31,2022-02-25,rule_noncompliant,,rule: 'ADR-0019',#67176
+home-assistant,mpchc,2022-02-25,rule_noncompliant,,rule: 'ADR-0004',#67189
+home-assistant,piglow,2022-02-25,rule_noncompliant,,rule: 'ADR-0019',#67227
+home-assistant,rpi_gpio_pwm,2022-02-25,rule_noncompliant,,rule: 'ADR-0019',#67187
+home-assistant,pi4ioe5v9xxxx,2022-02-25,rule_noncompliant,,rule: 'ADR-0019',#67188
+home-assistant,rpi_rf,2022-02-26,rule_noncompliant,,rule: 'ADR-0019',#67283
+home-assistant,sensehat,2022-02-26,rule_noncompliant,,rule: 'ADR-0019',#67272
+home-assistant,dht,2022-02-26,rule_noncompliant,,rule: 'ADR-0019',#67276
+home-assistant,envirophat,2022-02-26,rule_noncompliant,,rule: 'ADR-0019',#67277
+home-assistant,htu21d,2022-02-27,rule_noncompliant,,rule: 'ADR-0019',#67279
+home-assistant,mcp23017,2022-02-27,rule_noncompliant,,rule: 'ADR-0019',#67281
+home-assistant,bmp280,2022-02-27,rule_noncompliant,,rule: 'ADR-0019',#67280
+home-assistant,bme680,2022-02-28,rule_noncompliant,,rule: 'ADR-0019',#67273
+home-assistant,raspihats,2022-02-28,rule_noncompliant,,rule: 'ADR-0019',#67380
+home-assistant,update,2022-03-07,reverted,,rule: 'Revert',#67641
+home-assistant,rpi_pfio,2022-03-12,rule_noncompliant,,rule: 'ADR-0019',#67282
+home-assistant,pcal9535a,2022-03-12,rule_noncompliant,,rule: 'ADR-0019',#67274
+home-assistant,zwave_mqtt,2022-03-14,superseded,,hand: 'OpenZWave replaced by Z-Wave JS',#68054
+home-assistant,zwave,2022-03-18,superseded,,hand: 'old Z-Wave replaced by Z-Wave JS',#67221
+home-assistant,smarthab,2022-03-20,defunct,,rule: 'shut down',#67874
+home-assistant,updater,2022-03-31,superseded,,hand: 'replaced by the analytics integration',#68981
+home-assistant,digitalloggers,2022-04-13,rule_noncompliant,,rule: 'web scrap',#69939
+home-assistant,arlo,2022-04-23,defunct,,rule: 'broken',#70330
+home-assistant,rpi_gpio,2022-05-13,rule_noncompliant,,rule: 'ADR-0019',#71777
+home-assistant,ialarm_xr,2022-06-06,firm_request,,hand: 'removed under explicit Antifurto365 request',#73083
+home-assistant,somfy,2022-06-15,defunct,,rule: 'shutdown',#73527
+home-assistant,zigbee,2022-07-20,unmaintained,,rule: 'Python 3.10',#75502
+home-assistant,sochain,2022-07-20,unmaintained,,rule: 'incompatib',#75505
+home-assistant,gpmdp,2022-07-20,unmaintained,,rule: 'analytics',#75508
+home-assistant,ambee,2022-09-14,unstated,,hand: 'deprecated earlier; reason not in removal PR',#78427
+home-assistant,uscis,2022-09-14,unstated,,hand: 'deprecated earlier; reason not in removal PR',#78432
+home-assistant,flunearyou,2022-09-21,defunct,,hand: 'no longer functioning',#78700
+home-assistant,climacell,2022-09-23,firm_rebrand,,hand: 'ClimaCell became Tomorrow.io; users move to tomorrowio',#78901
+home-assistant,hangouts,2022-11-24,defunct,,rule: 'shut down'; quality scale No score,#82645
+home-assistant,deutsche_bahn,2022-12-19,rule_noncompliant,,rule: 'webscrap'; quality scale No score,#84236
+home-assistant,openalpr_local,2023-01-17,defunct,,rule: 'doesn't work'; quality scale No score,#85544
+home-assistant,almond,2023-01-25,defunct,,rule: 'shut down'; quality scale No score,#86616
+home-assistant,magicseaweed,2023-03-25,defunct,,hand: 'not functioning'; quality scale No score,#90277
+home-assistant,xbox_live,2023-03-31,superseded,,rule: 'use the Xbox integration instead'; quality scale No score,#90592
+home-assistant,darksky,2023-04-03,defunct,,rule: 'API has been shut'; quality scale No score,#90322
+home-assistant,coronavirus,2023-04-06,defunct,,rule: 'no longer provid'; quality scale No score,#90934
+home-assistant,goalfeed,2023-06-06,defunct,,rule: 'discontinu'; quality scale No score,#94129
+home-assistant,senseme,2023-06-27,defunct,,rule: 'no longer work'; quality scale No score,#94363
+home-assistant,ultraloq,2023-07-17,alias_removed,,hand: 'virtual integration removed'; quality scale No score,#96355
+home-assistant,miflora,2023-07-18,superseded,,rule: 'replaced by'; quality scale No score,#96868
+home-assistant,mitemp_bt,2023-07-18,superseded,,rule: 'replaced by'; quality scale No score,#96869
+home-assistant,discovery,2023-07-19,superseded,,hand: 'legacy discovery logic'; quality scale internal,#96856
+home-assistant,imap_email_content,2023-09-05,reverted,,hand: 'removed and restored the next day; final removal 2023-10-02'; quality scale No score,#99484
+home-assistant,imap_email_content,2023-10-02,superseded,,hand: 'users migrated to imap'; quality scale No score,#101233
+home-assistant,shiftr,2023-10-18,defunct,,rule: 'no longer support'; quality scale No score,#102224
+home-assistant,eq3btsmart,2023-11-28,defunct,,rule: 'dead'; quality scale No score,#94698
+home-assistant,komfovent,2023-11-30,reverted,,rule: 'Revert'; quality scale No score,#104819
+home-assistant,facebox,2024-01-14,defunct,,hand: 'users can no longer get API keys; 1 installation'; quality scale No score,#107005
+home-assistant,opencv,2024-03-15,defunct,,rule: 'broken'; quality scale No score,#113455
+home-assistant,epsonworkforce,2024-04-09,rule_noncompliant,,rule: 'ADR-0004'; quality scale No score,#115201
+home-assistant,ambiclimate,2024-05-06,defunct,,"hand: 'Ambiclimate services terminated March 31, 2024'; quality scale No score",#116410
+home-assistant,viam,2024-05-15,reverted,,rule: 'Revert'; quality scale No score,#117477
+home-assistant,circuit,2024-06-19,unmaintained,,rule: 'not maintained'; quality scale No score,#119921
+home-assistant,ue_smart_radio,2024-07-29,defunct,,rule: 'shut down'; quality scale No score,#122578
+home-assistant,asterisk_cdr,2024-08-05,unstated,,hand: 'deprecated in 2024.3; reason not in removal PR'; quality scale No score,#123180
+home-assistant,asterisk_mbox,2024-08-05,unstated,,hand: 'deprecated in 2024.3; reason not in removal PR'; quality scale No score,#123174
+home-assistant,logi_circle,2024-08-12,defunct,,hand: 'Logitech stopped accepting API applications'; quality scale No score,#123727
+home-assistant,mailbox,2024-08-28,superseded,,hand: 'platform no longer used by any core integration'; quality scale internal,#123740
+home-assistant,lgthinq,2024-09-18,restructure,,hand: 'development continues as lg_thinq'; quality scale No score,#125900
+home-assistant,google_domains,2024-10-02,defunct,,hand: 'service moved to Squarespace without dynamic DNS'; quality scale No score,#127278
+home-assistant,map,2024-10-16,superseded,,hand: 'imported as a map dashboard'; quality scale internal,#128529
+home-assistant,panel_iframe,2024-10-16,superseded,,hand: 'imported as a dashboard'; quality scale internal,#128532
+home-assistant,bloomsky,2024-10-24,defunct,,rule: 'shutdown'; quality scale No score,#129073
+home-assistant,dte_energy_bridge,2024-12-05,defunct,,hand: 'no supported devices; fails on internet access'; quality scale legacy,#132276
+home-assistant,simulated,2024-12-06,unstated,,hand: 'deprecated earlier; reason not in removal PR'; quality scale internal,#132111
+home-assistant,stookalert,2024-12-09,defunct,,hand: 'upstream data source no longer updated'; quality scale No score,#132569
+home-assistant,rtsp_to_webrtc,2025-05-08,superseded,,hand: 'go2rtc replaces it'; quality scale No score,#144328
+home-assistant,dweet,2025-06-27,defunct,,rule: 'discontinu'; quality scale legacy,#147645
+home-assistant,linear_garage_door,2025-08-08,superseded,,rule: 'in favor of'; quality scale No score,#150109
+home-assistant,mercury_nz,2025-08-10,alias_removed,,hand: 'virtual integration of opower'; quality scale No score,#150316
+home-assistant,aps,2025-08-26,alias_removed,,hand: 'virtual integration of opower'; quality scale No score,#150944
+home-assistant,vulcan,2025-09-02,defunct,,rule: 'doesn't work'; quality scale No score,#151504
+home-assistant,google_gemini,2025-09-11,restructure,,hand: 'virtual integration removed in the rename to Google Gemini'; quality scale No score,#151653
+home-assistant,vultr,2025-10-03,defunct,,hand: 'API v1 offline since September 2023'; quality scale legacy,#153560
+home-assistant,watson_iot,2025-10-03,defunct,,rule: 'discontinu'; quality scale legacy,#153567
+home-assistant,neato,2025-10-29,defunct,,rule: 'shutdown'; quality scale No score,#154902
+home-assistant,tensorflow,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155462
+home-assistant,sms,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale No score,#155460
+home-assistant,pandora,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155458
+home-assistant,snips,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155461
+home-assistant,eddystone_temperature,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155452
+home-assistant,dlib_face_detect,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155450
+home-assistant,dlib_face_identify,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155450
+home-assistant,decora,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155449
+home-assistant,gstreamer,2025-10-29,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155455
+home-assistant,flick_electric,2025-10-30,defunct,,hand: 'customers moved to Meridian; API non-functional'; quality scale No score,#155469
+home-assistant,cups,2025-10-30,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155448
+home-assistant,keyboard,2025-10-30,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155456
+home-assistant,lirc,2025-10-30,rule_noncompliant,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155457
+home-assistant,yale_home,2025-11-02,restructure,,rule: 'Split',#155686
+home-assistant,enmax,2025-11-03,alias_removed,,hand: 'virtual integration of opower'; quality scale No score,#155475
+home-assistant,dominos,2025-11-21,defunct,,rule: 'no longer function'; quality scale legacy,#156879
+home-assistant,rpi_camera,2025-11-25,rule_noncompliant,,hand: 'needs system packages unavailable on supported installation types'; quality scale legacy,#157245
+home-assistant,bluetooth_tracker,2025-11-25,rule_noncompliant,,hand: 'needs system packages unavailable on supported installation types'; quality scale legacy,#157246
+home-assistant,duke_energy,2026-02-27,defunct,,hand: 'auth change broke it; core team chose not to fix'; quality scale No score,#164282
+home-assistant,tfiac,2026-03-06,unmaintained,,rule: 'dependenc'; quality scale legacy,#164966
+home-assistant,bmw_connected_drive,2026-03-08,defunct,,rule: 'broken'; quality scale No score,#165075
+home-assistant,mini_connected,2026-03-08,defunct,,rule: 'broken'; quality scale No score,#165075
+home-assistant,dropbox,2026-03-31,reverted,,hand: 'pulled before release'; quality scale bronze,#166986
+home-assistant,national_grid_us,2026-05-21,alias_removed,,hand: 'virtual integration removed'; quality scale No score,#171204
+home-assistant,tikteck,2026-06-22,unmaintained,,rule: 'library'; quality scale legacy,#174423
+home-assistant,eliqonline,2026-06-23,defunct,,rule: 'doesn't work'; quality scale legacy,#174538
+home-assistant,unifiled,2026-06-23,defunct,,rule: 'discontinu'; quality scale No score,#168232
+home-assistant,ampio,2026-06-24,defunct,,rule: 'broken'; quality scale legacy,#173080
+home-assistant,acer_projector,2026-06-24,defunct,,rule: 'broken'; quality scale legacy,#174579
+home-assistant,scsgate,2026-06-24,unmaintained,,rule: 'library'; quality scale legacy,#174571
+home-assistant,beewi_smartclim,2026-06-24,defunct,,rule: 'broken'; quality scale legacy,#174651
+home-assistant,avion,2026-06-24,unmaintained,,rule: 'dependenc'; quality scale legacy,#174649
+home-assistant,mycroft,2026-06-25,unmaintained,,rule: 'dependenc'; quality scale legacy,#174849
+home-assistant,thermoworks_smoke,2026-06-26,unmaintained,,rule: 'dependenc'; quality scale legacy,#174845
+home-assistant,greenwave,2026-06-26,defunct,,rule: 'broken'; quality scale legacy,#174929
+home-assistant,aten_pe,2026-06-26,defunct,,rule: 'broken'; quality scale legacy,#174940
+home-assistant,logentries,2026-06-26,defunct,,rule: 'doesn't work'; quality scale legacy,#174939
+home-assistant,dovado,2026-06-26,defunct,,rule: 'broken'; quality scale legacy,#174933
+home-assistant,blinksticklight,2026-06-27,unmaintained,,rule: 'dependenc'; quality scale legacy,#174961
+home-assistant,watson_tts,2026-06-27,unmaintained,,rule: 'dependenc'; quality scale legacy,#174967
+home-assistant,microsoft_face,2026-06-27,defunct,,rule: 'broken'; quality scale legacy,#174977
+home-assistant,microsoft_face_detect,2026-06-27,defunct,,rule: 'broken'; quality scale legacy,#174977
+home-assistant,microsoft_face_identify,2026-06-27,defunct,,rule: 'broken'; quality scale legacy,#174977
+home-assistant,clementine,2026-06-27,defunct,,rule: 'broken'; quality scale legacy,#174970
+home-assistant,gitter,2026-06-30,defunct,,rule: 'no longer work'; quality scale legacy,#175044
+home-assistant,modbus_connection,2026-07-16,unmaintained,,rule: 'libraries'; quality scale bronze,#176618
+home-assistant,volvooncall,2026-07-26,superseded,,rule: 'replaced by'; quality scale legacy,#175677
+home-assistant,vlc,2026-07-30,rule_noncompliant,,hand: 'relies on the deprecated Core installation method'; quality scale legacy,#177619
+home-assistant,portlandgeneral,2026-08-23,alias_removed,,hand: 'virtual integration of opower'; quality scale No score,#179929
+home-assistant,solaredge_local,2026-09-28,defunct,,rule: 'no longer work'; quality scale legacy,#183446
+home-assistant,travisci,2026-09-28,defunct,,rule: 'shut down'; quality scale legacy,#183474
+home-assistant,sigfox,2026-09-28,defunct,,rule: 'retired'; quality scale legacy,#183477
+home-assistant,dublin_bus_transport,2026-09-28,defunct,,rule: 'shut down'; quality scale legacy,#183481
+home-assistant,oru,2026-09-28,defunct,,rule: 'no longer work'; quality scale legacy,#183483
+home-assistant,zestimate,2026-09-28,defunct,,rule: 'retired'; quality scale legacy,#183507
+home-assistant,raincloud,2026-09-29,defunct,,rule: 'discontinu'; quality scale legacy,#183505
+home-assistant,etherscan,2026-09-29,defunct,,hand: 'Etherscan shut API v1; a fix was blocked by ADR-0007 (config flow first)'; quality scale legacy,#183509
+home-assistant,de_dietrich,2026-09-29,restructure,,hand: 'never released; merged with Remeha modbus'; quality scale bronze,#183545
+home-assistant,bambu_lab,2026-11-25,reverted,,rule: 'Revert'; quality scale bronze,#194580

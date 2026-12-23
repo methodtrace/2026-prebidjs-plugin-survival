@@ -1,0 +1,11 @@
+ecosystem,keys_removed_by_commit,removals,returned,share,commits
+prebid.js,1,27,3,0.1111,27
+prebid.js,2-9,18,1,0.0556,5
+prebid.js,10-49,37,2,0.0541,2
+prebid.js,50+,287,154,0.5366,3
+camel,1,159,13,0.0818,159
+camel,2-9,31,0,0.0,9
+camel,10-49,30,9,0.3,1
+other 16,1,905,55,0.0608,905
+other 16,2-9,497,9,0.0181,152
+other 16,10-49,439,10,0.0228,23

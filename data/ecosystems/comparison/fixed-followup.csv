@@ -1,0 +1,13 @@
+group,days,removals,returned,share
+prebid.js,90,330,96,0.2909
+prebid.js,365,327,135,0.4128
+prebid.js,730,318,149,0.4686
+other 16,90,1573,14,0.0089
+other 16,365,1474,24,0.0163
+other 16,730,1386,26,0.0188
+other software,90,645,8,0.0124
+other software,365,547,15,0.0274
+other software,730,460,17,0.037
+firmware,90,928,6,0.0065
+firmware,365,927,9,0.0097
+firmware,730,926,9,0.0097

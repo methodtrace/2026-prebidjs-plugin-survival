@@ -1,0 +1,57 @@
+library,kind,firm_id,basis,importers_ever,importer_ids
+adagioUtils,vendor,adagio,named after bidder code adagio,1,adagio
+adkernelUtils,vendor,adkernel,named after bidder code adkernel,2,adkernel adkerneladn
+adrelevantisUtils,vendor,adrelevantis,named after bidder code adrelevantis,5,adrelevantis pixfuture synapsehx ventes winr
+adtelligentUtils,vendor,adtelligent,named after bidder code adtelligent,3,adtarget adtelligent viewdeosdx
+adtruePwbidUtils,shared_unowned,,maintainer de-duplication across adtrue and pwbid (#16435),2,adtrue pwbid
+advangUtils,shared_unowned,,"maintainer de-duplication across advangelists, beachfront, nextroll (#16426)",4,avng beachfront nextroll nexverse
+agenticxUtils,vendor,aidigital,named after bidder code agenticx,2,adsmartx risemediatech
+alliance_gravityUtils,vendor,alliancegravity,named after bidder code alliance_gravity,1,alliance_gravity
+appnexusUtils,vendor,appnexus,named after bidder code appnexus,10,adrelevantis appnexus craft goldbach mediafuse pixfuture prisma smaato ventes winr
+audUtils,shared_unowned,,7 brands with their own maintainer domains; library not named after a firm; authors checked 2026-12-21: added in dexerto #12182 by a GitHub user later commits by a second GitHub user; no vendor name in code; web search found no firm,7,dexerto dochase ehealthcaresolutions lane4 pinelake relevatehealth tapnative
+biddoInvamiaUtils,shared_unowned,,"maintainer: ""Biddo invamia bid adapters: import common code"" (#12409)",2,biddo invamia
+blueUtils,vendor,getblue,named after bidder code blue,2,blue bms
+braveUtils,vendor,thebrave,named after bidder code brave,3,adot brave videoheroes
+cryptoUtils,generic,,"core helper, not a firm",1,sevio
+currencyUtils,generic,,"core helper, not a firm",9,amlimedia camino discovery freedomadnetwork improvedigital mediago panxo smaato superedge
+dealUtils,generic,,"core helper, not a firm",2,deepintent pubmatic
+deepintentUtils,vendor,deepintent,named after bidder code deepintent,3,deepintent relevatehealth sovrn
+dspxUtils,vendor,dspx,named after bidder code dspx,2,buyer stv
+dxUtils,vendor,dxtech,imported by dxtech only,1,dxtech
+equativUtils,vendor,equativ,named after bidder code equativ,3,equativ sharethrough smartadserver
+ferioUtils,vendor,ferio,named after bidder code ferio,2,ferio lunamediahb
+floxisUtils,vendor,floxis,named after bidder code floxis,2,adapex floxis
+fpdUtils,generic,,"core helper, not a firm",7,cwire discovery eclickads greenbids mediago sevio superedge
+gptUtils,generic,,"core helper, not a firm",14,33across adagio camino eplanning freedomadnetwork goldbach ix medianet relaido sonobi underdogmedia unicorn valuad visx
+hybridVoxUtils,vendor,hybrid,hybrid and vox are both Hybrid.ai codes (maintainer [address at hybrid.ai]),2,hybrid vox
+hypelabUtils,vendor,hypelab,named after bidder code hypelab,1,hypelab
+interpretResponseUtils,generic,,"core helper, not a firm",1,craft
+magniteUtils,vendor,magnite,named after bidder code magnite,2,magnite rubicon
+mediaImpactUtils,vendor,mediaimpact,named after bidder code mediaimpact,2,adpartner mediaimpact
+medianetUtils,vendor,media,named after bidder code medianet,1,medianet
+mgidUtils,vendor,mgid,named after bidder code mgid,2,mgid mgidx
+nexverseUtils,vendor,brand_nexverse,named after bidder code nexverse,4,dailyhunt mediago nexverse superedge
+nexx360Utils,vendor,nexx360,named after bidder code nexx360,8,adgrid insurads movingup mtc mycodemedia nexx360 pmcxchange revnew
+omsUtils,vendor,oms,named after bidder code oms,5,33across oms onomagic underdogmedia valuad
+onebidtechUtils,vendor,onebidtech,named after bidder code onebidtech,2,onebidtech truvid
+ortb2Utils,generic,,"core helper, not a firm",42,adformopenrtb adgeneration admatic adot adtrgtme alkimi audiencerun beop biddigi caroda cointraffic deltaprojects dianomi dsp_geniee empower equativ ex_geniee finative gambid gmossp jixie kobler livewrapped logly mgid missena monetsite nexx360 readpeak richaudience seedingalliance sevio sharethrough silverpush smartadserver smilewanted ssp_geniee sspbc sublime visx vox yandex
+ortbVideoUtils,generic,,"core helper, not a firm",1,deepintent
+pageInfosUtils,generic,,"core helper, not a firm",1,greenbids
+precisoUtils,vendor,preciso,named after bidder code preciso,7,admatic idx logan mediabrama preciso redtram rtbhouse
+riseUtils,vendor,risecodes,named after bidder code rise,7,minutemedia openweb publir rise shinez stn telaria
+sizeUtils,generic,,"core helper, not a firm",28,33across adkernel adrelevantis aduptech appnexus between das datablocks discovery lm_kiviads marsmedia mediago medianet missena ogury oms onomagic optidigital pixfuture pubmatic ras revcontent smaato superedge synacormedia vdoai winr xe
+smartyadsUtils,vendor,smartyads,named after bidder code smartyads,1,smartyads
+splashUtils,vendor,splashandroll,named after bidder code splash,1,splash
+targetVideoUtils,vendor,target_video,named after bidder code targetvideo,3,brid nextmillenium targetvideo
+tazUtils,shared_unowned,,"azberry and tunnl; no adapter named taz; authors checked 2026-12-21: added in tunnl #16405 by a GitHub user comment ""Shared implementation for bidders on the Taz stack""; endpoints oneadtag.com and rapidtag.net; no firm found",2,azberry tunnl
+teqblazeUtils,vendor,teqblaze,named after bidder code teqblaze,60,360playvid aceex acuityads adman adprime ads_interactive adsmovil anzussp appmonstamedia appstockssp appush axis beyondmedia bidfuse boldwin compass contentexchange contxtful copper6ssp cortex dpai e_volution edge226 emtv globalsun harion huddledmasses iqzone kiviads krushmedia loyal lunamediahb m152 mathildeads mgidx mobfoxpb mycodemedia nexverse ntvagents nuba oraki pgamssp pinklion playdigo pubcircle pubrise qt reklamup rocketlab screencore selectmedia smarthub smartyads smb smoot stmads teqblazesalesagent tqblz_demo verben visiblemeasures
+timeToFirstBytesUtils,generic,,"core helper, not a firm",2,greenbids teads
+transformParamsUtils,generic,,"core helper, not a firm",17,adrelevantis adtelligent adxcg appnexus connectad conversant craft goldbach ix mediafuse openweb openx pubmatic pulsepoint rubicon trafficgate winr
+ttdUtils,vendor,thetradedesk,named after bidder code ttd,1,ttd
+uniquestUtils,vendor,muneee,named after bidder code uniquest,2,uniquest uniquest_widget
+urlUtils,generic,,"core helper, not a firm",31,adgeneration adplus adwmg aja aso beachfront brightmountainmedia bucksense connectad datablocks doceree eplanning gmossp gopl haloads inmobi interactiveoffers lucead nextmillenium onomagic open8 operaads richaudience smaato sonarads topon trion triplelift uniquest uniquest_widget vrtcal
+userAgentUtils,generic,,"core helper, not a firm",8,adwmg amlimedia mediago mgid nexverse readpeak splash yieldone
+userSyncUtils,generic,,"core helper, not a firm",14,admatic adswag amlimedia bidespresso camino clickio dianomi luponmedia oms rubicon stackadapt startio synapsehx yaleo
+vidazooUtils,vendor,vidazoo,named after bidder code vidazoo,13,adnimation apester copper6ssp exco illumin kueezrtb omnidex opamarketplace programmaticx shinezrtb tagoras twistdigital vidazoo
+vizionikUtils,shared_unowned,,3 brands; no adapter named vizionik; authors checked 2026-12-21: added in digitalcaramel #13731 by another committer; web search found no firm named vizionik,3,digitalcaramel programmatica vistars
+xeUtils,vendor,xe,named after bidder code xe,12,adipolo anyclip anzudsp craft driftpixel iqx leaguem lm_kiviads matterfull revealon robustapps xe

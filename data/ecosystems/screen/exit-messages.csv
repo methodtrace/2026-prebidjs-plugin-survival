@@ -1,0 +1,1419 @@
+ecosystem,commit,date,message
+prebid.js,cae3ede50,2015-09-11,Remove amazon
+prebid.js,832436f0c,2015-11-16,Remove AOL temporally
+prebid.js,de929406f,2015-12-07,Remove casale.js per #128
+prebid.js,5023ff9d5,2016-02-08,remove criteo adapter
+prebid.js,fd34dcc4e,2016-03-11,Fix #243 - remove rubicon legacy adapter.
+prebid.js,b4c9b6eb9,2016-11-01,Drop Sekindo adapter.
+prebid.js,33babe6b1,2016-11-15,"RubiconLite is now just Rubicon and ""rubicon"" aliases ""rubiconLite"" (#783)"
+prebid.js,f6449d6e7,2017-06-26,Modules (#1177)
+prebid.js,54edd806f,2017-10-17,"Renaming of ""huddledmasses"" adapter into colossusssp (#1701)"
+prebid.js,377c4c21f,2017-12-06,Merge Prebid 1.0 to Master (#1936)
+prebid.js,737ca041e,2018-02-22,Change bidderCode for DAN Marketplace Bid Adapter (#2183)
+prebid.js,96c39dd31,2018-08-01,Solve custom download issues with freewheel-ssp bid adapter (#2910)
+prebid.js,4682ae399,2018-08-07,prebidServerBidAdapter cleanup (#2844)
+prebid.js,57e1b5e01,2018-09-25,"Revert ""Trafficroots Bid Adapter Submission (#2993)"" (#3124)"
+prebid.js,f217d118b,2018-10-01,[Update] Change name BidAdapter and some fix (#3118)
+prebid.js,bf3b3ae98,2018-10-22,rename buyer to dspx (#3210)
+prebid.js,6456231ec,2018-11-06,COX COMET Bid adapter removed (#3260)
+prebid.js,be77fa503,2019-01-02,Change DivReach adapter to be alias of AdButler. (#3386)
+prebid.js,7904b4f0a,2019-01-10,Update gambid aliases (#3410)
+prebid.js,033e76b6f,2019-03-23,Update Adikteev adapter (PR updated) (#3391)
+prebid.js,45e5be75e,2019-06-05,changed name company (#3875)
+prebid.js,02cd6e47d,2019-09-07,Shorten SomoAudience to just Somo (#4163)
+prebid.js,3c853dcb9,2019-12-09,ShowHeroes Adapter - naming convention issue (#4525)
+prebid.js,2cd86073a,2019-12-11,Prebid 3.0 (#4580)
+prebid.js,1a5c9c15c,2019-12-17,"Yieldmo prebid3.0 compliance, gdpr upadtes. remove openxoutstream bidder (#4485)"
+prebid.js,f80f3ab5f,2020-01-31,"Revert ""ByPlay adapter (#4646)"" due to lint failure"
+prebid.js,dbaea4f9b,2020-03-05,Rename playgroundxyz adapter (#4918)
+prebid.js,2b0c8a5d3,2020-04-02,evolution_tech: completing file rename from 5060 (#5068)
+prebid.js,198f63ea1,2020-04-20,"Revert ""New LuponMedia Bid Adapter (#5120)"" (#5145)"
+prebid.js,1c8a275b8,2020-07-03,"Revert ""add AMX adapter (#5383)"" (#5455)"
+prebid.js,42b31d851,2020-07-08,Merge Valueimpression Bid Adapter to Quantumdex Bid Adapter (#5405)
+prebid.js,61ba0867c,2020-07-23,Prebid 4.0 updates (#5534)
+prebid.js,ae1b4d74a,2020-11-02,"Add apacdex bid adapter & Merge valueimpression, quantumdex to apacdex (#5888)"
+prebid.js,7dba60cce,2021-04-23,Adf Bid Adapter: rename adformOpenRTB adapter; add former name as alias (#6642)
+prebid.js,889ff70bd,2021-05-20,Delete xhbBidAdapter.js
+prebid.js,412277f72,2021-06-10,Prebid 5.0 (#6999)
+prebid.js,dc1449612,2021-08-18,ZetaSspBidAdapter: rename files across ${bidderCode}BidAdapter.js (#7317)
+prebid.js,3c7b3cdab,2022-03-08,"Revert ""Adrino Bid Adapter: add new native bid adapter (#8014)"" (#8155)"
+prebid.js,6f4fb5b78,2022-06-08,Prebid 7 (#8530)
+prebid.js,f407e47f9,2022-10-06,AndBeyond.Media adapter: update bidder code (#9005)
+prebid.js,c19157316,2023-04-19,TheMediaGrid: make gridNMBidAdater as alias for gridBidAdapter (#9832)
+prebid.js,df66cdb1b,2023-06-14,Prebid 8: initial release (#10071)
+prebid.js,4b00f6119,2023-08-28,kulturemedia bid adapter: rebrand to dxkulture (#10358)
+prebid.js,489e242a8,2023-10-11,"Revert ""Adspirit Bid Adapter : initial release (#10494)"" (#10595)"
+prebid.js,c3a594d07,2024-06-13,Prebid 9.0 - Breaking Changes (#11720)
+prebid.js,ee60c1955,2025-07-01,Prebid 10.0: 🎉  (#13253)
+prebid.js,7f46e3f9a,2025-11-18,fix(adapter): align uniquest_widgetBidAdapter file name with docs biddercode (#14043)
+prebid.js,dd6b39950,2026-01-21,"Revert ""New Adapter: Panxo - AI traffic monetization SSP (#14351)"" (#14363)"
+prebid.js,2366a67f5,2026-03-12,Prebid 11.0 (#14433)
+prebid.js,c84e43e8a,2026-07-28,"Revert ""HyperBrainz Bid Adapter: new adapter (#15137)"" (#15401)"
+prebid.js,17ece01ad,2026-08-03,AdSmartx Adapter : Rebranded to Agenticx & Added support for audio ads (#15296)
+prebid.js,73a06eb88,2026-09-18,MCodeMedia Bid Adapter: name change - #14254 (#15621)
+prebid.js,421d2d927,2026-10-16,"Revert ""Adapex Bid Adapter: initial release (#15736)"" (#15776)"
+pbs-go,f5a592b6,2018-01-12,Allow multi idlist queries (#278)
+pbs-go,9f2847ca,2018-01-30,Renamed the facebook adapter to audienceNetwork. (#304)
+pbs-go,c47da136,2018-10-22,Rename indexExchange to ix (#657) (#712)
+pbs-go,aad97984,2021-04-09,Zemanta: Rename Adapter To Outbrain (#1797)
+pbs-go,cba9c0f6,2021-06-10,Remove LifeStreet + Legacy Cleanup (#1883)
+pbs-go,6e0b3de8,2021-08-19,/cookie_sync Endpoint Rewrite (#1879)
+pbs-go,9a9f355a,2021-09-02,New Adapter: YSSP (First Step In Rebranding From VerizonMedia) (#1946)
+pbs-go,657232bc,2021-09-23,New Adapter: yahoossp (Rebrand yssp to yahoossp keeping the yssp alias) (#1994)
+pbs-go,8eaa2e67,2021-10-28,Adform adapter: convert it to adf adapter alias (#2055)
+pbs-go,61ece352,2021-12-20,New Adapter: apacdex and Remove Adapter: valueimpression (#2097)
+pbs-go,145499d2,2022-01-18,Remove Adagio adapter (#2117)
+pbs-go,e0879fd5,2022-02-14,SomoAudience: Remove Adapter (#2154)
+pbs-go,32f88e3b,2022-10-18,AndBeyond.Media adapter: rename bidder (#2408)
+pbs-go,09ee9ad4,2023-01-19,Rename synacormedia adapter to imds to reflect ownership change (#2508)
+pbs-go,ccecbd8c,2023-06-08,YahooSSP rebranding to Yahoo Advertising. (#2826)
+pbs-go,230213dc,2023-07-05,YahooAdvertising rebranding to Yahoo Ads. (#2872)
+pbs-go,23bed063,2023-07-26,Brightroll: Remove Bidder (#2894)
+pbs-go,af7a5b53,2023-08-22,Cadent Aperture MX Bid Adapter: rename folders & files (#3021)
+pbs-go,6738217a,2023-09-26,Remove Adapter: RhythmOne (#3129)
+pbs-go,d10ccf6f,2023-09-26,Remove Adapter: Applogy (#3130)
+pbs-go,aff482fb,2023-09-26,Remove Adapter: Define Media (#3132)
+pbs-go,10d854cd,2023-09-26,Remove Adapter: Kubient (#3133)
+pbs-go,03779e36,2023-09-26,Remove Adapter: NinthDecimal (#3142)
+pbs-go,e3cf3c38,2023-09-26,Remove Adapter: Yeahmobi (#3143)
+pbs-go,f2230c88,2023-09-26,Remove Adapter: engageBDR (#3131)
+pbs-go,0d96c9d1,2023-09-26,Remove Adapter: Nano Interactive (#3134)
+pbs-go,96445436,2023-12-07,"seedingAlliance: make suntContent alias, add finative alias and add seatId bidder param in seedingAlliance (#3309)"
+pbs-go,2d2bf71a,2024-06-11,Vungle: Rename from liftoff (#3727)
+pbs-go,670e1d4d,2024-07-01,Bizzclick: rename bizzclick to blasto (#3688)
+pbs-go,83ce1cd5,2026-01-10,AdOcean: Remove adapter (#4296)
+pbs-go,94288622,2026-01-10,AdsInteractive: Change to aliases (#4359)
+pbs-go,6395368c,2026-01-30,DXKulture: Remove Adapter (#4653)
+pbs-go,8619d9f5,2026-02-03,Gothamads: Rename to intenze (#4333)
+pbs-go,21e01fd3,2026-02-03,Screencore: Convert to Teqblaze alias (#4611)
+pbs-go,4898ef00,2026-02-25,Intertech: Remove Adapter (#4680)
+pbs-go,f601e3f3,2026-03-04,New Adapter: ElementalTv (#4639)
+pbs-go,ef8eab52,2026-12-02,"New Adapter: gopl, convert sspBC to alias (#4888)"
+otel,1e0d0317b1,2019-12-16,"Revert ""Add AWS X-Ray Exporter (#41)"" (#72)"
+otel,4e6b6760b0,2020-07-07,Delete legacy (tchannel) Jaeger receiver (#397)
+otel,86c8ef5fd3,2020-07-07,Remove zipkin scribe receiver and run go mod tidy everywhere (#410)
+otel,1226f12cfe,2020-08-26,Remove deprecated LS exporter (#828)
+otel,43b7571205,2020-10-21,JMX Metric Extension: Initial implementation (#1182)
+otel,01a25501be,2020-10-26,Migrate JMX Metric Extension to JMX Receiver (#1357)
+otel,edb91c363d,2020-12-14,exporters/signalfx: Configure correlation from signalfx exporter (#1795)
+otel,9677f5b3a3,2021-02-02,BREAKING CHANGE: Rename kinesis exporter to awskinesis (#2234)
+otel,28d721dea3,2021-02-18,Moves stanzareceiver into an internal package (#2376)
+otel,aa3a2c5a0c,2021-03-16,googlecloud: renamed stackdriver exporter to googlecloud (1 of 2) (#2677)
+otel,f00504b334,2021-07-02,Remove jaegerthrifthttpexporter (#4089)
+otel,f358354294,2021-08-09,exporter/uptraceexporter: remove uptraceexporter (replaced with OTLP) (#4458)
+otel,02ce53e6fd,2021-08-31,Remove scrapererror since obsreport uses it and will not be able to convert (#5041)
+otel,de9b30f3b9,2021-09-23,rename k8processor (#5384)
+otel,500ae00f27,2021-10-18,"Remove scraperhelper from contrib, use the core version (#5826)"
+otel,0a8bed1b88,2021-10-18,Wire up awsxrayproxy extension (#5747)
+otel,d20e7d0a44,2021-11-11,Rename httpd receiver to apache receiver (#6207)
+otel,11536b815d,2022-04-14,[exporter/stackdriver] Remove the stackdriver exporter in favor of the googlecloud exporter (#9274)
+otel,912a43c1c7,2022-05-10,[exporter/newrelic] Drop New Relic exporter (#9894)
+otel,e6f35461e6,2022-06-01,[receiver/couchbasereceiver] Remove unfinished Couchbase receiver (#10482)
+otel,253cd916b9,2022-07-14,[exporter/observiq] Remove observiqexporter (#12408)
+otel,c4561badd6,2022-08-10,[chore] remove deprecated components (#13173)
+otel,81935cf01d,2022-10-19,Remove deprecated in v0.60.0 `extension/headerssetter` module. (#14973)
+otel,a9b315a56f,2023-01-24,[exporter/humioexporter] remove deprecated humioexporter (#17438)
+otel,10a947651c,2023-02-10,[extension/fluentbit] remove deprecated extension (#18505)
+otel,610a00cf2c,2023-02-14,[receiver/promtail] remove promtail receiver completely (#18524)
+otel,b2bd1ac623,2023-05-03,[receiver/dotnetdiagnostics] remove unmaintained component (#20346)
+otel,2fd6dbfeec,2023-06-30,Rename websocketprocessor to remoteobserverprocessor (#23857)
+otel,eca86f1170,2023-08-02,[receiver/prometheusexec] Remove deprecated prometheusexecreceiver (#24740)
+otel,8eea663cd8,2023-09-12,Removing deprecated jaeger and jaegerthrifthttp exporters (#26546)
+otel,fbd602678c,2023-09-29,[extension/encodingextension] Implement encoding extension (#27092)
+otel,e5e0aa0020,2023-10-10,[exporter/parquet] remove Parquet exporter (#27285)
+otel,b88690ac4a,2023-11-02,[processor/remoteobserver] rename to remotetapprocessor (#27874)
+otel,72f98b26d9,2024-01-03,Remove tanzuexporter (#30184)
+otel,d02d376f20,2024-02-02,[processor/servicegraph] remove deprecated component (#30149)
+otel,8a8d576674,2024-02-05,[processor/datadog] Delete datadogprocessor (#31037)
+otel,3ad413f534,2024-02-08,[chore] Remove unmaintained file receiver (#31051)
+otel,b01fd364d0,2024-02-29,Remove spanmetrics processor (#31508)
+otel,2d1224c40c,2024-02-29,[extension/httpforwarder] remove httpforwarder package (#31501)
+otel,4d4938aef6,2024-03-01,[exporter/f5cloud] remove deprecated exporter (#31531)
+otel,648da7b8cc,2024-04-11,remove deprecated dynatrace exporter (#32278)
+otel,6b87fd97d2,2024-07-05,[exporter/skywalking] remove unmaintained component (#33907)
+otel,cf88eb4ab3,2024-08-09,[processor/logdedup] Make processor name consistent (#34572)
+otel,903eec5382,2024-08-30,[receiver/gitproviderreceiver] rename to githubreceiver (#34731)
+otel,3999d2c707,2024-09-24,exporter/instana: remove deprecated exporter (#35367)
+otel,9cb697d021,2024-10-22,[receiver/googlecloudspanner] remove unmaintained component (#35724)
+otel,a9db3be86c,2025-05-21,Remove unused TPM extension scaffolding (#40125)
+otel,a0223297d8,2025-07-22,[exporter/kinetica] remove the kineticaexporter (#41427)
+otel,ef72f9e990,2025-07-26,remove loki exporter as has been deprecated (#41413)
+otel,71fc94173d,2025-08-20,Remove deprecated component routingprocessor (#42154)
+otel,8901da8c21,2025-08-26,[receiver/awscloudwatchmetrics] remove unmaintained receiver (#42238)
+otel,b8571e09af,2025-08-28,[receiver/opencensus][exporter/opencensus] remove opencensus receiver and exporter (#42239)
+otel,37c961aec2,2025-09-05,Removal of SAPM receiver (#41411)
+otel,e3f0e54055,2025-11-27,[exporter/carbon] Delete unmainted component (#44532)
+otel,1187959485,2026-02-19,[receiver/bigip] remove unmaintained component (#46040)
+otel,efbd9c630e,2026-03-02,[exporter/sapm] remove deprecated exporter (#46555)
+otel,807d5a19b7,2026-03-03,[receiver/k8slog] Remove unmaintained component (#46544)
+otel,743cc79059,2026-03-13,[processor/datadogsemantics] Remove processor (#46893)
+otel,82351342e8,2026-04-23,[processor/dnslookup] Remove DNS lookup processor (#47874)
+otel,b5548e1649,2026-05-29,"[exporter/googlesecops] Revert ""[exporter/googlesecops] Add Google SecOps exporter structure (#47132)"" (#48740)"
+otel,30b5ee0f22,2026-07-10,[reciever/jmx]: remove deprecated code (#49478)
+otel,c18b5ce261,2026-08-25,[processor/dynamic_sampling] rename to adaptive_tail_sampling (#50494)
+otel,a9ce3a031e,2026-09-11,[exporter/mezmoexporter] Remove deprecated exporter (#50932)
+otel,77196b8e9f,2026-09-25,[receiver/wavefront] remove deprecated receiver (#51397)
+otel,19b8585fde,2026-10-26,[receiver/signalfx] Remove deprecated receiver (#51934)
+telegraf,bb50d7edb,2016-02-21,dns_query plugin fixups:
+telegraf,21ece2d76,2016-03-29,Convert ipmi stats/tags to underscore and lowercase
+telegraf,958ef2f87,2016-05-31,"Revert ""Add gelf serializer & graylog output filter."" (#1299)"
+telegraf,e603825e3,2016-06-22,Add new webhooks plugin that superseed github and rollbar plugins.
+telegraf,4ce8dd5f9,2016-08-11,Rename snmp plugin to snmp_legacy
+telegraf,94e673fe8,2016-08-17,"Revert ""add pgbouncer plugin"""
+telegraf,8826cdc42,2018-05-23,"Revert ""Add tengine input plugin (#4160)"""
+telegraf,2d8cda02d,2018-10-12,Rename http_listener to influxdb_listener
+telegraf,9b338410c,2019-06-17,Rename formdata parser to form_urlencoded
+telegraf,fe4ff3a3b,2020-03-10,Move s2_geo processor to directory with same name
+telegraf,79aad9f06,2020-03-16,Rename eventhub -> eventhub_consumer
+telegraf,35ef2559d,2020-03-18,Fix s2geo documentation and code to reflect current plugin name
+telegraf,12bf382e8,2020-06-30,Rename cisco_telemetry_gnmi input to gnmi (#7695)
+telegraf,933925e8e,2020-10-16,temporarily remove RAS plugin
+telegraf,25413b2b6,2021-07-01,"XPath parser extension to allow parsing of JSON, MessagePack and Protocol-buffers (#9277)"
+telegraf,baea38970,2022-03-23,fix: rename consul_metrics -> consul_agent (#10876)
+telegraf,78bdf9a1b,2022-09-09,chore(inputs.jolokia2): Move agent and proxy one level up (#11637)
+telegraf,7ced2606b,2023-05-23,chore(parsers)!: Remove old-style creation (#13310)
+telegraf,1c2c03d77,2023-11-27,feat(processors.filter): Convert noop processor to filter processor (#14330)
+telegraf,c0f8647eb,2024-02-13,chore(processors.aws_ec2): Rename processor to adhere to the standard directory structure (#14780)
+telegraf,bd52eb1cf,2024-02-26,chore(inputs.riemann_legacy)!: Remove deprecated plugin (#14867)
+telegraf,1490207a0,2024-02-26,chore(inputs.udp_listener)!: Remove deprecated plugin (#14866)
+telegraf,c7c8020dd,2024-02-26,chore(inputs.tcp_listener)!: Remove deprecated plugin (#14865)
+telegraf,179b83685,2024-02-26,chore(inputs.snmp_legacy)!: Remove deprecated plugin (#14864)
+telegraf,c114fc6fd,2024-02-26,chore(inputs.kafka_consumer_legacy)!: Remove deprecated plugin (#14863)
+telegraf,d1f572818,2024-02-26,chore(inputs.jolokia)!: Remove deprecated plugin (#14862)
+telegraf,03a6c554d,2024-02-26,chore(inputs.httpjson)!: Remove deprecated plugin (#14860)
+telegraf,c5ee403e9,2024-02-26,chore(inputs.cassandra)!: Remove deprecated plugin (#14859)
+telegraf,72d052bc2,2025-06-13,feat(migrations): Add plugin migration for inputs.logparser (#17170)
+telegraf,0ba7278df,2026-08-13,chore(inputs.aerospike)!: Remove deprecated plugin (#19125)
+telegraf,0874e834f,2026-08-13,chore(outputs.amon)!: Remove deprecated plugin (#19123)
+telegraf,70d0da74d,2026-08-13,chore(inputs.sflow)!: Remove deprecated plugin (#19124)
+home-assistant,50b492c64a,2014-04-29,Remote instances are now 100% operational
+home-assistant,9616a2292e,2015-03-03,Add manifest.json
+home-assistant,1ec5178f66,2015-09-15,Remove scheduler component
+home-assistant,21ee621aec,2015-12-02,rename motor component back to rollershutter
+home-assistant,044b9caa76,2016-10-24,"Remove garage_door, hvac, rollershutter and thermostat components/platforms"
+home-assistant,92bd932679,2018-04-03,Always enable config entries & remove config_entry_example (#13663)
+home-assistant,a31501d99e,2018-08-22,Merge insteon_plm and insteon_local to insteon component (#16102)
+home-assistant,3a5ba77e04,2019-01-05,Rename air pollutants to air quality (#19448)
+home-assistant,007bf2bcb5,2019-03-13,Rename 'firetv' to 'androidtv' and add Android TV functionality (#21944)
+home-assistant,88669c6543,2019-03-19,removed iliad (#22175)
+home-assistant,6aac49de7e,2019-04-03,Remove aws_* notify platforms (#22698)
+home-assistant,cfe4cf30ad,2019-04-03,Add manifests (#22699)
+home-assistant,d231d59896,2019-04-04,Remove deprecated Insteon components (#22710)
+home-assistant,8582e390f8,2019-04-09,Remove introduction component (#22944)
+home-assistant,843bad83fa,2019-04-24,Remove ghost folder (#23350)
+home-assistant,0d796a0fb9,2019-04-24,Convert Pollen.com sensor into IQVIA component (#22986)
+home-assistant,f0f6787bf9,2019-05-08,Merge netatmo_public sensor into the netatmo integration (#23531)
+home-assistant,ae5f284d10,2019-06-11,"Uber API is going away on June 13, 2019, remove component (#24468)"
+home-assistant,f25f44a75b,2019-07-12,Rename RitAssist to FleetGO (#25093)
+home-assistant,a64dccc80b,2019-08-15,edp_redy: remove component (#25971)
+home-assistant,ef8bc78c53,2019-08-18,Remove the ruter integration (#26041)
+home-assistant,d96edea6e2,2019-08-20,Remove the googlehome integration (#26035)
+home-assistant,9e44d1af19,2019-09-20,"Revert ""Add transport data from maps.yandex.ru api (#26252)"" (#26762)"
+home-assistant,2f277c4ea7,2019-09-23,Remove deprecated ups integration (ADR-0004) (#26824)
+home-assistant,38ad573b96,2019-09-23,Remove deprecated usps integration (ADR-0004) (#26823)
+home-assistant,5c7f869f9b,2019-09-23,Remove deprecated sytadin integration (ADR-0004) (#26819)
+home-assistant,9fd9ccc2a3,2019-09-23,Remove deprecated srp_energy integration (ADR-0004) (#26826)
+home-assistant,ad9daa922b,2019-09-23,Remove deprecated fedex integration (ADR-0004) (#26822)
+home-assistant,911d289333,2019-09-23,Remove deprecated linksys_ap integration (ADR-0004) (#26847)
+home-assistant,1719bc6fd3,2019-10-10,Remove hipchat (#27399)
+home-assistant,2e9e8a16bd,2019-10-10,Remove hydroquebec integration (ADR-0004) (#27407)
+home-assistant,64f9ecbac9,2019-10-12,Remove incorrect translation folder
+home-assistant,febc48c84b,2019-10-19,Remove stride (#27934)
+home-assistant,30f4ee121a,2019-10-28,Remove GTT component (#28286)
+home-assistant,df74272ba6,2019-12-09,Remove Tahoma component #29744 (#29745)
+home-assistant,658d338058,2020-01-13,Removes Cisco Spark integration (#30738)
+home-assistant,196bf2f3a0,2020-01-17,remove PostNL component as it is no longer working (#30902)
+home-assistant,b7678f526c,2020-01-22,Deprecate hook integration (#31046)
+home-assistant,e4832ee4d0,2020-01-25,Remove Owlet component (#31160)
+home-assistant,d225fc08fe,2020-01-31,drop fritzdect (#31359)
+home-assistant,1cfd69d484,2020-02-06,Remove of liveboxplaytv integration (ADR0004) (#31525)
+home-assistant,4497e98ea2,2020-02-17,Remove duke_energy integration (ADR-0004) (#31921)
+home-assistant,5c5f839119,2020-02-20,Remove weblink integration (#32024)
+home-assistant,1c81e8ad68,2020-02-20,Remove history_graph integration (#32028)
+home-assistant,acf41d03db,2020-03-20,Remove alarmdotcom integration (ADR-0004) (#33056)
+home-assistant,e87fab6b5f,2020-03-21,Remove mopar integration (ADR-0004) (#33066)
+home-assistant,d99e228983,2020-04-05,Add config flow to Synology DSM (#32704)
+home-assistant,60f79c848a,2020-04-21,Remove Pushetta integration (#34497)
+home-assistant,220baed33a,2020-04-21,Remove Yahoo Weather integration (#34501)
+home-assistant,e9ff1940d6,2020-04-21,Translation fixes and tweaks (#34489)
+home-assistant,c9b702c4c2,2020-05-14,Remove Automatic integration (#35029)
+home-assistant,c67d035366,2020-05-14,Rename zigbee to xbee (#35613)
+home-assistant,0be20ec6ab,2020-05-14,Rename zwave_mqtt to ozw (#35631)
+home-assistant,05cbb3f0e4,2020-05-25,Remove WWLLN integration (#35926)
+home-assistant,e5d81aeb2a,2020-06-01,Remove gearbest integration (ADR-0004) (#36347)
+home-assistant,08566f84cd,2020-06-02,"Remove wunderlist, platform is decommissioned (#36380)"
+home-assistant,6660cf701d,2020-06-22,Remove lockitron integration (#37012)
+home-assistant,2af961513d,2020-06-24,Remove fortigate integration (#34586)
+home-assistant,21f4d694bb,2020-08-06,Remove Linky integration (#38565)
+home-assistant,9bc68b9a73,2020-08-11,Remove prezzibenzina integration (ADR-0004) (#38736)
+home-assistant,7bc273b182,2020-08-25,Remove yr integration after a request from yr.no (#39247)
+home-assistant,fc0344399b,2020-09-30,"Remove TekSavvy Component, no longer available (#40762)"
+home-assistant,39ba0fc7ee,2020-10-17,Remove BOM integration because it uses webscraping (#41941)
+home-assistant,3380b69d54,2020-11-09,Remove iAlarm integration (ADR-0004) (#43010)
+home-assistant,a6f47ac380,2020-11-15,Remove yessssms integration (#43200)
+home-assistant,22f63be30e,2020-11-20,Remove salt integration for webscraping (#43452)
+home-assistant,24ba5bcbaf,2020-12-01,Remove Ubee Router integration (ADR-0004) (#43809)
+home-assistant,1f27fb4644,2020-12-27,Fully remove Avri integration (#44478)
+home-assistant,508d33a220,2021-01-01,Remove deprecated PTVSD integration (#44748)
+home-assistant,6e67b943da,2021-02-01,Remove Nuimo integration (#45600)
+home-assistant,b7e11347d5,2021-02-10,Remove defunct Crime Reports integration (#46312)
+home-assistant,52c5bc0a99,2021-02-13,Remove deprecated Synology integration (#46482)
+home-assistant,6f261a09b0,2021-02-13,Remove deprecated xfinity integration (#46484)
+home-assistant,a6912277eb,2021-02-16,Remove defunct CoinMarketCap integration (#46615)
+home-assistant,2de01ddaeb,2021-03-01,Remove griddy integration (#47218)
+home-assistant,e76503ddc3,2021-04-02,Remove Geizhals integration (ADR-0004) (#48594)
+home-assistant,b34cc7ef2c,2021-04-04,Remove Social Blade integration (ADR-0004) (#48677)
+home-assistant,34eb1627e0,2021-05-04,Remove deprecated LIFX Legacy integration (#50069)
+home-assistant,52b1a416d9,2021-05-09,Remove the N26 integration (#50292)
+home-assistant,717f4e69d5,2021-05-09,Remove defunct Spot Crime integration (#50361)
+home-assistant,69b9a9c4ee,2021-07-03,Merge fritzbox_netmonitor integration into fritz (#52264)
+home-assistant,2c3f3d7bda,2021-07-14,Remove defunct Weather Underground integration (#52999)
+home-assistant,3488053648,2021-07-27,Remove garmin_connect integration (#52808)
+home-assistant,007ecc51e5,2021-07-29,"Revert ""Add Automate Pulse Hub v2 support (#39501)"" (#53704)"
+home-assistant,efafe82799,2021-09-08,Remove Trackr integration (API removed) (#55917)
+home-assistant,98ecf2888c,2021-09-08,Remove tesla integration (#55988)
+home-assistant,dc6f6b7f68,2021-10-04,Remove Essent integration (#56991)
+home-assistant,45f3eb6991,2021-10-14,Remove deprecated Wink integration (#57634)
+home-assistant,b28062789f,2021-10-14,Remove deprecated Lyft integration (#57638)
+home-assistant,b0b49c611e,2021-10-22,Nello removal (#57926)
+home-assistant,4db743d01f,2021-10-26,Remove Huawei Router (ADR-0004) (#57136)
+home-assistant,d226df2511,2021-11-09,Dyson removal (#59401)
+home-assistant,5418e76c84,2021-11-09,IOTA removal (#59380)
+home-assistant,da8bfed793,2021-11-14,Remove mychevy component (#59629)
+home-assistant,97d292133f,2021-12-06,"Revert ""Add Open-Meteo integration (#60379)"" (#61130)"
+home-assistant,00a82bf945,2021-12-07,Remove loopenergy integration (#61175)
+home-assistant,c3917fc250,2021-12-23,Remove TaHoma integration (#62607)
+home-assistant,56520b69ac,2022-01-05,Remove deprecated Arduino integration (#63406)
+home-assistant,52959cf48c,2022-01-10,Remove ee brightbox integration (#63839)
+home-assistant,313387fda5,2022-02-04,Remove deprecated GNTP integration (#65741)
+home-assistant,85b87ffb8b,2022-02-24,Remove deprecated APNS integration (#67158)
+home-assistant,636e4ed90b,2022-02-24,Remove deprecated Time of Flight integration (#67167)
+home-assistant,12dbcca078,2022-02-24,Remove deprecated BeagleBone Black GPIO integration (#67160)
+home-assistant,d495bded5c,2022-02-24,Remove deprecated BH1750 integration (#67161)
+home-assistant,dd927adba9,2022-02-24,Remove deprecated Blinkt! integration (#67165)
+home-assistant,ba6493d66f,2022-02-24,Remove deprecated Orange Pi GPIO integration (#67177)
+home-assistant,5eec425e2c,2022-02-24,Remove deprecated MH-Z19 CO2 Sensor integration (#67186)
+home-assistant,ae073d132c,2022-02-24,Remove deprecated Bosch BME280 Environmental Sensor integration (#67185)
+home-assistant,29350ee2e2,2022-02-25,Remove deprecated Sensirion SHT31 integration (#67176)
+home-assistant,cd18641385,2022-02-25,Remove deprecated Media Player Classic Home Cinema (MPC-HC) integration (#67189)
+home-assistant,5c4b149f50,2022-02-25,Remove deprecated Piglow integration (#67227)
+home-assistant,e7e8ee5ff3,2022-02-25,Remove deprecated pigpio Daemon PWM LED integration (#67187)
+home-assistant,5edb4cbdc6,2022-02-25,Remove deprecated pi4ioe5v9xxxx IO Expander integration (#67188)
+home-assistant,fbfdabe4fc,2022-02-26,Remove deprecated Raspberry Pi RF integration (#67283)
+home-assistant,0b20b107e1,2022-02-26,Remove deprecated Sense HAT integration (#67272)
+home-assistant,0abecc8513,2022-02-26,Remove deprecated DHT Sensor integration (#67276)
+home-assistant,9920b3eef5,2022-02-26,Remove deprecated Enviro pHAT integration (#67277)
+home-assistant,e4903f9a13,2022-02-27,Remove deprecated HTU21D(F) Sensor integration (#67279)
+home-assistant,1c0365a72b,2022-02-27,Remove deprecated MCP23017 I/O Expander integration (#67281)
+home-assistant,e77de3aeea,2022-02-27,Remove deprecated Bosch BMP280 Environmental Sensor integration (#67280)
+home-assistant,0db6a0b248,2022-02-28,Remove deprecated Bosch BME680 Environmental Sensor integration (#67273)
+home-assistant,487f4dcd90,2022-02-28,Remove deprecated Raspihats integration (#67380)
+home-assistant,2bb5573ddc,2022-03-12,Remove deprecated PiFace Digital I/O (PFIO) integration (#67282)
+home-assistant,0070e27c04,2022-03-12,Remove deprecated PCAL9535A I/O Expander integration (#67274)
+home-assistant,57c33a5cf0,2022-03-14,Remove deprecated OpenZWave integration (#68054)
+home-assistant,2686be921c,2022-03-18,Remove deprecated (old) Z-Wave integration (#67221)
+home-assistant,a136cf7086,2022-03-20,Remove SmartHab integration (#67874)
+home-assistant,2c66ac6203,2022-03-31,Remove deprecated Updater integration (#68981)
+home-assistant,52282210d8,2022-04-13,Remove digital loggers integration (#69939)
+home-assistant,6c391ecc59,2022-04-23,Remove broken Arlo component (#70330)
+home-assistant,c8d171c475,2022-05-13,Remove deprecated Raspberry Pi GPIO integration (#71777)
+home-assistant,0c21bf7c25,2022-06-06,Remove iAlarm XR integration (#73083)
+home-assistant,658ce9d4f2,2022-06-15,Remove Somfy integration (#73527)
+home-assistant,39dc9aa179,2022-07-20,Rename Resolution Center -> Repairs (#75486)
+home-assistant,87cfe21567,2022-07-20,Remove XBee integration (#75502)
+home-assistant,518001f00b,2022-07-20,Remove SoChain integration (#75505)
+home-assistant,4395b967f2,2022-07-20,Remove Google Play Music Desktop Player (GPMDP) integration (#75508)
+home-assistant,393f1487a5,2022-09-14,Remove Ambee integration (#78427)
+home-assistant,6678f660a8,2022-09-14,Remove U.S. Citizenship and Immigration Services (USCIS) integration (#78432)
+home-assistant,e265848b63,2022-09-21,Remove deprecated Flu Near You integration (#78700)
+home-assistant,95e3572277,2022-09-23,Retire climacell entirely (#78901)
+home-assistant,0b5357de44,2022-11-23,Cleanup Climacell translations (#82584)
+home-assistant,285aff154d,2022-11-24,Remove Google Chat/Hangouts integration (#82645)
+home-assistant,80b3572627,2022-12-16,Rename image integration to image_upload (#84063)
+home-assistant,5651f4a3fe,2022-12-19,Remove Deutsche Bahn integration (#84236)
+home-assistant,566c0f63bd,2023-01-17,Removes OpenALPR Local integration (#85544)
+home-assistant,b1ae7d409b,2023-01-22,Cleanup Climacell translations (#86325)
+home-assistant,5f1edbccd1,2023-01-25,Remove Almond integration (#86616)
+home-assistant,939eef3b28,2023-02-06,Remove translations from Core (#87543)
+home-assistant,53726cb4a1,2023-03-25,Remove Magicseaweed (#90277)
+home-assistant,8256d9b472,2023-03-31,Remove xbox_live integration (#90592)
+home-assistant,724eb7f2bd,2023-04-03,Remove Darksky integration (#90322)
+home-assistant,8025fbf398,2023-04-06,Remove the coronavirus integration (#90934)
+home-assistant,4e80154ebe,2023-04-13,Rename voice_assistant to assist_pipeline (#91371)
+home-assistant,a6bb70c5d2,2023-06-06,Remove goalfeed integration (#94129)
+home-assistant,878d41a472,2023-06-27,Remove senseme integration (#94363)
+home-assistant,56bc708b28,2023-07-17,Remove the virtual integration for ultraloq (#96355)
+home-assistant,4fefbf0408,2023-07-18,Remove miflora integration (#96868)
+home-assistant,727a72fbaa,2023-07-18,Remove mitemp_bt integration (#96869)
+home-assistant,22d0f4ff0a,2023-07-19,Remove legacy discovery integration (#96856)
+home-assistant,c64d173fcb,2023-09-05,Remove imap_email_content integration (#99484)
+home-assistant,78f827697e,2023-10-02,Remove imap_email_content integration (#101233)
+home-assistant,1372126bc0,2023-10-18,Remove Shiftr integration (#102224)
+home-assistant,b953f2998c,2023-10-24,Rename the safe_mode integration to recovery_mode (#102581)
+home-assistant,28a3d36bc1,2023-11-28,Remove eq3btsmart integration (#94698)
+home-assistant,4bc1e5075a,2023-11-30,"Revert ""Add Komfovent (#95722)"" (#104819)"
+home-assistant,c9ecf3af54,2023-12-28,Move aeptexas to aep_texas (#106595)
+home-assistant,858e01ea42,2023-12-28,Rename domain aepohio to aep_ohio (#106536)
+home-assistant,bca629ed31,2024-01-14,Drop facebox integration (#107005)
+home-assistant,e0b1531afa,2024-03-15,Remove OpenCV integration (#113455)
+home-assistant,80450adb1a,2024-04-09,Remove Epson Workforce integration (#115201)
+home-assistant,b3008b074e,2024-05-06,Remove ambiclimate integration (#116410)
+home-assistant,e6296ae502,2024-05-15,"Revert ""Add Viam image processing integration"" (#117477)"
+home-assistant,e6967298ec,2024-06-19,Remove circuit integration (#119921)
+home-assistant,86bfc7ada8,2024-07-29,Remove UE Smart Radio integration (#122578)
+home-assistant,96364f0452,2024-08-05,Remove deprecated asterisk_cdr integration (#123180)
+home-assistant,42ab8d0445,2024-08-05,Remove deprecated asterisk_mbox integration (#123174)
+home-assistant,05c4b1a6a9,2024-08-12,Remove deprecated logi_circle integration (#123727)
+home-assistant,dd52f4c84a,2024-08-28,Remove deprecated mailbox platform (#123740)
+home-assistant,ac39bf991f,2024-08-30,Rename lg_thinq domain name (#124926)
+home-assistant,ac93570476,2024-09-18,Remove LG Thinq (#125900)
+home-assistant,2fdde24024,2024-10-02,Remove the Google Domains integration (#127278)
+home-assistant,82e9792b4d,2024-10-16,Remove deprecated map integration (#128529)
+home-assistant,4964470e9c,2024-10-16,Remove deprecated panel_iframe integration (#128532)
+home-assistant,a5493f7947,2024-10-24,Remove bloomsky integration (#129073)
+home-assistant,3e98df707d,2024-12-05,Remove deprecated integration dte_energy_bridge (#132276)
+home-assistant,f02989e631,2024-12-06,Removes previously deprecated simulated integration (#132111)
+home-assistant,eddb416f6d,2024-12-09,Remove Stookalert integration (#132569)
+home-assistant,ce95876d03,2025-05-06,Rename S3 to AWS_S3 (#144324)
+home-assistant,9e94e94075,2025-05-08,Remove RTSPtoWebRTC (#144328)
+home-assistant,2f6fcb5801,2025-06-11,Rename Amazon Devices to Alexa Devices (#146362)
+home-assistant,8a5671af76,2025-06-27,Remove dweet.io integration (#147645)
+home-assistant,8e12d2028d,2025-08-08,Remove previously deprecated linear_garage_door (#150109)
+home-assistant,dfa060a7e1,2025-08-10,Remove Mercury NZ Limited virtual integration (#150316)
+home-assistant,60e91555f8,2025-08-26,Remove Arizona Public Service (APS) virtual integration (#150944)
+home-assistant,180f898bfa,2025-09-02,Remove the vulcan integration (#151504)
+home-assistant,46463ea4f8,2025-09-11,Rename Google Gen AI to Google Gemini (#151653)
+home-assistant,7060ab8c44,2025-10-03,Remove Vultr integration (#153560)
+home-assistant,ce548efd80,2025-10-03,Remove IBM Watson IoT Platform integration (#153567)
+home-assistant,c9d9730c4a,2025-10-10,Change domain and name of Nintendo Switch parental controls integration (#153893)
+home-assistant,a6c1ce86d8,2025-10-29,Remove neato integration (#154902)
+home-assistant,5c96b11479,2025-10-29,Remove tensorflow integration (#155462)
+home-assistant,6088f5eef5,2025-10-29,Remove sms integration (#155460)
+home-assistant,d57dc5d0cd,2025-10-29,Remove pandora integration (#155458)
+home-assistant,cce6f60b70,2025-10-29,Remove snips integration (#155461)
+home-assistant,0b9a22b089,2025-10-29,Remove eddystone temperature integration (#155452)
+home-assistant,356077541c,2025-10-29,Remove dlib face integrations (#155450)
+home-assistant,ebbfd5a6c7,2025-10-29,Remove decora integration (#155449)
+home-assistant,342c7f6510,2025-10-29,Remove gstreamer integration (#155455)
+home-assistant,99eb48c27f,2025-10-30,Remove Flick Electric integration (#155469)
+home-assistant,6e921a0192,2025-10-30,Remove cups integration (#155448)
+home-assistant,03a1ffc59b,2025-10-30,Remove keyboard integration (#155456)
+home-assistant,cee5f4e275,2025-10-30,Remove lirc integration (#155457)
+home-assistant,f54076da29,2025-11-02,Split Yale brand (#155686)
+home-assistant,2dbc7ff4b7,2025-11-03,Remove Enmax Energy virtual integration (#155475)
+home-assistant,a257b5c54c,2025-11-05,Rename DALI Center to Sunricher DALI (#155865)
+home-assistant,13c9fb6e37,2025-11-21,Remove Domino's Pizza integration (#156879)
+home-assistant,149c1e6772,2025-11-25,Remove rpi_camera (#157245)
+home-assistant,293f8f7c87,2025-11-25,Remove bluetooth_tracker integration (#157246)
+home-assistant,40b8a2c380,2026-02-27,Remove Duke Energy (#164282)
+home-assistant,fb357390ce,2026-03-06,Remove disabled Tfiac integration (#164966)
+home-assistant,802aa991a9,2026-03-08,Remove broken BMW & Mini integrations (#165075)
+home-assistant,3ba985f771,2026-03-31,Pull out Dropbox integration (#166986)
+home-assistant,298f4f8ed0,2026-05-21,Remove National Grid US virtual integration (#171204)
+home-assistant,6dd60a3723,2026-06-22,Remove tikteck integration (#174423)
+home-assistant,08569420f6,2026-06-23,Remove Eliqonline integration (#174538)
+home-assistant,c5bfad9bfe,2026-06-23,Remove UniFi LED (`unifiled`) integration (#168232)
+home-assistant,2bd81c7351,2026-06-24,Remove broken Ampio Smog integration (#173080)
+home-assistant,51bd71d096,2026-06-24,Remove Acer projector integration (#174579)
+home-assistant,88d4d1c879,2026-06-24,Remove SCSGate integration (#174571)
+home-assistant,2193665909,2026-06-24,Remove BeeWi SmartClim (#174651)
+home-assistant,5fdab795e8,2026-06-24,Remove Avi-on integration (#174649)
+home-assistant,5f6508c424,2026-06-25,Remove Mycroft integration (#174849)
+home-assistant,f356a1cd0d,2026-06-26,Remove ThermoWorks Smoke (#174845)
+home-assistant,f315273404,2026-06-26,Remove Greenwave Reality (#174929)
+home-assistant,57a441aa4a,2026-06-26,Remove ATEN Rack PDU integration (#174940)
+home-assistant,951ec34e7c,2026-06-26,Remove Logentries (#174939)
+home-assistant,61b3dda20f,2026-06-26,Remove Dovado integration (#174933)
+home-assistant,7ae85d8d97,2026-06-27,Remove BlinkStick (#174961)
+home-assistant,0e6279e273,2026-06-27,Remove Watson TTS integration (#174967)
+home-assistant,ff45b81145,2026-06-27,Remove Microsoft Face (#174977)
+home-assistant,9d34e83f71,2026-06-27,Remove Clementine Music Player (#174970)
+home-assistant,a55511f3fb,2026-07-16,Remove Modbus Connection integration (#176618)
+home-assistant,1ebdbf0dd1,2026-07-23,Rename Midea LAN to midea (#177125)
+home-assistant,815afd7612,2026-07-26,Remove volvooncall integration (#175677)
+home-assistant,74e459f475,2026-07-30,Remove VLC integration (#177619)
+home-assistant,3683ac902f,2026-08-23,Remove portlandgeneral virtual integration (#179929)
+home-assistant,3b2a141d6b,2026-09-28,Remove SolarEdge Local integration (#183446)
+home-assistant,2688f55d1a,2026-09-28,Remove Travis-CI integration (#183474)
+home-assistant,a35d7c9901,2026-09-28,Remove Sigfox integration (#183477)
+home-assistant,2a61f79790,2026-09-28,Remove Dublin Bus integration (#183481)
+home-assistant,e71ec7228a,2026-09-28,Remove Orange and Rockland Utility (ORU) integration (#183483)
+home-assistant,ebdd00d4f2,2026-09-28,Remove Zestimate integration (#183507)
+home-assistant,8dd5fc39d9,2026-09-29,Remove Melnor RainCloud integration (#183505)
+home-assistant,d001411119,2026-09-29,Remove Etherscan integration (#183509)
+home-assistant,6a1179c78a,2026-09-29,Remove De Dietrich integration (#183545)
+home-assistant,1aed6e0fe4,2026-10-28,Rename Spin EV Charger domain to exicom_spin_ble (#189008)
+home-assistant,09c3558438,2026-11-25,"Revert ""Add Bambu Lab integration (#192828)"" (#194580)"
+activemerchant,d9011d57,2007-03-20,Rename DpsGateway to PaymentExpressGateway
+activemerchant,e872b9d9,2008-01-29,"Rename BrainTreeGateway to BraintreeGateway, but keep alias to old naming for backwards compatibility"
+activemerchant,969f18ea,2008-11-23,Remove Payflow and PayPal NV gateways
+activemerchant,65a878b9,2009-07-30,Renamed ProtxGateway to SagePayGateway due to rebranding; Updated endpoint URL's.
+activemerchant,b62d2942,2011-08-10,Fix Optimal file naming so that the gateway can be loaded dynamically
+activemerchant,5fb10f9c,2014-02-04,Remove CardStream legacy and replace it with CardStream Modern gateway
+activemerchant,c390deec,2014-06-04,Remove defunct Samurai gateway
+activemerchant,4b416c6d,2014-10-16,"Revert ""Revert ""Remove defunct Samurai gateway"""""
+activemerchant,6274ed17,2015-02-24,Remove the vindicia gateway
+activemerchant,ba330e4f,2015-03-05,"Revert ""PayConex: Add gateway"""
+activemerchant,5512ac26,2015-05-15,Remove Adyen adapter
+activemerchant,288daf0a,2016-02-24,Remove App55
+activemerchant,88935456,2016-05-25,Remove gateway: CertoDirect doesn’t exist any longer.
+activemerchant,e4bf9e23,2017-03-15,Remove Barclays ePDQ MPI
+activemerchant,e1bba0b4,2018-06-27,Remove iDeal references
+activemerchant,776f0735,2019-02-19,Bambora Asia-Pacific: Updates Gateway
+activemerchant,e26a1b31,2020-03-09,Moneris US: Remove gateway
+superset,f5d614d80d,2024-08-13,fix: Rename database from 'couchbasedb' to 'couchbase' in documentation and db_engine_specs (#29911)
+superset,1a54b761c1,2025-06-27,feat(db): remove Rockset DB support (#33929)
+superset,850fe54de3,2026-11-25,feat(db): remove deprecated ascend.io integration (#43712)
+authjs,dbab5a35,2020-05-17,Refactor to remove oauth cruft
+authjs,7bedd4af,2020-12-06,"Revert ""feat(provider): Add Azure Active Directory B2C (#809)"" (#919)"
+authjs,f50ac194,2021-02-01,chore(provider): remove Mixer (#1178)
+authjs,718f2537,2021-04-20,build(provider): auto-generate Providers submodule (#1782)
+authjs,31426b94,2021-11-17,fix(providers): match filename with 42 Provider's `id` (#3225)
+authjs,7c65bda6,2021-08-05,feat: improve OAuth provider configuration (#2411)
+authjs,533320eb,2023-01-29,chore: generate `oauth-types` on build
+authjs,22860bb1,2024-04-07,feat(providers): drop Atlassian (OAuth 1.0)
+segment,36bf302,2019-06-14,Improve monorepo (#136)
+segment,94e1391,2019-06-18,Remove IBM libraries
+segment,79560ca,2020-12-14,[DEST-2724] Update facade to 3.2.7 to mitigate ReDos in trim dep  (#537)
+segment,df7615e,2021-03-03,AJS-Next: fix destinations with wrong aliases (#566)
+rudderstack,f812f0d3,2023-01-19,fix: products array mapping and rename impact_radius to impact (#1797)
+rudderstack,d381dac3,2024-09-10,refactor: rename webhook v2 destination to http (#3722)
+rudderstack,c2c46512,2026-09-25,refactor(warehouse): remove legacy transformation implementation (#5611)
+rudderstack,3b803127,2026-12-04,feat: Remove Accoil destination (#5837)
+n8n,a94d289d81,2019-10-27,:sparkles: Add GoogleDrive-Node
+n8n,7950c38f5a,2020-10-12,:zap: Remove link.fish integration
+n8n,ca9a155c69,2021-09-22,:sparkles: Elastic Security node (#2206)
+n8n,832fb87954,2023-01-24,feat(Send Email Node): Overhaul
+n8n,e63b3982d2,2023-06-29,fix(Brevo Node): Rename SendInBlue node to Brevo node (#6521)
+n8n,ef8c867ec7,2024-07-15,docs: Branding tweaks for Cal and Citrix ADC (no-changelog) (#10042)
+n8n,bae0116d78,2024-08-14,fix: Remove node AI Transform node (no-changelog) (#10400)
+n8n,d4116630a6,2024-12-20,feat: (Execute Workflow Node): Inputs for Sub-workflows (#11830) (#11837)
+n8n,fa620f2d5b,2025-05-23,feat(core): Evaluations backend (no-changelog) (#15542)
+n8n,a4757cf009,2025-12-01,chore: Initial V2 changes (#22553)
+n8n,2f4cda5a8e,2025-12-16,chore: Clean up references to the Start node (no-changelog) (#23183)
+n8n,52e29abaaa,2026-11-30,feat!: Remove the AI Transform node and Ask AI in the Code node (#37709)
+n8n,c042c2a263,2026-11-30,feat: Remove dead nodes (#34327)
+n8n,e9c0059bd3,2026-11-30,chore: Resolve master-to-3.x sync conflicts
+n8n,1905085028,2026-11-30,fix(core): Resolve master sync with 3.x queue routing
+airbyte,94059e5606,2020-11-04,remove postgres singer source (#810)
+airbyte,83fc3e51ff,2020-11-28,Revive REST API Source (#1103)
+airbyte,a19d914b91,2020-12-02,Remove Braintree  (#1158)
+airbyte,c7fe3d9a0c,2020-12-14,rename zendesk -> zendesk support (#1318)
+airbyte,639cb2a7da,2021-01-06,kill source stock ticker (#1558)
+airbyte,8d765319ef,2021-01-22,remove Facebook Marketing source (singer-based) (#1794)
+airbyte,0b9b038ca4,2021-03-20,🎉 New source: Native Hubspot connector (#2215)
+airbyte,de66bf010d,2021-03-23,"Revert ""Merge branch 'master' of github.com:airbytehq/airbyte"""
+airbyte,77b72dcf5b,2021-03-23,"Revert ""Revert ""Merge branch 'master' of github.com:airbytehq/airbyte"""""
+airbyte,e0480ab637,2021-05-26,Remove unused Stripe Singer source. (#3621)
+airbyte,d382d1bb96,2021-07-05,🎉 Publish airbyte-native twilio connector (#4529)
+airbyte,890e0396c9,2021-08-04,Remove HTTP Request source connector (#5185)
+airbyte,40c12a9276,2021-08-09,🧹  delete unused singer modules (#5241)
+airbyte,5560df7747,2021-08-19,Add Braintree source connector (#5362)
+airbyte,fdb4c852a8,2021-09-08,:tada: Salesforce Native Connector: init version (#5619)
+airbyte,679ddf4580,2021-09-14,"Revert ""Add skeleton for databricks destination (#5629)"" (#6066)"
+airbyte,63425923d0,2021-09-23,"Remove deprecated connectors: source-google-adwords-singer, source-google-search-console-singer, source-googleanalytics-singer (#6378)"
+airbyte,b470489983,2021-10-06,🧹delete marketo singer source (#6800)
+airbyte,292ee5f028,2022-05-05,remove base-singer and dependencies (#12595)
+airbyte,d8e9f512d6,2022-10-14,Fix multiple breakages in the platform build (#18011)
+airbyte,9e666e7f7c,2022-10-25,New Source: Zoom [low-code CDK] (#18179)
+airbyte,3ed858d699,2022-11-11,"Revert ""🎉 New Destination: Heap Analytics [python cdk] (#18530)"" (#19357)"
+airbyte,aa08378edd,2023-02-22,remove heap analytics destination connector (#23325)
+airbyte,775f203e0c,2023-03-21,🎉 Source YoutubeAnalyticsBusiness Demo: remove the `source-youtube-analytics-business` from `OSS` part 2/3 (#24148)
+airbyte,a992167f90,2023-04-11,Source Quickbooks: migrate to low-code (#24324)
+airbyte,0dcc653bd1,2023-04-17,Shuffled `destination-jdbc` into `bases` folder (#25120)
+airbyte,7310494846,2023-05-04,qa-checks: check metadata version matches dockerfile version (#25661)
+airbyte,efbdb73e24,2023-05-08,Bnchrch/metadata/add missing metadata files (#25899)
+airbyte,83c807fb14,2023-05-10,Revert metadata service upload to use env var over json file for creds (#25979)
+airbyte,def78eaacc,2023-08-10,Source Shopify-OAuth: Remove demo connector from repo (#29325)
+airbyte,da32fc86bf,2023-09-27,🚀 Launch Java CDK `v0.1.0` (PR #30383)
+airbyte,26787a82e5,2023-10-03,✨ Source MongoDB V2: Support incremental syncs via Debezium (#29969)
+airbyte,5e45f544b3,2023-10-06,Remove AlloyDB phase 1: Remove from registry (#31144)
+airbyte,e3e231e371,2023-10-06,Remove AlloyDB phase 2: Remove entirely (#31145)
+airbyte,c6ce49594d,2023-10-16,🧹 remove source-file-secure (#31477)
+airbyte,f0b03cd77d,2023-10-19,Gut source-postgres-strict-encrypt (#31616)
+airbyte,00579f267f,2023-10-19,remove strict encrypt variant of db2 (#31146)
+airbyte,41caca0e01,2023-10-20,remove strict encrypt variant of cockroack db  (#31148)
+airbyte,3ca67b9764,2023-11-03,🪓 source-salesforce-singer: Delete empty source-salesforce-singer (#32187)
+airbyte,665e4f73ad,2023-11-29,source-mysql: merge strict encrypt variant into standard main mysql source (#31062)
+airbyte,b17f73be14,2023-12-01,source-mssql: enforce SSL on Airbyte Cloud (#32882)
+airbyte,63e1f4c1e7,2024-01-31,remove alloydb once again (#34642)
+airbyte,796b2e8dad,2024-02-08,"java CDK: clean up dependencies, refactor modules (#34745)"
+airbyte,588ce5627e,2024-02-16,Archive `destination-kvdb` (#35370)
+airbyte,4a661bb816,2024-03-29,delete source-mongodb v1 (#36700)
+airbyte,080e8096d1,2024-07-09,delete scaffold sources (#41069)
+airbyte,d4952010c5,2024-09-20,destination-dev-null: merge cloud and OSS (#45651)
+airbyte,049382e680,2024-10-16,source-orbit (archived): remove from connectors directory (#46951)
+airbyte,e42d056050,2024-11-07,merge mysql v2 into v1 (#48369)
+airbyte,346c23f137,2025-01-03,Destination-S3: Migrate to Bulk Load CDK (#50857)
+airbyte,6adbcff7bd,2025-01-08,Destination S3 Data Lake: Easier beta logistics (#50968)
+airbyte,cbd55b3ff6,2025-03-11,chore: 2.0.0 release (#55684)
+airbyte,55e0a5e7f3,2025-05-21,chore(source-declarative-manifest): remove unused SDM code from airbyte repo (#60839)
+airbyte,bf99d28486,2025-07-10,ClickHouse V2: Release (#62887)
+airbyte,b7c0ad0770,2025-08-26,redelete clickhouse v2 (#65554)
+airbyte,1fd683abad,2026-01-06,Cleanup postgres (#71163)
+airbyte,8540ff6b5f,2026-03-24,feat(source-clickhouse): fold strict-encrypt variant into main connector (#75298)
+airbyte,907fa7d7f5,2026-03-25,feat(source-oracle): fold strict-encrypt variant into main connector (#75410)
+airbyte,4e93879803,2026-07-23,chore: docs and connector cleanup (#82703)
+airbyte,422f6a78bf,2026-10-27,"feat(source-mongodb)!: 3.0.0 Bulk CDK rewrite, image renamed to `airbyte/source-mongodb` (#89773)"
+llamaindex,f470398e9,2024-02-24,remove helper classes (#11354)
+llamaindex,4077feea1,2024-02-26,"Astra DB Vector store, package rename for naming consistency (#11056)"
+llamaindex,9c5637d8d,2024-05-02,Updating README (#12408)
+llamaindex,a7dd0d709,2024-06-21,v0.10.48 (#14303)
+llamaindex,90bab149e,2024-06-28,Correct IBM watsonx.ai docs and remove WatsonX (#14404)
+llamaindex,035a1265a,2024-08-01,Removes gradient.ai integration (#15022)
+llamaindex,da2f3fadc,2024-08-05,v0.10.61 (#15156)
+llamaindex,d4a31cf6d,2024-11-03,Logan/sambanova fix (#16799)
+llamaindex,5f1a5ba38,2024-11-18,Improvement/sambanova integration sambastudio (#16930)
+llamaindex,37832fff3,2024-12-10,Remove stale packages from `main` (#17235)
+llamaindex,bb5dcb633,2025-03-28,chore: move llama-index-vector-stores-myscale to stale (#18305)
+llamaindex,17c4bfecc,2025-04-08,Remove Managed Index ZillizCloudPipelineIndex (#18391)
+llamaindex,a05fbca9f,2025-06-16,Remove Hive Reader from main (#19099)
+llamaindex,8b7f97c31,2025-07-30,All v0.13.0 changes (#19556)
+llamaindex,98816394d,2025-07-31,v0.13.0 release (#19571)
+llamaindex,c6c5e124f,2025-08-08,remove cognee from docs/repo (#19628)
+llamaindex,ded12a89d,2025-09-15,v0.14.2 (#19880)
+llamaindex,92a9d01c0,2025-10-28,chore: remove multi modal llms (#20161)
+llamaindex,52c42d5d4,2025-10-28,remove kuzu from repo/docs (and into stale) (#20164)
+llamaindex,835f9167e,2026-01-22,chore: remove gemini stale packages from main (#20522)
+llamaindex,623a7c9e5,2026-06-11,Remove outdated llama-index-tools-scrapegraph integration (#21415)
+llamaindex,98c52d8ac,2026-08-29,fix: resolve a ton of security alerts (#22855)
+llamaindex,f87a57bb2,2026-08-29,chore: remove stale packages from main (2026-08 dependabot cleanup) (#22885)
+llamaindex,ac010a091,2026-09-18,Remove deprecated ipex-llm and optimum-intel IPEX integrations (#22406)
+llamaindex,1f7136d47,2026-12-02,"chore: retire llama-index-readers-lilac (archived upstream, unfixable critical CVEs) (#24652)"
+llamaindex,bc7a2f0cf,2026-12-02,chore: retire llama-index-postprocessor-aimon-rerank (#24668)
+llamaindex,83b6df80b,2026-12-02,chore: retire llama-index-llms-gaudi and llama-index-embeddings-gaudi (#24666)
+langchain,c5296fd42,2023-12-15,[Documentation] Updates to NVIDIA Playground/Foundation Model naming.… (#14770)
+langchain,7630e9529,2024-03-27,"Revert ""community: added `partners/package-name` folders"" (#19662)"
+langchain,7cfb643a1,2024-04-09,langchain-postgres: Remove remaining README.md file (#20221)
+langchain,eb18f4e15,2024-04-22,infra: rm sep repo partner dirs (#20756)
+langchain,1023fbc98,2024-08-27,databricks: mv to partner repo (#25788)
+langchain,8fb594fd2,2024-08-28,ai21: migrate to external repo (#25827)
+langchain,ca304ae04,2024-09-13,robocorp: rm package (now langchain-sema4) (#26471)
+langchain,002e1c905,2024-11-01,airbyte: remove from master (#27837)
+langchain,919d1c7da,2025-01-03,box: remove box readme for api docs build (#29014)
+langchain,ae5b105d1,2025-10-02,docs: v1 docs updates (#33173)
+langchain,f058e45df,2026-02-06,chore(infra): delete prompty (#35044)
+coreboot,eec65a6938,2005-07-06,cleanup due to failing tla-svn-sync
+coreboot,444bc4b1c8,2005-11-25,island -> agami 2/3
+coreboot,5346533656,2006-04-08,drop unsupported momentum apache board. Check 
+coreboot,b216e8fa65,2006-10-24,"remove DK8HTX, it's an old duplicate version of dk8_htx"
+coreboot,6fb43c85f1,2006-11-01,drop unsupported unfinished mainboard Advantech SOM GX DB533-C
+coreboot,0594222ece,2007-04-12,On behalf of AMD:
+coreboot,0af4856017,2007-05-21,"Drop the (non-working, almost non-existant) support for"
+coreboot,7cc3bf319a,2007-10-30,"Rename the SiS761GX/SiS966 board to the correct name, GIGABYTE GA-2761GXDK."
+coreboot,020724fc70,2007-11-27,"Drop the unfinished, non-working Bitworks IMS board."
+coreboot,b8c2aa2ce8,2008-02-07,Change references to qemu in Coreboot-v2 calls to qemu-x86.
+coreboot,66948f7e8c,2009-02-13,This target is dead. 
+coreboot,1df483d3a1,2009-10-01,Get rid of the total impact. Vendor died 5 years ago and nobody cares.
+coreboot,4703bf1619,2009-10-02,Remove motorola PPC boards. These have lain untouched and unused by anyone
+coreboot,1c53d771c1,2009-10-02,Remove the Embedded Planet board.
+coreboot,3063d5dfde,2010-08-31,Make ALIX.2D3 support 2D2 as well.
+coreboot,c0bde289c2,2010-09-27,"Good bye, OLPC..."
+coreboot,078efb5a6f,2011-01-18,remove the code which is not ready to release.
+coreboot,e875328c79,2012-04-06,Remove Dell s1850
+coreboot,e265d20937,2013-03-14,baskingridge: rename graysreef to baskingridge
+coreboot,d289852741,2013-05-11,Remove the wtm1 mainboard
+coreboot,00cc7f4355,2013-06-14,qemu: move i440fx bits
+coreboot,052bf4ba21,2013-12-21,kirby is dead. long live the arm pit.
+coreboot,2cb9685860,2014-01-19,jetway/j7f24: Rename to jetway/j7f2.
+coreboot,04bfbf5095,2014-09-25,pit: Rename pit to peach_pit.
+coreboot,f94698c34b,2014-11-03,"Revert ""gigabyte/ga-b75m-d3h: Add new Intel mainboard"""
+coreboot,b59c5de056,2014-12-16,"Drop GX1, CS5330 and related boards"
+coreboot,46c85d7dfb,2014-12-16,Drop SC520 and related boards
+coreboot,5878bbd935,2014-12-18,Drop Intel E7520 and E7525 and related boards
+coreboot,e4c73bb5ba,2014-12-18,Drop VIA Epia mainboard
+coreboot,42874ace62,2014-12-18,Drop VIA Epia-M series of boards
+coreboot,295d9e6569,2014-12-18,Drop VIA Epia-N
+coreboot,96221cf957,2015-03-24,"veyron: Rename ""veyron"" board to ""veyron_pinky"""
+coreboot,2d510d01d1,2015-03-27,urara: use proper SOC name
+coreboot,4697d09f1a,2015-03-30,emulation/imgvp-pistachio: Drop board
+coreboot,7c78f07c42,2015-04-04,Drop (empty) google/snow mainboard directory
+coreboot,dd07ef2acd,2015-09-08,veyron: Unify identical mainboards
+coreboot,fb50124d22,2015-10-03,Remove sandybridge and ivybridge FSP code path
+coreboot,959478a763,2015-10-03,Remove FSP Rangeley SOC and mohonpeak board support
+coreboot,7804bb002f,2015-11-10,[REMOVAL] arima/hdama
+coreboot,43f6fd3827,2015-11-10,[REMOVAL] ibm/e325 + ibm/e326
+coreboot,b38e9a962e,2015-11-10,[REMOVAL] newisys/khepri
+coreboot,bb3934c3c2,2015-11-10,[REMOVAL] iwill/dk8x
+coreboot,029f3550ef,2015-11-10,[REMOVAL] digitallogic/adl855pc
+coreboot,63d5088bb6,2015-11-10,[REMOVAL] iwill/dk8s2
+coreboot,f76de841f1,2015-11-10,[REMOVAL] tyan/s2735
+coreboot,9f21230e36,2015-11-10,[REMOVAL] tyan/s2850
+coreboot,502a7e41df,2015-11-10,[REMOVAL] tyan/s2881
+coreboot,f3601c406f,2015-11-10,[REMOVAL] tyan/s2880
+coreboot,8993df1d16,2015-11-10,[REMOVAL] tyan/s2895
+coreboot,c5ab0979f6,2015-11-10,[REMOVAL] tyan/s2882
+coreboot,52c0180dcc,2015-11-10,[REMOVAL] tyan/s2885
+coreboot,7c29040442,2015-11-10,[REMOVAL] tyan/s2891
+coreboot,9fc5e0bc89,2015-11-10,[REMOVAL] tyan/s2892
+coreboot,1115625595,2015-11-10,[REMOVAL] tyan/s4880
+coreboot,39456c2cca,2015-11-10,[REMOVAL] tyan/s4882
+coreboot,7593bda5a8,2015-11-10,[REMOVAL] tyan/s2875
+coreboot,4b7a00867a,2016-01-27,intel/sklrvp: Remove mainboard
+coreboot,b19425b46b,2016-02-10,google/veyron_speedy: remove extraneous file
+coreboot,139314bffd,2016-07-27,mainboard/google/bolt: remove unobtainable mainboard
+coreboot,bc24b85e6a,2016-07-27,mainboard/google/slippy: remove unobtainable mainboard
+coreboot,e67cd9ee90,2016-08-09,mainboard/google/rush: remove rush mainboard
+coreboot,0c634159a3,2016-08-09,mainboard/google/rush_ryu: remove rush_ryu mainboard
+coreboot,c2586db790,2016-09-24,intel/amenia: Remove Amenia mainboard
+coreboot,8883e0f126,2016-11-23,veyron_*: Remove obsolete Chromeboxes
+coreboot,b952b0d356,2016-11-24,Remove board google/panther
+coreboot,b5a74d6ca2,2016-12-05,Remove boards google/falco and google/peppy
+coreboot,0148fcb4e1,2016-12-22,Combine Broadwell Chromeboxes using variant board scheme
+coreboot,45e11aa0a5,2016-12-22,Add/Combine Broadwell Chromebooks using variant board scheme
+coreboot,ce0a564198,2017-01-17,Combine Baytrail ChromeOS devices using variant scheme
+coreboot,07bc9f76bc,2017-03-08,mainboard/asus: Move F2A85-M_LE variant to F2A85-M.
+coreboot,1dfc0a64d4,2017-03-20,"mb/apple/macbook11,macbook21,imac52: Remove per board directories"
+coreboot,250715eb2f,2017-05-24,soc/marvell/bg4cd: remove cosmos mainboard and bg4cd soc
+coreboot,41807626e2,2017-06-02,intel/bakersport_fsp: Move into bayleybay_fsp as a variant
+coreboot,3c0d7d21ef,2017-06-09,purism/librem13v1: Rename librem13 to librem13v1
+coreboot,287f9638af,2017-06-22,mainboard/bifferos: remove bifferboard
+coreboot,435299461f,2017-10-26,purism/librem13v2: convert to variant setup
+coreboot,99c45dee0a,2018-01-15,AMD GX2 boards & chips: Remove - using LATE_CBMEM_INIT
+coreboot,732fb2ab53,2018-01-15,DMP Vortex86ex board & chip: Remove - using LATE_CBMEM_INIT
+coreboot,0026a53562,2018-01-15,Intel sch board & chip: Remove - using LATE_CBMEM_INIT
+coreboot,779b32beff,2018-01-15,Intel i855 board & chips: Remove - using LATE_CBMEM_INIT
+coreboot,f6af8943e2,2018-01-15,Intel i5000 board & chips: Remove - using LATE_CBMEM_INIT
+coreboot,264566c177,2018-01-15,Intel i3100 boards & chips: Remove - using LATE_CBMEM_INIT
+coreboot,0a19b080ef,2018-01-15,Intel i82830 boards & chips: Remove - using LATE_CBMEM_INIT
+coreboot,2bd6939dc5,2018-01-17,AGESA f15 boards: Remove - using LATE_CBMEM_INIT
+coreboot,4c65398c10,2018-01-18,Intel i82810 boards & chips: Remove - using LATE_CBMEM_INIT
+coreboot,8f274e147a,2018-01-18,Intel i440bx boards: Remove - using LATE_CBMEM_INIT
+coreboot,b799e0df3d,2018-05-11,purism/librem_bdl: Convert to variant setup
+coreboot,d319b98279,2018-05-11,purism/librem_bdw: Rename Broadwell baseboard from BDL to BDW
+coreboot,1740230ace,2018-05-31,Remove all AMD K8 boards
+coreboot,82d7609ea9,2018-05-31,Remove all VIA CN700 boards
+coreboot,6dcedfaaef,2018-05-31,mb/via/vt8454c: Remove board
+coreboot,7182ccef24,2018-05-31,mb/via/epia-m700: Remove board
+coreboot,64aa881263,2018-06-05,amd/geode_lx: Remove most boards
+coreboot,39f3c7e184,2018-07-21,google/chell: Convert to a variant of glados
+coreboot,357ea55f45,2018-07-21,google/lars: Convert to a variant of glados
+coreboot,3b1987b6be,2018-08-10,google: Remove board 'rotor'
+coreboot,c423d7d8f1,2018-09-20,"mb/lenovo/{T500, R400, W500}: Unify variants under T400"
+coreboot,ce8763fb13,2018-09-26,mb/lowrisc: Remove the Nexys4DDR port
+coreboot,3313a78e36,2018-11-19,northbridge/intel/fsp_*: Remove legacy SoCs
+coreboot,aea00f496b,2018-11-30,broadcom: Remove SoC and board support
+coreboot,7f520c8fe6,2018-12-19,zoombini: remove support for deprecated zoombini board
+coreboot,5ef8e6ebd1,2018-12-21,mb/pcengines/alixxx: Drop boards
+coreboot,1bffc4bda3,2019-05-29,"mb/gigabyte/ga-b75m-d3{h,v}: Switch to variant setup"
+coreboot,041200fae3,2019-08-05,mb/cubietech/cubieboard: Remove board
+coreboot,0a6c62fbbe,2019-09-26,mb/supermicro: restructure x11ssh-tf to represent a x11 board series
+coreboot,c71093b21a,2019-10-08,"mb/lenovo/{t60,z61t}: Convert to variant board"
+coreboot,5027ecfb19,2019-11-19,Remove google/urara mainboard
+coreboot,dc0b1875a9,2019-11-20,mainboard/amd: Remove AMD Torpedo mainboard
+coreboot,fbc59ffb64,2019-11-20,mb/via/epia-m850: Drop support
+coreboot,f2e42c4a8e,2019-11-20,mb/*/*: Drop AMDFAM10 mainboards
+coreboot,298619f6d9,2019-11-21,mb/*/*: Drop Intel Rangeley mainboards
+coreboot,eb5147027e,2019-11-21,mb/*/*: Drop FSP_BAYTRAIL support
+coreboot,433471244b,2019-11-21,mb/*/*: Remove BROADWELL_DE boards
+coreboot,8abb05ac45,2020-01-20,mb/hp/2570p: Transform into variant-enabled structure
+coreboot,a3580e59be,2020-01-20,mb/hp/2670p: Transform into variant
+coreboot,5aee8262d5,2020-01-20,mb/hp/8460p: Transform into variant
+coreboot,e4faf5a209,2020-01-20,mb/hp/8470p: Transform into variant
+coreboot,533e4399f1,2020-01-20,mb/hp/8770w: Transform into variant
+coreboot,650a56f7bb,2020-01-20,mb/hp/folio_9470m: Transform into variant
+coreboot,ba9e482a36,2020-01-20,mb/hp/revolve_810_g1: Transform into variant
+coreboot,75cd6d2a97,2020-02-25,mb/amd/samba: Drop board leftover
+coreboot,e13bc1c12c,2020-03-11,mb/amd/lamar: Drop unmaintained ROMCC board
+coreboot,f4cfefe788,2020-03-11,mb/amd/db-ft3b-lc: Drop unmaintained ROMCC board
+coreboot,3002eb42ed,2020-03-11,mb/amd/bettong: Drop unmaintained ROMCC board
+coreboot,149620fdfd,2020-03-11,mb/amd/olivehillplus: Drop unmaintained ROMCC board
+coreboot,7e269ad06c,2020-03-30,asus/p2b-f: Transform into variant
+coreboot,991ee05de9,2020-03-30,mb/gigabyte/ga-h61m-s2pv: rename to ga-h61m-series
+coreboot,d6d9a4e8c5,2020-04-18,asus/p2b-ls: Transform into variant
+coreboot,6f1494b252,2020-04-18,asus/p2b-d: Transform into variant
+coreboot,b7c11c6953,2020-04-18,asus/p2b-ds: Transform into variant
+coreboot,edd38465a5,2020-05-11,mainboard/asus/p3b-f: Reintroduce as variant of p2b
+coreboot,0013623b7c,2020-05-28,mb/google/dragonegg: remove abandoned project
+coreboot,7ac76ecf91,2020-06-18,mb/bap/ode_e21XX: Drop left over unmaintained ROMCC board
+coreboot,8cdb0b3767,2020-07-02,mb/ocp: remove sonorapass
+coreboot,2719a451c3,2020-08-10,mb/lippert: Unify mainboards
+coreboot,44df56edce,2020-09-25,mb/clevo: Rename l140cu to cml-u
+coreboot,54e0fd21b1,2020-11-03,mb/purism/librem_whl: rename to librem_cnl
+coreboot,9c50462fd7,2020-11-12,Delete mainboard/google/cheza
+coreboot,d456f65056,2021-01-11,"{soc,vc,mb}/intel: Drop support for Cannon Lake SoC"
+coreboot,e94cda578c,2021-05-18,mb/asus/p8h61-m_lx3_r2_0: Transform into variant setup
+coreboot,14b7e655bf,2021-05-18,mb/asus/p8h61-m_pro: Transform into variant setup
+coreboot,9d54a22809,2021-05-18,mb/asus/h61m-cs: Transform into variant setup
+coreboot,ed1e25de52,2021-05-20,mb/asus/p8h61-m_lx: Transform into variant setup
+coreboot,81c2e02bb4,2021-05-20,mb/asus/p8z77-v_lx2: Transform into variant setup
+coreboot,6f92506415,2021-05-20,mb/asus/p8z77-m_pro: Transform into variant
+coreboot,fb1858539f,2021-06-04,"Revert ""src/mainboard: Add Star Labs labtop series"""
+coreboot,3201ec343a,2021-06-14,mb/asus: Rename p8z77-series to p8x7x-series
+coreboot,f42fca18cb,2021-09-29,mb/google/mancomb: Delete board support
+coreboot,7e8b597093,2022-03-25,mb/dell: Convert OptiPlex 9010 into directory with variants
+coreboot,3605dac10b,2022-04-04,mb/hp/z220_series: Convert z220_sff_workstation into variant
+coreboot,da958d679d,2022-05-12,mb/google/deltaur: Remove mainboard from tree
+coreboot,1b3197efb4,2022-05-31,mb/lenovo: Rename t440p to haswell
+coreboot,ecda77531d,2022-07-07,mb/starlabs: Rename LabTop to StarBook
+coreboot,0d27fb8c44,2022-07-23,mb/system76/tgl-u: Convert lemp10 to variant setup
+coreboot,146caa7e42,2022-07-23,mb/system76/tgl-u: Convert darp7 to a variant
+coreboot,990d792ac7,2022-07-23,mb/system76/tgl-u: Convert galp5 to a variant
+coreboot,c5f7055746,2022-07-24,mb/lenovo: Integrate W541 into haswell mainboard
+coreboot,f0d62cefe8,2022-10-15,mb/amd/padmelon: rename to pademelon
+coreboot,e56f0c7cab,2022-11-07,mb/*/*: Remove AMD FAMILY15TN boards
+coreboot,f9decbb0c7,2022-11-07,mb/*/*: Remove AMD family14 boards
+coreboot,6baee3d287,2022-11-07,mb/*/*: Remove AMD agesa family16 boards
+coreboot,eb76a455cd,2022-11-07,mb/aopen/dxplplusu: Remove board
+coreboot,c16bd3cc9c,2022-11-30,mb/system76: Rename gaze16 to tgl-h
+coreboot,5b7b04c938,2022-12-02,mb/system76/cml-u: Convert lemp9 to a variant
+coreboot,8e3787eaf0,2022-12-02,mb/system76/tgl-h: Convert oryp8 to a variant
+coreboot,ad6e3c847f,2023-01-19,tree: Drop Intel Ice Lake support
+coreboot,c013fa6234,2023-02-16,mb/scaleway/tagada: Drop support
+coreboot,f0400e7d3f,2023-02-28,mb/system76: Rename adl-p to adl
+coreboot,037c25d4dd,2023-05-20,mb/intel/galileo: Drop support
+coreboot,b0d0de2ba6,2023-12-16,mb/amd/onyx: rename to onyx_poc
+coreboot,c7932e267d,2024-01-05,mb/hp/z220_series: Rename to snb_ivb_desktops
+coreboot,ec7b480760,2024-03-02,"Revert ""mb/sifive: Add Hifive Unmatched mainboard"""
+coreboot,fe18b4ba92,2024-05-07,mb/adlink: Remove leftover directory
+coreboot,e1914693ce,2024-08-21,mb/hp: Move compaq_elite_8300_usdt into snb_ivb_desktops variants
+coreboot,14c671d90a,2024-08-27,mb/hp: Move compaq_8200_elite_sff_pc into snb_ivb_desktops variants
+coreboot,d8aaa220c8,2025-02-28,mb/hp: Add Pro 3400
+coreboot,511872dae3,2025-05-10,mb/dell: Convert Latitude E7240 into a variant
+coreboot,f62734976c,2025-07-17,mb/dell: Convert E6400 into a variant
+coreboot,a65b874472,2025-12-03,mb/dell: Convert OptiPlex 3050 into variant
+coreboot,091ae533b9,2026-02-28,mb/lenovo/t430: Merge into t430 into t530
+coreboot,50e92c9cf1,2026-02-28,mb/lenovo/m920q: Rename to reflect use for m720q variant as well
+coreboot,e02dc13b87,2026-03-02,mainboard/starlabs: move Byte under adl/
+coreboot,7f02993393,2026-03-02,mainboard/starlabs: move starlite under adl/
+coreboot,201392d363,2026-04-06,mb/google/calypso: Rename mensa mainboard directory to calypso
+coreboot,86e45bf52d,2026-04-10,mb/apple/macbook21: Improve variant name and reintroduce overridetree.cb
+coreboot,d7eddbfd58,2026-06-02,mb/google/myst: Remove deprecated board
+coreboot,19dc739cd1,2026-06-04,mb/intel/dcp847ske: Convert to nuc_golden_lake variant
+coreboot,139a86d604,2026-10-08,mb/hp: Convert prodesk_600_g1_sff into a variant
+coreboot,05d43172c9,2026-11-15,mb/dell: Convert Precision M4800 to a variant
+coreboot,8c365f8615,2026-11-17,mb/lenovo: Convert x61 into a variant
+coreboot,fd1630d5d4,2026-12-09,mb/asus: Convert Maximus VII Hero into variant scheme
+coreboot,c4f4cef292,2026-12-09,mb/asus: Convert Maximus VII Ranger into a variant scheme
+coreboot,21d0c94ea6,2026-12-09,mb/asus: Convert Maximus VII Gene into a variant scheme
+coreboot,8b6be3d960,2026-12-09,mb/asus: Convert Maximus VII Impact into a variant scheme
+u-boot,c935d3bd8b,2004-01-03,"Patches by [name removed], 11 Dec 2003:"
+u-boot,0608e04da9,2004-03-25,"* Patch by [name removed], 13 Mar 2003:"
+u-boot,262381329b,2004-07-09,"* Patch by [name removed], 16 Jun 2004:"
+u-boot,8a316c9b62,2005-08-01,Major cleanup for AMCC PPC4xx eval boards.
+u-boot,d96f41e016,2005-11-30,"Add support for TQM8541/8555 boards, TQM85xx support reworked:"
+u-boot,8fe9bf61ef,2006-04-20,Merged MPC8349ADS and MPC8349EMDS ports into MPC8349EMDS port:
+u-boot,6d3e010723,2007-01-16,Raname solidcard3 into sc3; add redundant env for sc3
+u-boot,700200c67e,2007-01-30,[PATCH] Merge Yosemite & Yellowstone board ports
+u-boot,3f0606ad0b,2007-03-09,[Blackfin]PATCH-1/2]: Remove obsolete blackfin port and add bf533 platform support
+u-boot,86b116b1b1,2007-08-03,cm1_qp1 -> cm5200: single U-Boot image for modules from the cm5200 family.
+u-boot,221838cc7e,2007-08-06,Remove the bios emulator from MAI board.
+u-boot,e58fe95784,2007-08-16,mpc83xx: move freescale boards to boards/freescale
+u-boot,4ce917742b,2007-08-15,Move the MPC8641HPCN board under board/freescale.
+u-boot,415a613bab,2007-12-11,Move the MPC8541/MPC8555/MPC8548 CDS board under board/freescale.
+u-boot,c2d943ffbf,2007-12-11,Move the MPC8540 ADS board under board/freescale.
+u-boot,870ceac5b3,2007-12-11,Move the MPC8560 ADS board under board/freescale.
+u-boot,acbca876fb,2007-12-11,Move the MPC8568 MDS board under board/freescale.
+u-boot,b568fd2557,2007-12-27,Remove CPCI440 board
+u-boot,6523010702,2008-02-14,Move AT91RM9200DK board support under board/atmel
+u-boot,b7e24d283e,2008-03-25,FSL: Move board/mpc8260ads under board/freescale
+u-boot,7f1d846e5c,2008-03-25,FSL: Move board/mpc7448hpc2 under board/freescale
+u-boot,aa3511e422,2008-03-25,FSL: Move board/mpc8266ads under board/freescale
+u-boot,48ead7a7a9,2008-03-31,ColdFire: Remove R5200 board
+u-boot,950a392464,2008-04-11,"Revert merge of git://www.denx.de/git/u-boot-arm, commit 62479b18:"
+u-boot,4677988c7e,2008-06-10,TQM: move TQM boards to board/tqc
+u-boot,f2302d4430,2008-08-06,Fix merge problems
+u-boot,f5acb9fd9b,2008-08-13,mx31: move freescale's mx31 boards to vendor board dir
+u-boot,659e9bad62,2008-08-14,ColdFire: Move m5271evb from board to board/freescale
+u-boot,56df091d39,2008-08-14,ColdFire: Move m5272c3 from board to board/freescale
+u-boot,10db3a17a2,2008-08-14,ColdFire: Move m5282evb from board to board/freescale
+u-boot,1a9eeb78b8,2008-08-25,change mvBL-M7 default env and move to vendor subdir
+u-boot,306620b762,2008-08-26,remove MVS1 board
+u-boot,89d51d022a,2008-08-30,ARM DaVinci: Standardize names of directories/files
+u-boot,86e9cdf8c4,2008-10-18,"mgsuvd, mgcoge: move this 2 boards in one dir."
+u-boot,f84e6ea275,2008-10-31,sh: ap325rxa: Moved ap325rxa board to board/renesas
+u-boot,58453b00b3,2008-10-31,sh: MigoR: Moved MigoR board to board/renesas
+u-boot,c1da2a2281,2008-10-31,sh: r2dplus: Moved r2dplus board to board/renesas
+u-boot,acd3e30d09,2008-10-31,sh: r7780mp: Moved r7780mp board to board/renesas
+u-boot,51b572a801,2008-10-31,sh: rsk7203: Moved rsk7203 board to board/renesas
+u-boot,78385bf235,2008-10-31,sh: sh7763rdp: Moved sh7763rdp board to board/renesas
+u-boot,c6525d459c,2008-10-31,sh: sh7785lcr: Moved sh7785lcr board to board/renesas
+u-boot,8fab49ea91,2008-12-10,microblaze: Remove XUPV2P board
+u-boot,52a822ed9c,2009-01-23,microblaze: Rename ml401 to microblaze-generic
+u-boot,e4943ec574,2009-01-29,move ARM Ltd. to vendor dir
+u-boot,cfca33837e,2009-01-29,move Samsung's board to board/samsung
+u-boot,d044954fe2,2009-03-18,"8xx, mgsuvd: rename board to a more generic name"
+u-boot,72601d04fd,2009-06-12,Rename ads5121 board into mpc5121ads
+u-boot,576afd4fae,2009-06-23,integrator: merge integratorap and integratorcp
+u-boot,ee1363f2da,2009-07-06,arm nomadik: rename board to nhk8815
+u-boot,10c1b21855,2009-07-24,xpedite1k: Move to X-ES vendor directory
+u-boot,2c15513010,2009-07-29,OMAP3 Move twl4030 power and led functions
+u-boot,7b18c227b8,2009-08-28,stx: create common vendor/board hierarchy for STx boards
+u-boot,350f3ac573,2009-09-05,arm: move Logicpd's boards to board/logicpd/
+u-boot,0a0e4bad96,2009-09-05,omap: move TI's boards to board/ti/
+u-boot,127f9ae575,2009-09-05,omap3: move the other boards to board/
+u-boot,4c1883670a,2009-09-11,ppc4xx: Rename compactcenter to intip
+u-boot,13916abf99,2009-09-14,microblaze: Remove AtmarkTechno Suzaku board
+u-boot,d0750bc9e5,2010-02-03,EXBITGEN: drop support for unmaintained board
+u-boot,9c9cbe78dc,2010-03-12,mpc82xx: Remove SL8245 board and the now orpahned sk98lin network driver.
+u-boot,a574cff121,2010-03-28,"ml300: remove support for broken, orphaned board"
+u-boot,1117cbf2ad,2010-05-28,nios: remove nios-32 arch
+u-boot,158557001a,2010-06-10,TI: DaVinci: Prepare for da850 support
+u-boot,953b7e6291,2010-06-23,Remove AmigaOneG3SE board
+u-boot,a3c09f66b2,2010-07-12,"nios2: remove EP1C20, EP1S10, EP1S40 boards"
+u-boot,0fe247b973,2010-07-17,Drop support for GTH board
+u-boot,215e1cb33c,2010-09-13,x86: Remove Unmaintained Boards
+u-boot,dd09985499,2010-10-04,"hmi1001, mucmc52, uc100, uc101: move boards to vendor directory"
+u-boot,544d97e9aa,2010-10-06,PCU_E: remove code for yet another corpse
+u-boot,dff07e18e5,2010-10-06,CCM: remove code for yet another corpse
+u-boot,059e778246,2010-10-18,logodl: remove code for yet another corpse
+u-boot,333d86d15a,2010-10-19,NC650/CP850: remove code for yet another corpse
+u-boot,c00ac259f6,2010-10-22,xes: Make X-ES board names more generic
+u-boot,75e203584a,2010-10-22,"PXA: Remove ""delta"" board"
+u-boot,736947847d,2010-10-22,"PXA: Remove ""wepep250"" board"
+u-boot,4262a7c934,2010-10-22,"PXA: Remove ""xsengine"" board"
+u-boot,93b1140090,2010-11-26,ERIC: drop unsupported board configuration
+u-boot,afaa27bdd6,2010-11-26,barco: drop unsupported board configuration
+u-boot,d761fa6205,2011-01-14,powerpc/85xx: Removed support for ATUM8548 board
+u-boot,341d30d4c8,2011-01-14,powerpc/85xx: Removed support for MPC8540EVAL board
+u-boot,5962be6e43,2011-01-14,powerpc/85xx: Remove support for PM854/PM856 boards
+u-boot,1514579fbf,2011-01-18,"ppc, 8xx: remove obsolete km8xx boards from keymile"
+u-boot,b38a569901,2011-04-02,MIPS: Purple: Remove Purple support
+u-boot,ee986e2a7d,2011-04-11,mp2usb: remove board support
+u-boot,62ddcf05e7,2011-04-30,mpc832x: add support for the mpc8321 based suvd3 board
+u-boot,0278236c38,2011-05-10,powerpc/km82xx: rename mgcoge files to km82xx
+u-boot,f846604ff5,2011-05-11,Rename openrd_base files to openrd
+u-boot,566e5cf451,2011-06-22,ARM: drop unsupported 'trab' board
+u-boot,348de314be,2011-07-27,digsy_mtc: move board into vendor dir and add vendor logo
+u-boot,1103cf2f5c,2011-07-28,Removed obsolete Netstal boards
+u-boot,be28857072,2011-09-04,"ARM: remove broken ""armadillo"" board"
+u-boot,c91e90db8c,2011-09-04,"ARM: remove broken ""assabet"" board"
+u-boot,b550834458,2011-09-04,"ARM: remove broken ""at91cap9adk"" board"
+u-boot,1c85752258,2011-09-04,"ARM: remove broken ""at91rm9200dk"" board"
+u-boot,37a9b4d0b7,2011-09-04,"ARM: remove broken ""cmc_pu2"" board"
+u-boot,d14af08466,2011-09-04,"ARM: remove broken ""csb637"" board"
+u-boot,5dcf53696f,2011-09-04,"ARM: remove broken ""B2"" board"
+u-boot,716f7ade10,2011-09-04,"ARM: remove broken ""edb93xx"" boards"
+u-boot,5bd3814bb7,2011-09-04,"ARM: remove broken ""kb9202"" board"
+u-boot,957731eda0,2011-09-04,"ARM: remove broken ""lpd7a40x"" boards"
+u-boot,b1a2bd4bb3,2011-09-04,"ARM: remove broken ""m501sk"" board"
+u-boot,69624195a3,2011-09-04,"ARM: remove broken ""mx1fs2"" board"
+u-boot,6ea2405489,2011-09-04,"ARM: remove broken ""netstar"" board"
+u-boot,ad218a868b,2011-09-04,"ARM: remove broken ""smdk2400"" board"
+u-boot,1f7f0edd3c,2011-09-04,"ARM: remove broken ""sbc2410x"" board"
+u-boot,1b793a472e,2011-09-04,"ARM: remove broken ""voiceblue"" board"
+u-boot,6aac646f58,2011-09-07,"ARM: remove broken ""SMN42"" board."
+u-boot,fc5e5ceec4,2011-09-07,"ARM: remove broken ""dnp1110"" board."
+u-boot,c8f63b415f,2011-09-07,"ARM: remove broken ""ep7312"" board."
+u-boot,26e670ea43,2011-09-07,"ARM: remove broken ""evb4510"" board."
+u-boot,2c650e2010,2011-09-07,"ARM: remove broken ""gcplus"" board."
+u-boot,c1f8750f9f,2011-09-07,"ARM: remove broken ""impa7"" board."
+u-boot,3d57573986,2011-09-07,"ARM: remove broken ""lart"" board."
+u-boot,d1a067a34a,2011-09-07,"ARM: remove broken ""lpc2292sodimm"" board."
+u-boot,9c62815bf7,2011-09-07,"ARM: remove broken ""modnet50"" board."
+u-boot,5df092d781,2011-09-07,"ARM: remove broken ""shannon"" board."
+u-boot,b66521a6c1,2011-09-07,"ARM: PXA: remove broken ""zylonite"" board."
+u-boot,0ca8eb7137,2011-09-27,"ARM: remove broken ""ixdp425"" and ""ixpdg425"" boards"
+u-boot,b30d41cad6,2011-10-01,sbc82xx: delete support for obsolete SBC8240/SBC8260
+u-boot,e877fabeb9,2011-10-23,"MPC85xx: remove broken ""mpq101"" board"
+u-boot,daaaf0285d,2011-10-23,net: xilinx_enet: drop unused !NET_MULTI driver
+u-boot,dd36d806fe,2011-11-15,PXA: Drop csb226 and innokom boards (unmaintained)
+u-boot,f13eba66fd,2011-12-06,PXA: Drop CERF250 board
+u-boot,ef426d45cc,2011-12-06,PXA: Move colibri_pxa270 to board/toradex/
+u-boot,00c4acaa97,2011-12-06,PXA: Drop CRADLE board
+u-boot,5b51e7f3ca,2011-12-06,"arm, davinci: move misc function in arch tree"
+u-boot,d299173139,2011-12-06,PXA: Drop PLEB2 board
+u-boot,c477d72c04,2011-12-06,PXA: Drop XM250 board
+u-boot,c53043b7f1,2011-12-08,"MPC7xx: remove obsolete ""BAB7xx"" board"
+u-boot,309a292e41,2011-12-08,"MPC8240: remove obsolete ""OXC"" board"
+u-boot,fb82fd7a32,2011-12-08,"MPC850: remove obsolete ""rmu"" Board"
+u-boot,3f3110d78b,2011-12-12,"MIPS: remove broken ""tb0229"" board"
+u-boot,76e2c169a5,2012-03-29,OMAP: Remove omap1610inn-based boards
+u-boot,6e9e6c36a6,2012-04-30,powerpc/ppc4xx: Make gdsys 405ep boards reset more generic
+u-boot,eb0b43f264,2012-08-09,rename EB+MCF-EV123 to its current marketing name EB+CPU5282
+u-boot,7fe7701d32,2012-09-01,mpc52xx: remove o2dnt board
+u-boot,4ee80c6376,2012-09-01,efikamx: move and rename Efika MX directories and config files to prepare for new boards
+u-boot,535c74f80c,2012-09-18,ARM: Remove apollon board
+u-boot,055ce08004,2012-08-23,powerpc/85xx: remove support for the Freescale P3060
+u-boot,d923a5d59f,2012-10-05,MPC85xx: remove support for TQM85xx boards
+u-boot,61c0d6ae77,2012-10-15,gth2: Remove this platform
+u-boot,dee9c534db,2012-10-15,ppc4xx: Remove ML2 board support
+u-boot,a821d08dca,2012-10-15,ppc4xx: Remove AP1000 board support
+u-boot,66b796a560,2012-10-15,tegra: Rename Medcom to Medcom-Wide
+u-boot,bfa5b71408,2012-10-17,mpc82xx: Remove BMW board port
+u-boot,12c79a9578,2012-10-17,powerpc: delete Wind River SBC8560/8540 support
+u-boot,53c41548a9,2012-10-26,arm: arm925t: remove SX1 board
+u-boot,1b0757eced,2012-10-28,"PPC: remove dead boards (AMX860, c2mon, ETX094, IAD210, LANTEC, SCM)"
+u-boot,151eeeb275,2013-02-04,board: xilinx: Remove common folder
+u-boot,74b87c4ceb,2013-02-04,board: xilinx: Remove unused ancient i2c driver
+u-boot,77eea28074,2013-02-07,OMAP3: use a single board file for IGEP devices
+u-boot,7e8c53d7d4,2013-02-14,x86: Remove eNET boards
+u-boot,7c9e89bd1f,2013-03-11,ppc: Remove PCIPPC2 and PCIPPC6 boards
+u-boot,4cfc611b4a,2013-02-28,ARM: ns9750dev: remove remainders of dead board
+u-boot,52587f1ef8,2013-04-12,arm: Remove support for smdk6400
+u-boot,2c2a9f3a1f,2013-04-08,ARM: OMAP5: Rename omap5_evm to omap5_uevm
+u-boot,811acf923d,2013-05-10,cm-t35: move cm-t35 to live in compulab directory
+u-boot,d6ed322222,2013-05-15,Power: remove support for Freescale MPC8220
+u-boot,7f5eef93af,2013-06-10,arm: Remove OMAP2420H4 and all omap24xx support
+u-boot,c174797061,2013-06-26,imx: Add support for the SabreSD shipped with i.MX6DL
+u-boot,54e458de55,2013-07-15,"Revert ""MIPS: Jz4740: Add qi_lb60 board support"""
+u-boot,12607adcd5,2013-07-25,socfpga: Move board/socfpga_cyclone5 to board/socfpga
+u-boot,f8b1e86d47,2013-07-26,mx6qsabrelite: Remove mx6qsabrelite code in favor of nitrogen6x
+u-boot,fb8f4fd3af,2013-08-20,ppc4xx: Remove CANBT board
+u-boot,0610a16cf2,2013-10-07,omap1510inn: arm925t: remove support
+u-boot,532ba09848,2013-11-08,kup: Delete an unused Makefile
+u-boot,6dca9450a2,2013-11-08,EP88x: remove remainders of dead board
+u-boot,304db0b38c,2013-10-17,arm: Remove IXP425 boards pdnb3 and scpu
+u-boot,7a9d109b00,2013-11-09,"qemu-malta: rename to just ""malta"""
+u-boot,649acfe149,2013-11-11,"MPC824x: remove obsolete ""PN62"" board"
+u-boot,79c5c08d7c,2013-11-11,omap730p2: Remove board
+u-boot,c2cde27d58,2013-11-13,mx6: titanium: Move BSP code to barco board directory
+u-boot,af5b9b1f78,2014-01-14,mini2440: remove board support
+u-boot,2d51bc3036,2013-12-20,PowerPC: Drop linkstation_HGLAN support
+u-boot,456ccfdf0d,2014-01-07,TI:omap3: Drop omap3_zoom2
+u-boot,e570aca947,2014-01-14,mx1ads: remove board support
+u-boot,373ee048a8,2014-02-06,ARM: IXP: Remove actux1 board
+u-boot,13e0ee7f9a,2014-02-06,ARM: IXP: Remove actux2 board
+u-boot,38da33f3c1,2014-02-06,ARM: IXP: Remove actux3 board
+u-boot,6ff7aafa4b,2014-02-06,ARM: IXP: Remove actux4 board
+u-boot,5ab502cb89,2014-02-19,dts: move device tree sources to arch/$(ARCH)/dts/
+u-boot,e317de6b08,2014-02-06,ARM: IXP: Remove dvl_host board
+u-boot,254887a57e,2014-02-24,powerpc/t2081qds: Add T2081 QDS board support
+u-boot,3241e3d08c,2014-02-20,venice2: move device tree to fix build error
+u-boot,ba650e9b52,2014-03-10,m68k: Remove M5271EVB and idmr board support
+u-boot,50a91dacb0,2014-03-04,arc: arcangel4: set board entry <none> to fix a build error
+u-boot,585cd86c78,2014-04-17,board: esd: remove remainders of dead boards
+u-boot,d62bb61f7c,2014-04-17,board: prodrive: delete unused source files
+u-boot,a146e8b189,2014-04-18,powerpc: remove NX823 board support
+u-boot,d6b11fd1f0,2014-04-18,powerpc: remove MBX and MBX860T boards support
+u-boot,b8a49bdaaa,2014-04-18,powerpc: remove genietv board support
+u-boot,4fb3925ff8,2014-04-18,"powerpc: remove RPXClassic, RPXlite boards support"
+u-boot,0ebf5f5c12,2014-04-18,powerpc: remove RPXsuper board support
+u-boot,8b043e6dc2,2014-04-18,powerpc: remove rsdproto board support
+u-boot,03f2ecc2cb,2014-04-18,powerpc: remove MOUSSE board support
+u-boot,36bf57b6fb,2014-04-18,arm: remove lubbock board support
+u-boot,538cf92c8c,2014-04-20,MIPS: drop incaip board
+u-boot,e7e9090108,2014-04-23,"powerpc, ids8247: create vendor board dir ids"
+u-boot,258060905e,2014-05-09,sandbox: move source files from board/ to arch/sandbox/
+u-boot,2dabac1337,2014-05-16,sandbox: set sandbox's vendor to null
+u-boot,820969f370,2014-05-13,"siemens:cosmetic, dxr2: rename dxr2 to draco"
+u-boot,3569571db2,2014-05-30,PPC4xx: Remove quad100hd board
+u-boot,373a9788f0,2014-05-30,powerpc: adder: remove orphan board
+u-boot,facb6725c3,2014-05-30,powerpc: mpc8260ads: remove orphan board
+u-boot,6f80bb485d,2014-05-30,powerpc: zpc1900: remove orphan board
+u-boot,d0664db421,2014-05-30,powerpc: rattler: remove orphan board
+u-boot,80bae39aa3,2014-05-30,powerpc: ispan: remove orphan board
+u-boot,49ad566dfa,2014-05-30,powerpc: ep8248: remove orphan board
+u-boot,2868f8625f,2014-05-30,powerpc: kvme080: remove orphan board
+u-boot,7edb1f7b86,2014-05-30,powerpc: debris: remove orphan board
+u-boot,3fe1a8545b,2014-05-30,powerpc: hiddendragon: remove orphan board
+u-boot,7445207f0f,2014-06-05,nand_spl: remove simpc8313 support
+u-boot,dab0f7626e,2014-07-07,"mpc8xx: remove qs850, qs860t board support"
+u-boot,0657e46e28,2014-07-07,"mpc8xx: remove RPXlite_dw, quantum board support"
+u-boot,c750b9c012,2014-07-07,mpc8xx: remove rbc823 board support
+u-boot,c51c1c9af9,2014-07-07,"mpc8xx: remove netta, netta2, netphone board support"
+u-boot,03f9d7d174,2014-07-07,mpc8xx: remove fads board support
+u-boot,b8c1438a7a,2014-07-07,mpc8xx: remove v37 board support
+u-boot,98ad54beb5,2014-07-07,mpc8xx: remove spc1920 board support
+u-boot,d0bc51407c,2014-07-22,powerpc/mpc85xx: Remove P1023 RDS support
+u-boot,e595107ebb,2014-07-25,ARM: keystone2: move K2HK board files to common KS2 board directory
+u-boot,62d636aa2a,2014-08-21,omap: remove omap5912osk board support
+u-boot,0ace4d9d8f,2014-08-21,powerpc: mpc8xx: remove stxxtc board support
+u-boot,d1a4aafd71,2014-08-21,powerpc: mpc8xx: remove svm_sc8xx board
+u-boot,4723ce49e5,2014-08-21,powerpc: mpc8xx: remove SXNI855T board support
+u-boot,6bde1ec10f,2014-08-21,"powerpc: mpc8xx: remove GEN860T, GEN806T_SC board support"
+u-boot,aec6f8c59f,2014-08-21,powerpc: mpc8xx: remove FLAGADM board support
+u-boot,70fbc46192,2014-08-24,nios2: remove obsolete PCI5441 and PK1C20 boards
+u-boot,dc9617e0ce,2014-10-10,powerpc: ppc4xx: remove board support for KAREF and METROBOX
+u-boot,1521cdc530,2014-10-10,powerpc: ppc4xx: remove board support for CRAYL1
+u-boot,9ed3246e19,2014-10-10,powerpc: ppc4xx: remove board support for bluestone
+u-boot,e7a565638a,2014-10-10,powerpc: mpc83xx: remove board support for MERGERBOX and MVBLM7
+u-boot,af55e35d33,2014-10-10,powerpc: mpc5xxx: remove board support for MVBC_P and MVSMR
+u-boot,1655f9f6c7,2014-10-27,ppc: Zap MHPC board
+u-boot,03b004074f,2014-10-27,PowerPC: drop some 74xx_7xx boards and related code
+u-boot,4109cb023f,2014-10-27,ppc: Zap HWW1U1A board
+u-boot,5038d7f189,2014-10-27,ppc: Zap Hymod board
+u-boot,4af5f0f3b4,2014-10-27,ppc: Zap ICU862 board
+u-boot,6afb3574c9,2014-10-27,ppc: Zap IDS8247 board
+u-boot,ccc1950010,2014-10-27,ppc: Zap TQM8260 board
+u-boot,f06f9a1fb1,2014-10-27,ppc: Zap TQM8272 board
+u-boot,d58a9451e7,2014-10-28,ppc/arm: zap EMK boards
+u-boot,9ea7f3a6d8,2014-10-31,Remove unused files
+u-boot,ecfdcee5d9,2014-11-12,powerpc: remove orphaned boards mcc200 and prs200
+u-boot,fe5b9b447c,2014-11-21,x86: Rename chromebook-x86 to coreboot
+u-boot,9316e14400,2014-12-08,ARM: rpi: rename rpi_b to rpi
+u-boot,36da51ebac,2014-12-08,powerpc: mpc8xx: remove hermes board support
+u-boot,ceaf499b50,2015-01-05,"powerpc: manroland: remove uc100, uc101, mucmc52, hmi1001 support"
+u-boot,3c5b20f1b7,2015-01-05,mpc8xx: remove ELPT860 board support
+u-boot,4317d070db,2015-01-05,"mpc8xx: remove KUP4X, KUP4K board support"
+u-boot,72ba368f45,2015-01-05,mpc8xx: remove SPD823TS board support
+u-boot,8737fc7529,2015-01-05,mpc8xx: remove RRvision board support
+u-boot,79cbecb81b,2015-01-05,mpc8xx: remove R360MPI board support
+u-boot,f017cd7f71,2015-01-05,mpc8xx: remove NETVIA board support
+u-boot,acc2372db0,2015-01-05,mpc8xx: remove lwmon board support
+u-boot,ca620cd149,2015-01-05,"mpc8xx: remove IVMS8, IVML24 board support"
+u-boot,5ec71100dc,2015-01-05,mpc8xx: remove IP860 board support
+u-boot,af0e35149b,2015-01-05,mpc8xx: remove ESTEEM192E board support
+u-boot,d19f6a60ec,2015-01-05,"powerpc: remove cogent_8xx, cogent_mpc8260 board support"
+u-boot,b35c0ad6e6,2015-01-05,mpc8260: remove sacsng board support
+u-boot,793116d2c5,2015-01-05,mpc8260: remove ppmc8260 board support
+u-boot,4ad015bab0,2015-01-05,mpc8260: remove ep8260 board support
+u-boot,cc90905f78,2015-01-05,mpc8260: remove VoVPN-GW board support
+u-boot,b3a2bbe1a4,2015-01-05,mpc8260: remove MPC8266ADS board support
+u-boot,dc0b2fb4a7,2015-01-05,"mpc8260: remove PM825, PM826, PM828 board support"
+u-boot,d2fd1d6623,2015-01-05,mpc8260: remove muas3001 board support
+u-boot,87882f5727,2015-01-05,mpc8260: remove IPHASE4539 board support
+u-boot,8eecbaf303,2015-01-05,mpc8260: remove gw8260 board support
+u-boot,e2b1962977,2015-01-05,mpc8260: remove ep82xxm board support
+u-boot,f7e1af8690,2015-01-05,"mpc8260: remove CPU86, CPU87 board support"
+u-boot,9067b30008,2015-01-05,mpc8260: remove atc board support
+u-boot,d622ac3927,2015-01-05,powerpc: mpc824x: remove MPC824X cpu support
+u-boot,cbdc662a2c,2015-01-13,m68k: remove TASREG board
+u-boot,2b8a04e551,2015-01-13,ppx4xx: remove APC405 board
+u-boot,61b57c4ab9,2015-01-13,ppc4xx: remove AR405 board
+u-boot,b5e7c84f72,2015-01-13,ppc4xx: remove ASH405 board
+u-boot,2404124c47,2015-01-13,ppc4xx: remove CMS700 board
+u-boot,3705726010,2015-01-13,ppc4xx: remove CPCIISER4 board
+u-boot,9a4018e09a,2015-01-13,ppc4xx: remove DP405 board
+u-boot,bc114076dc,2015-01-13,ppc4xx: remove DU405 board
+u-boot,7ac9d47a22,2015-01-13,ppc4xx: remove DU440 board
+u-boot,843125daeb,2015-01-13,ppc4xx: remove HH405 board
+u-boot,e434d5d729,2015-01-13,ppc4xx: remove HUB405 board
+u-boot,cc6e715f1b,2015-01-13,ppc4xx: remove OCRTC board
+u-boot,dbe7bb0d21,2015-01-13,ppc4xx: remove PCI405 board
+u-boot,d526330479,2015-01-13,ppc4xx: remove PMC405 board
+u-boot,807db88b62,2015-01-13,ppc4xx: remove VOH405 board
+u-boot,fc88a5bf79,2015-01-13,ppc4xx: remove WUH405 board
+u-boot,5f8f6294a7,2015-01-13,ppc4xx: remove G2000 board
+u-boot,d928664f41,2015-01-16,powerpc: 74xx_7xx: remove 74xx_7xx cpu support
+u-boot,8d1e3cb140,2015-01-23,"powerpc: mpc83xx: remove MPC8360ERDK, EMPC8360EMDS support"
+u-boot,743d48151d,2015-01-23,powerpc: mpc85xx: remove P1_P2_RDB boards
+u-boot,891235366d,2015-01-23,powerpc: mpc85xx: remove P2020COME board support
+u-boot,168dcc6cef,2015-01-23,powerpc: mpc85xx: remove P2020DS board support
+u-boot,5344cc1a82,2015-01-23,"powerpc: ppc4xx: remove PPChameleonEVB, CATcenter boards"
+u-boot,ad734f7dc2,2015-01-23,powerpc: mpc5xxx: remove Total5200 board support
+u-boot,a258e732a7,2015-01-23,powerpc: mpc5xxx: PM520 board support
+u-boot,37b608a52d,2015-01-23,"powerpc: remove icecube_5200, Lite5200, cpci5200, mecp5200, pf5200"
+u-boot,41fbbbbc71,2015-02-24,ARM: remove jadecpu board support
+u-boot,346cfba4f0,2015-02-24,ARM: remove dkb board support
+u-boot,a2f39e830e,2015-02-24,ARM: remove cm4008 and cm41xx board support
+u-boot,29fc6f2492,2015-02-24,ARM: remove a320evb board support
+u-boot,50b82c4b70,2015-02-24,ARM: remove tnetv107x board support
+u-boot,f8296d6975,2015-03-17,powerpc: mpc5xxx: remove BC3450 board support
+u-boot,2da8137b45,2015-03-17,powerpc: ppc4xx: remove JSE board support
+u-boot,6beecd5d09,2015-03-17,powerpc: ppc4xx: remove W7OLMC/W7OLMG board support
+u-boot,41eb4e5c31,2015-03-17,powerpc: mpc5xxx: remove galaxy5200 board support
+u-boot,5043045ded,2015-03-17,powerpc: ppc4xx: remove korat board support
+u-boot,d1db97aaa4,2015-03-30,ARM: tegra: get rid of colibri_t20-common
+u-boot,e57c6e5b50,2015-03-30,ARM: tegra: rename colibri_t20 board/configuration/device-tree
+u-boot,27e7215645,2015-05-10,ppc4xx: Remove sc3 board
+u-boot,f6b42c1403,2015-05-13,ARM: at91: remove non-generic boards
+u-boot,237c36379c,2015-05-13,ARM: tegra: move NVIDIA common files to arch/arm/mach-tegra
+u-boot,62be18ef74,2015-05-15,hummingboard: Remove mx6solo specific support
+u-boot,c8d8d83e4b,2015-05-19,hummingboard: Remove unused directory
+u-boot,9eb45aabe0,2015-06-10,avr32: delete non generic board favr-32-ezkit
+u-boot,c62d2f8fc5,2015-06-10,avr32: delete non generic board mimc200
+u-boot,e369307644,2015-06-10,avr32: delete non generic board hammerhead
+u-boot,8d77576371,2015-08-20,ARM: davinci: remove support for cam_enc_4xx
+u-boot,f089240128,2015-08-23,arm: socfpga: Split Altera socfpga into AV and CV SoCDK
+u-boot,b3537c08e1,2015-08-28,NDS32: Generic Board Support and Unsupport
+u-boot,0d2fc81133,2015-09-02,powerpc: ppc4xx: remove alpr support
+u-boot,54a3f260fd,2015-09-02,"powerpc: ppc4xx: remove csb272, csb472 support"
+u-boot,8fe11b8901,2015-09-02,powerpc: ppc4xx: remove lwmon5 support
+u-boot,c6999e5f85,2015-09-02,powerpc: ppc4xx: remove p3p440 support
+u-boot,242836a893,2015-09-02,powerpc: ppc4xx: remove pcs440ep support
+u-boot,0e03059396,2015-09-02,powerpc: ppc4xx: remove sbc405 support
+u-boot,eb5d1dc7a6,2015-09-02,powerpc: ppc4xx: remove zeus support
+u-boot,972f5320da,2015-09-02,powerpc: mpc5xx: remove cmi_mpc5xx support
+u-boot,2ec69b881c,2015-09-02,"powerpc: mpc85xx: remove stxgp3, stxssa support"
+u-boot,679d4456e9,2015-09-11,arm: Remove balloon3 board
+u-boot,af7f884ba1,2015-09-11,arm: Remove eukrea boards
+u-boot,7495e41ba6,2015-09-11,arm: Remove snowball and u8500_href boards
+u-boot,6761946fb7,2015-09-11,arm: Remove unmaintained davinci boards
+u-boot,5ff33d0404,2015-09-11,arm: Remove dig297 board
+u-boot,5522f12b3c,2015-09-11,arm: Remove eb_cpu9k2 and eb_cpu9k2_ram boards
+u-boot,a6f7f78744,2015-09-11,arm: Remove enbw_cmc board
+u-boot,3eb8f58d75,2015-09-11,arm: Remove ima3-mx53 board
+u-boot,bc0840bcb7,2015-09-11,"arm: Remove imx27lite, imx27_litekit and magnesium boards"
+u-boot,36d14178fc,2015-09-11,arm: Remove mx31_litekit board
+u-boot,df0b116de1,2015-09-11,arm: Remove jornada board
+u-boot,9f840b8d56,2015-09-11,arm: Remove lp8x4x board
+u-boot,7cd768cf2c,2015-09-11,arm: Remove mv88f6281gtw_ge board
+u-boot,b6073fd211,2015-09-11,"arm: Remove mx51_efikamx, mx51_efikasb boards"
+u-boot,0abdd9d01a,2015-09-11,arm: Remove nhk8815 boards and nomadik arch
+u-boot,8dc372f93b,2015-09-11,arm: Remove omap3_mvblx board
+u-boot,93b25c0813,2015-09-11,arm: Remove omap3_sdp3430 board
+u-boot,7a2c1b13d7,2015-09-11,arm: Remove openrd boards
+u-boot,819216ddfa,2015-09-11,arm: Remove otc570 board
+u-boot,35782e9cca,2015-09-11,arm: Remove palmld board
+u-boot,8896325d73,2015-09-11,arm: Remove palmtc board
+u-boot,f6eac00aba,2015-09-11,arm: Remove polaris and trizepsiv boards
+u-boot,79d19734a9,2015-09-11,"arm: Remove portuxg20, stamp9g20 boards"
+u-boot,49d8899ba9,2015-09-11,"arm: Remove pxa255_idp, zipitz2 boards"
+u-boot,daf770864d,2015-09-11,arm: Remove qong board
+u-boot,47b87d2eed,2015-09-11,arm: Remove rd6281a board
+u-boot,7650beb7ca,2015-09-11,arm: Remove scb9328 board
+u-boot,f73db66d62,2015-09-11,arm: Remove tk71 board
+u-boot,0c81f37d9a,2015-09-11,arm: Remove tt01 board
+u-boot,b928e658f4,2015-09-11,arm: Remove versatileab board
+u-boot,bee2b99d06,2015-09-11,arm: Remove vision2 board
+u-boot,6e830dfc1a,2015-09-11,arm: Remove vl_ma2sc board
+u-boot,452ef83046,2015-09-11,arm: Remove vpac270_nor_128 board
+u-boot,1c87dd76c4,2015-09-11,arm: Remove xaeniax board
+u-boot,ad4f54ea86,2015-09-11,arm: Remove palmtreo680 board
+u-boot,b9599dd857,2015-09-11,arm: Remove tx25 board
+u-boot,b352182a00,2015-09-28,arm: Remove wireless_space board
+u-boot,6168dc6a7a,2015-10-23,nios2: zap nios2-generic board dir
+u-boot,9d9e2f5daf,2015-10-27,ebony: Drop
+u-boot,29155e7352,2015-10-27,ocotea: Drop
+u-boot,123b6cd7a4,2015-10-27,taihu: Remove
+u-boot,bb5553c618,2015-10-27,taishan: Drop
+u-boot,74cc8b097d,2015-11-18,board: ti: beagle_x15: Rename to indicate support for TI am57xx evms
+u-boot,6623aee5b6,2015-11-30,"PPC4xx: Create ""liebherr"" vendor directory"
+u-boot,449372148f,2015-11-30,armv8: LS2080A: Rename LS2085A to reflect LS2080A
+u-boot,70c29dcdbc,2016-01-27,ppc: xilinx-ppc405: Remove support for fx12mm
+u-boot,583aefb89c,2016-01-27,xilinx-ppc440: Remove support for v5fx30teval
+u-boot,9ac0efd292,2016-01-27,ppc: xilinx-ppc440: Remove support for ml507
+u-boot,d08fedf691,2016-03-16,mvebu: ds414: Move cmd_syno into ds414 directory
+u-boot,41582e2e77,2016-04-01,"sniper: Change vendor name from lge to lg, matching devicetree vendor prefix"
+u-boot,fe84ebf021,2016-04-11,rpi: remove redundant board files
+u-boot,1d15eb01ae,2016-04-18,"board: Remove overlooked vestiges of ""dave"" board."
+u-boot,367d789d87,2016-05-27,"MARVELL: Delete now-superfluous board/Marvell/{common, include} dirs."
+u-boot,1e23737df8,2016-06-24,board: amlogic: Rename folder for Amlogic boards
+u-boot,2290fe0642,2016-06-24,board/BuR: rename tseries board to brppt1
+u-boot,a4d799939f,2016-06-24,board/BuR: rename kwb board to brxre1
+u-boot,c418addfa9,2016-07-25,board: move all the rockchip board in one folder
+u-boot,cba6bb1b74,2016-07-31,rockchip: rk3288: move evb board to rockchip folder
+u-boot,65fcba1251,2016-08-05,arc: Rename AXS101 board to more generic AXS10x
+u-boot,a7da6f8c3d,2016-08-17,ARM: rmobile: Move rcar-gen2-common to rcar-common
+u-boot,5e9b15034b,2016-11-25,rockchip: Rename jerry files to veyron
+u-boot,fd9080ea50,2016-12-04,arm: Remove smdk2410 board
+u-boot,950c3f700c,2016-12-04,arm: Remove VCMA9 board
+u-boot,633fa0e710,2016-12-05,arm64: mvebu: Rename db-88f7040 files to armada-8k
+u-boot,6f27976455,2017-02-09,rockchip: rename miniarm to tinker board
+u-boot,c5330ae8c8,2017-03-23,arm64: mvebu: Rename the db-88f3720 to armada-37xx platform
+u-boot,ea3310e8aa,2017-04-05,Blackfin: Remove
+u-boot,70cc0c34b6,2017-04-05,OpenRISC: Remove
+u-boot,fcea480d1d,2017-04-05,ARM: mxs: Rename M28EVK
+u-boot,2a4058c240,2017-04-05,ARM: mx5: Rename M53EVK
+u-boot,a548bc511f,2017-04-14,ARM: socfpga: Rename MCVEVK
+u-boot,84a112a1a5,2017-04-18,blackfin: ibf-dsp561: remove orphan Blackfin board
+u-boot,54f302f119,2017-04-18,board: Remove orphan SPARC boards
+u-boot,a96c08f509,2017-05-08,igep0033: Rename to igep003x
+u-boot,5b8e76c35e,2017-06-12,"powerpc, 8xx: remove support for 8xx"
+u-boot,2eb48ff7a2,2017-06-12,"powerpc, 8260: remove support for mpc8260"
+u-boot,5025897774,2017-06-12,"powerpc, 5xx: remove support for 5xx"
+u-boot,2eb3e28b2c,2017-06-12,ARM: tegra: remove Whistler support
+u-boot,3913191c8a,2017-06-12,powerpc: mpc8540ads: mpc8560ads: Drop support for MPC8540/60ADS
+u-boot,064b55cfcb,2017-06-16,"powerpc, 5xxx, 512x: remove support for mpc5xxx and mpc512x"
+u-boot,f1d56dffd7,2017-06-29,ARM: atmel: Rename MA5D4EVK
+u-boot,98f705c9ce,2017-07-03,powerpc: remove 4xx support
+u-boot,daab59ac05,2017-07-06,avr32: Retire AVR32 for good
+u-boot,d7c11502df,2017-07-12,mx6sabreauto: Update to SPL only mode
+u-boot,c25c4fd010,2017-08-26,board/spear/common: move code to arch/arm/cpu/arm926ejs/spear/
+u-boot,52aaddd6f4,2017-11-27,i.MX6: engicam: Add imx6q/imx6ul boards for existing boards
+u-boot,aaa4ba930c,2017-11-29,board: atmel: add sama5d2_ptc_ek board
+u-boot,ff8822998f,2018-01-08,board: engicam: Fix to remove legacy board/icorem6_rqs
+u-boot,448fc44fb8,2018-04-15,mx31ads: Delete
+u-boot,bcca8aa9ee,2018-04-15,imx31_phycore: Delete
+u-boot,28c6cf2677,2018-05-29,board: nx25-ae250: Rename as ax25-ae350
+u-boot,3ebd892fda,2018-06-17,x86: Rename efi-x86 target to efi-x86_app
+u-boot,03b54997d5,2018-07-02,board/aries: Remove
+u-boot,b740074ac4,2018-07-23,m68k: m5253evbe: Remove this board
+u-boot,215b4fae51,2018-08-08,mips: dbau1x00: Remove this board
+u-boot,481ea2e39d,2018-08-08,mips: au1x00: Remove support for these SoCs
+u-boot,adc9b09a23,2018-11-01,emdk->emsdp: Rename board
+u-boot,664fa567ef,2018-11-06,mx8mq_evk: README: Delete file introduced by mistake
+u-boot,8bbfb40e57,2018-11-26,board: amlogic: remove p212 derivatives
+u-boot,302987b6c5,2018-11-26,board: amlogic: move khadas-vim2 as q200 ref board
+u-boot,d54e03b612,2018-11-26,board: amlogic: factorise gxbb boards
+u-boot,ecb76eff56,2019-04-17,arm: am57xx: cl-som-am57x: remove board support
+u-boot,4778afcbe7,2019-04-10,ARM: board: meson: rename odroid-c2 to p200
+u-boot,e4f01b5133,2019-05-07,sh: ecovec: Remove the board
+u-boot,06480665aa,2019-05-07,sh: sh7785lcr: Remove the board
+u-boot,a786d9be88,2019-05-10,sh: mpr2: Remove the board
+u-boot,d7d7e84856,2019-05-10,sh: ms7720se: Remove the board
+u-boot,5736453c6f,2019-05-10,sh: rsk7203: Remove the board
+u-boot,58300f399f,2019-05-10,sh: rsk7264: Remove the board
+u-boot,54eac8b3a3,2019-05-10,sh: rsk7269: Remove the board
+u-boot,89a6b74636,2019-05-10,sh: shmin: Remove the board
+u-boot,5e92c6856b,2019-05-28,eco5pk: remove board
+u-boot,3b88579c64,2019-05-28,ipam390: remove board
+u-boot,8c2644ca69,2019-05-28,cm_t3517: remove board
+u-boot,7a2b51e36f,2019-05-28,ea20: remove board
+u-boot,d7cc0e4d79,2019-05-28,mcx: remove board
+u-boot,881ae794b9,2019-05-28,calimain: remove board
+u-boot,2aa20c43e4,2019-05-28,twister: remove board
+u-boot,899dd71e9f,2019-05-28,mt_ventoux: remove board
+u-boot,4c05e966fd,2019-06-11,ARM: imx: Rename VINING|2000
+u-boot,52883bac27,2019-06-14,sh: ap_sh4a_4a: Remove the board
+u-boot,ea349270e3,2019-06-14,sh: espt_giga: Remove the board
+u-boot,6b371a7a4b,2019-06-14,sh: ms7722: Remove the board
+u-boot,94bb4492e1,2019-06-14,sh: ms7750se: Remove the board
+u-boot,c81b1a8a71,2019-06-14,sh: ap325rxa: Remove the board
+u-boot,a7e3dacbcb,2019-06-14,sh: r0p7734: Remove the board
+u-boot,9a4b90015a,2019-06-13,arm: Remove zipitz2 board
+u-boot,cb8c492f20,2019-08-23,rockchip: rk3288: remove fennec board support
+u-boot,94a16b8e70,2019-10-09,ARM: socfpga: vining_fpga: Rename VINING|FPGA
+u-boot,cb578f0a87,2019-10-16,arm: remove the H2200 board
+u-boot,2a250ae9b6,2019-11-29,MIPS: remove Micronas VCT boards
+u-boot,c82b70bcc3,2020-03-09,imx: remove woodburn board
+u-boot,b1a6bb3b59,2020-04-24,arm: actions: Add common framework for Actions Owl Semi SoCs
+u-boot,df9ebbe17e,2020-05-27,arm: mvebu: Convert CRS305-1G-4S board to CRS3xx-98DX3236
+u-boot,a9c84ffa99,2020-06-11,arm: Remove omap3_pandora_defconfig board
+u-boot,64efd11d3b,2020-06-11,arm: Remove pcm051 board
+u-boot,e3e6782d47,2020-06-18,powerpc: Remove configs/B4420QDS_NAND_defconfig board
+u-boot,f178468b5e,2020-06-18,powerpc: Remove configs/BSC9131RDB_NAND_SYSCLK100_defconfig board
+u-boot,55bcea4fb4,2020-06-18,powerpc: Remove configs/BSC9132QDS_NAND_DDRCLK100_SECURE_defconfig board
+u-boot,447ec175b2,2020-06-18,powerpc: Remove configs/C29XPCIE_NAND_defconfig board
+u-boot,8429b95167,2020-06-18,powerpc: Remove configs/MPC8536DS_36BIT_defconfig board
+u-boot,197fc64578,2020-06-18,powerpc: Remove P1022DS_36BIT_NAND_defconfig board
+u-boot,47df4b5f2a,2020-06-18,powerpc: Remove TWR-P1025_defconfig board
+u-boot,7723a6deb7,2020-06-18,powerpc: Remove T1024QDS_DDR4_SECURE_BOOT_defconfig board
+u-boot,ce17d99d12,2020-06-18,powerpc: Remove T1040QDS_DDR4_defconfig board
+u-boot,5d226cd013,2020-06-18,powerpc: Remove T4160QDS_NAND_defconfig board
+u-boot,50b5326868,2020-06-30,ti814x: Remove platform
+u-boot,76386d6195,2020-07-09,arm: Remove cm_t35 board
+u-boot,a25aea733d,2020-07-09,arm: Remove cm_t54 board
+u-boot,f247354708,2020-07-09,arm: Remove mx31pdk board
+u-boot,ed3294d6d1,2020-07-09,arm: Remove overo board
+u-boot,bce26c45e2,2020-07-09,arm: Remove pepper board
+u-boot,d78b9df763,2020-07-09,logicpd: Drop omap3 zoom1
+u-boot,45833e25fc,2020-07-09,arm: Remove cairo board
+u-boot,bb1cbb2ba6,2020-07-09,arm: Remove pengwyn board
+u-boot,20b1ae018f,2020-09-24,board/freescale: Remove p1023rdb board support
+u-boot,8444860ca0,2021-02-15,arm: Remove apx4devkit board
+u-boot,2ce7b65d6d,2021-02-15,arm: Remove ls2080a_simu board
+u-boot,23397775bc,2021-02-15,ppc: Remove MPC8544DS board
+u-boot,2dce449801,2021-02-15,ppc: Remove MPC8572DS board
+u-boot,41bacbe142,2021-02-15,ppc: Remove MPC8610HPCD board
+u-boot,865acad78f,2021-02-15,ppc: Remove MPC8641HPCN board
+u-boot,a1361f4581,2021-02-15,arm: Remove mx35pdk board
+u-boot,22924317be,2021-02-15,arm: Remove db-88f6281-bp board
+u-boot,5617351532,2021-02-15,sh: Remove MigoR board
+u-boot,215386e48c,2021-02-15,sh: Remove r7780mp board
+u-boot,da43d96f03,2021-02-15,sh: Remove sh7752evb board
+u-boot,0c3cd2443b,2021-02-15,sh: Remove sh7753evb board
+u-boot,f0debb2136,2021-02-15,sh: Remove sh7757lcr board
+u-boot,73effc2dca,2021-02-15,sh: Remove sh7763rdp board
+u-boot,2cc6071ed4,2021-02-25,ppc: Remove MPC8569MDS board
+u-boot,2610bf14b5,2021-02-25,arm: Remove mx25pdk board
+u-boot,1c4bd238b5,2021-02-25,arm: Remove mx53ard board
+u-boot,53ad2db946,2021-02-25,arm: Remove mx53smd board
+u-boot,93ef93b60b,2021-02-25,arm: Remove sksimx6 board
+u-boot,1d636a0cd5,2021-03-05,ppc: qemu: Move board directory from board/freescale to board/emulation
+u-boot,86e07d59ee,2021-03-20,board: mediatek: rename pumpkin board into mt8516
+u-boot,ae2d9506a3,2021-04-08,riscv: sifive: Rename fu540 board to unleashed
+u-boot,d8d3b77fc2,2021-04-10,arm: Remove dms-ba16 board
+u-boot,b3b0680ec3,2021-04-10,arm: Remove kc1 board
+u-boot,4652bef1b6,2021-04-10,arm: Remove apf27 board
+u-boot,c6c26a05b8,2021-04-10,arm: Remove vexpress_ca15_tc2 board
+u-boot,c861d21cba,2021-04-10,arm: Remove ot1200 board
+u-boot,96f599009a,2021-04-10,arm: Remove platinum_picon board
+u-boot,defd0dcfb9,2021-04-10,arm: Remove titanium board
+u-boot,938c174738,2021-04-10,arm: Remove bcm23550_w1d board
+u-boot,0f6807e77b,2021-04-10,arm: Remove bcm28155_ap board
+u-boot,da42646bf4,2021-04-10,arm: Remove Broadcom Cygnus boards
+u-boot,d59bc09d82,2021-04-10,arm: Remove bcm958712k board
+u-boot,ddfc004009,2021-04-10,arm: Remove xpress board
+u-boot,178d70b5b3,2021-04-10,arm: Remove cgtqmx6eval board
+u-boot,d137604c20,2021-04-10,arm: Remove tricorder board
+u-boot,539fba2c10,2021-04-10,arm: Remove xfi3 board
+u-boot,a0cacddcaf,2021-04-10,arm: Remove zc5202 and zc5601 boards
+u-boot,ddfb9aef65,2021-04-10,ppc: Remove MPC8308RDB board
+u-boot,34af2da9ad,2021-04-10,ppc: Remove MPC8349ITX board
+u-boot,d3cfc474b7,2021-04-10,ppc: Remove MPC837XEMDS board
+u-boot,4d24862848,2021-04-10,arm: Remove mx53evk board
+u-boot,4bbcec08eb,2021-04-10,arm: Remove mx6dlarm2 board
+u-boot,9ac8368071,2021-04-10,arm: Remove s32v234evb board
+u-boot,a84ea228bc,2021-04-10,ppc: Remove controlcenterd boards
+u-boot,3cb80c73a8,2021-04-10,arm: Remove wb45n board
+u-boot,80c642f16d,2021-04-10,arm: Remove wb50n board
+u-boot,65a591f639,2021-04-10,arm: Remove picosam9g45 board
+u-boot,397a43dc56,2021-04-10,arm: Remove pfla02 board
+u-boot,b40186fc7e,2021-04-10,arm: Remove SANSA_FUZE_PLUS board
+u-boot,0fa6bafa89,2021-04-10,arm: Remove sc_sps_1 board
+u-boot,56124508ce,2021-04-10,arm: Remove secomx6quq7 board
+u-boot,7db3958f07,2021-04-10,arm: Remove omap3_ha board
+u-boot,be3dec48b0,2021-04-10,arm: Remove ts4600 board
+u-boot,80b386abe3,2021-04-10,arm: Remove ts4800 board
+u-boot,6d426bb173,2021-04-10,arm: Remove am3517_crane board
+u-boot,a99dab1d33,2021-04-10,ppc: Remove Cyrus_P5020 and P5040 boards
+u-boot,bedab97a21,2021-04-12,Tegra: remove e2220-1170 board
+u-boot,5308a71db8,2021-05-25,MIPS: remove deprecated qemu_mips board
+u-boot,f4a6f75b48,2021-07-07,arm: Remove at91rm9200ek boards
+u-boot,bc08dc563e,2021-07-07,arm: Remove edb9315a board
+u-boot,6843862342,2021-07-07,ppc: Remove caddy2 / vme8349 boards
+u-boot,9b7993bba9,2021-07-07,m68k: Remove M5475x boards
+u-boot,eb83d10b42,2021-07-07,m68k: Remove M5485 boards
+u-boot,7458f18e5c,2021-07-07,ppc: Remove MPC8313ERDB boards
+u-boot,139ff3be23,2021-07-07,ppc: Remove MPC8315ERDB board
+u-boot,6c332e2b8c,2021-07-07,ppc: Remove MPC8323ERDB board
+u-boot,1567e3255d,2021-07-07,ppc: Remove MPC832XEMDS boards
+u-boot,a8571337d7,2021-07-07,ppc: Remove MPC8541CDS board
+u-boot,98898601b4,2021-07-07,ppc: Remove MPC8555CDS boards
+u-boot,806968935c,2021-07-07,ppc: Remove MPC8568MDS board
+u-boot,66e3c64f2c,2021-07-07,ppc: Remove kmcoge4 board
+u-boot,dee08b1999,2021-07-07,arm: Remove gplugd board
+u-boot,b617d40c50,2021-07-07,ppc: Remove mpc8308_p1m board
+u-boot,3588e20060,2021-07-07,ppc: Remove sbc8349 board
+u-boot,bb656c687b,2021-07-07,ppc: Remove sbc8548 boards
+u-boot,1c58857ad7,2021-07-07,ppc: Remove sbc8641d board
+u-boot,0e377bbabb,2021-07-07,arm: Remove spear300 boards
+u-boot,1dc77c290f,2021-07-07,arm: Remove spear310 boards
+u-boot,d7221d0d66,2021-07-07,arm: Remove spear320 boards
+u-boot,570c3dcfc1,2021-07-07,arm: Remove spear600 boards and the rest of SPEAr support
+u-boot,5fe4c0cc6e,2021-07-07,ppc: Remove TQM834x board
+u-boot,af96210ae7,2021-07-07,ppc: Remove ve8313 board
+u-boot,ed7fe2bee1,2021-07-07,ppc: Remove xpedite boards
+u-boot,aa697e6904,2021-07-07,arm: Remove nsa310s board
+u-boot,96b97fa311,2021-07-18,m68k: Remove M52277EVB board
+u-boot,5e770daa3c,2021-07-18,m68k: Remove M54418TWR board
+u-boot,a732f621bc,2021-07-18,m68k: Remove M54451EVB board
+u-boot,563cae7c46,2021-07-18,m68k: Remove M54455EVB board
+u-boot,46596c653b,2021-09-13,ppc: Remove UCP1020 board
+u-boot,14b38cb0c2,2021-10-01,arm: Remove flea3 board
+u-boot,fae2ea5951,2021-10-01,ppc: Remove MPC8349EMDS board and ARCH_MPC8349 support
+u-boot,d9be8606bb,2021-10-01,arm: Remove aspenite board
+u-boot,4987658be5,2021-10-01,arm: Remove bg0900 board
+u-boot,8ba59608dc,2021-10-01,arm: Remove zmx25 board and ARCH_MX25
+u-boot,d93d363cb7,2021-08-30,varisys: Remove dead code
+u-boot,679530c3c6,2021-11-15,"board: rename ""tqc"" vendor to ""tq"""
+u-boot,47bcc0d056,2022-04-21,toradex: apalis-imx8x: drop support for apalis imx8x
+u-boot,fc102c87c1,2022-04-21,board: toradex: drop colibri pxa270 support
+u-boot,11232139e3,2022-04-25,nds32: Remove the architecture
+u-boot,08f80184a9,2022-08-12,arm: Remove snapper9260 board
+u-boot,7751f54f91,2022-08-12,ppc: Remove ids8313 board
+u-boot,0fb054b3f7,2022-08-20,arm: Remove armadillo-800eva board
+u-boot,d8d5ab40d5,2022-08-20,arm: Remove cm_t335 board
+u-boot,0040ed7e0c,2022-08-20,ppc: Remove corenet_ds boards
+u-boot,40463b9c4a,2022-08-20,arm: Remove kzm9g board
+u-boot,5663b137e6,2022-08-20,arm: Remove edminiv2 board
+u-boot,c50ff4a933,2022-08-20,arm: Remove warp board
+u-boot,88383fd864,2022-10-06,board/km: remove kirkwood boards
+u-boot,07f97bde54,2022-10-31,arm: bcmbca: remove bcm63158 support under CONFIG_ARCH_BCM63158
+u-boot,779a7b665f,2022-10-31,arm: bcmbca: remove bcm6753 support under CONFIG_ARCH_BCM6753
+u-boot,fdf8f29dc7,2022-10-31,arm: bcmbca: remove bcm68360 support under CONFIG_ARCH_BCM68360
+u-boot,872308c6b1,2022-10-31,arm: bcmbca: remove bcm6858 support under CONFIG_ARCH_BCM6858
+u-boot,367c9e0614,2023-01-10,ARM: omap3: evm: Name this directory omap3evm
+u-boot,8900e2bbec,2023-02-17,riscv: Rename Andes cpu and board names
+u-boot,7a3ee61f55,2023-05-03,arm: Remove omap5_uevm board
+u-boot,41e289bb1f,2023-05-31,arm: Remove ti816x_evm board and ti816x SoC support
+u-boot,4835e86cba,2023-07-25,arm: Remove leftover MAINTAINERS files
+u-boot,1f2e4027fa,2023-07-25,arm: Remove more remnants of bcmcygnus
+u-boot,bded724104,2023-07-25,xes: Remove leftover code
+u-boot,493fd3363f,2023-09-04,nokia_rx51: Remove platform
+u-boot,0218b20888,2023-11-22,board: Move omap3 beagle under beagle vendor folder
+u-boot,110b07c8bc,2023-11-22,arm: mach-k3: Move TI dummy keys out of board folder
+u-boot,969ea37dfd,2024-03-13,stv0991: Remove stv0991 board and architecture code
+u-boot,bb986d9e12,2024-07-17,rockchip: remove support for Theobroma Systems RK3368 Lion
+u-boot,c5de07144a,2024-07-23,arm: Remove omap3_beagle board
+u-boot,1104cd616f,2024-07-23,arm: Remove omap4_panda board
+u-boot,502d7d80ae,2024-07-23,arm: Remove omap4_sdp4430 board
+u-boot,26ed58b40f,2024-07-23,arm: Remove devkit3250 board
+u-boot,2def0df217,2024-09-10,arm: Remove ethernut5 board
+u-boot,68abd1c308,2025-01-29,ARM: renesas: Rename board/renesas/rcar-common to board/renesas/common
+u-boot,e5d4733c2e,2025-06-27,m68k: Remove astro_mcf5373l board
+u-boot,d141a41feb,2025-09-19,board: microchip: icicle: rename all icicle files to generic
+u-boot,add12cb688,2026-01-28,board: nxp: Rename board directory from board/freescale to board/nxp
+u-boot,24ffbb2aa1,2026-02-18,arm: mediatek: consolidate ARMv8 memory maps
+u-boot,77801f4b64,2026-04-02,board: phytec: phycore-imx91-93: Add phyCORE-i.MX91 support
+u-boot,87ea6e6795,2026-06-04,mach-sc5xx: sc573: Rename EZKIT board to EZLITE
+u-boot,d577665526,2026-07-21,spacemit: k1: support multi-board infrastructure
+u-boot,036a1201cf,2026-09-30,board: logicpd: Remove OMAP3 SOM support
+u-boot,08addf800f,2026-09-30,board: logicpd: Remove i.MX6 SOM support
+u-boot,adaa1c5c2c,2026-09-30,board: logicpd: Remove AM3517 EVM support
+u-boot,3f31d496ec,2026-09-30,board: beacon: Remove Beacon EmbeddedWorks RZ/G2 Dev Kit support
+u-boot,2255792e61,2026-09-30,board: beacon: Remove i.MX8MM Beacon EmbeddedWorks Devkit support
+u-boot,0627c1f743,2026-09-30,board: beacon: Remove i.MX8MN Beacon EmbeddedWorks Devkit support
+u-boot,c92d8c3c43,2026-09-30,board: beacon: Remove i.MX8MP Beacon EmbeddedWorks Devkit support

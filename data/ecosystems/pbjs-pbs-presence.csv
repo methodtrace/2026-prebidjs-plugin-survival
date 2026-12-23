@@ -1,0 +1,366 @@
+adapter_id,bidder_code,exit_date,major_release,reentered,reentry_date,days,firm_id,firm_codes,followup,pbs_live,pbs_live_firm
+aardvark,aardvark,2017-12-07,1.0,1,2018-05-14,158,brand_aardvark,2,1,0,0
+adblade,adblade,2017-12-07,1.0,0,,,brand_adblade,1,1,0,0
+adbund,adbund,2017-12-07,1.0,0,,,brand_adbund,1,1,0,0
+adequant,adequant,2017-12-07,1.0,0,,,brand_adequant,1,1,0,0
+adform,adform,2017-12-07,1.0,1,2018-01-10,34,brand_adform,1,1,0,0
+admedia,admedia,2017-12-07,1.0,1,2019-02-11,431,brand_admedia,1,1,0,0
+admixer,admixer,2017-12-07,1.0,1,2018-01-08,32,admixer,4,1,0,0
+adsupply,adsupply,2017-12-07,1.0,0,,,brand_adsupply,1,1,0,0
+adyoulike,adyoulike,2017-12-07,1.0,1,2018-02-23,78,adyoulike,2,1,0,0
+aerserv,aerserv,2017-12-07,1.0,0,,,brand_aerserv,1,1,0,0
+atomx,atomx,2017-12-07,1.0,1,2018-01-22,46,atomx,1,1,0,0
+bidfluence,bidfluence,2017-12-07,1.0,1,2018-11-05,333,bidfluence,1,1,0,0
+brightcom,brightcom,2017-12-07,1.0,1,2019-03-08,456,brightcom,3,1,0,0
+c1x,c1x,2017-12-07,1.0,1,2018-01-30,54,c1exchange,1,1,0,0
+carambola,carambola,2017-12-07,1.0,0,,,brand_carambola,1,1,0,0
+centro,centro,2017-12-07,1.0,0,,,brand_centro,1,1,0,0
+cox,cox,2017-12-07,1.0,1,2018-05-23,167,coxds,1,1,0,0
+criteo,criteo,2017-12-07,1.0,1,2018-05-24,168,criteo,1,1,0,0
+districtmdmx,districtmdmx,2017-12-07,1.0,1,2018-08-01,237,districtm,3,1,0,1
+eplanning,eplanning,2017-12-07,1.0,1,2018-01-22,46,e_planning,1,1,0,0
+essens,essens,2017-12-07,1.0,0,,,brand_essens,1,1,0,0
+gumgum,gumgum,2017-12-07,1.0,1,2018-01-18,42,gumgum,2,1,0,0
+hiromedia,hiromedia,2017-12-07,1.0,0,,,brand_hiromedia,1,1,0,0
+imonomy,imonomy,2017-12-07,1.0,1,2019-05-09,518,brand_imonomy,1,1,0,0
+indexexchange,indexexchange,2017-12-07,1.0,0,,,indexexchange,3,1,1,1
+inneractive,inneractive,2017-12-07,1.0,0,,,brand_inneractive,1,1,0,0
+innity,innity,2017-12-07,1.0,1,2018-02-23,78,brand_innity,1,1,0,0
+kruxlink,kruxlink,2017-12-07,1.0,0,,,brand_kruxlink,1,1,0,0
+lifestreet,lifestreet,2017-12-07,1.0,1,2018-03-08,91,lifestreet,2,1,1,1
+mantis,mantis,2017-12-07,1.0,1,2018-01-22,46,mantisadnetwork,1,1,0,0
+marsmedia,marsmedia,2017-12-07,1.0,1,2019-07-30,600,mars,2,1,0,0
+memeglobal,memeglobal,2017-12-07,1.0,0,,,brand_memeglobal,1,1,0,0
+nginad,nginad,2017-12-07,1.0,0,,,brand_nginad,1,1,0,0
+orbitsoft,orbitsoft,2017-12-07,1.0,1,2018-02-16,71,brand_orbitsoft,4,1,0,0
+piximedia,piximedia,2017-12-07,1.0,1,2018-09-11,278,brand_piximedia,1,1,0,0
+pubgears,pubgears,2017-12-07,1.0,0,,,brand_pubgears,1,1,0,0
+pubmatic,pubmatic,2017-12-07,1.0,1,2018-01-23,47,pubmatic,2,1,1,1
+realvu,realvu,2017-12-07,1.0,0,,,brand_realvu,1,1,0,0
+roxot,roxot,2017-12-07,1.0,0,,,brand_roxot,1,1,0,0
+smartadserver,smartadserver,2017-12-07,1.0,1,2018-01-23,47,equativ,3,1,0,0
+smartyads,smartyads,2017-12-07,1.0,1,2018-03-06,89,smartyads,2,1,0,0
+sonobi,sonobi,2017-12-07,1.0,1,2018-02-05,60,sonobi,1,1,0,0
+spotx,spotx,2017-12-07,1.0,1,2019-01-31,420,spotx,1,1,0,0
+springserve,springserve,2017-12-07,1.0,0,,,springserve,1,1,0,0
+stickyadstv,stickyadstv,2017-12-07,1.0,0,,,stickyadstv,1,1,0,0
+tapsense,tapsense,2017-12-07,1.0,0,,,brand_tapsense,1,1,0,0
+thoughtleadr,thoughtleadr,2017-12-07,1.0,0,,,brand_thoughtleadr,1,1,0,0
+tremor,tremor,2017-12-07,1.0,0,,,brand_tremor,1,1,0,0
+triplelift,triplelift,2017-12-07,1.0,1,2018-07-10,215,triplelift,2,1,0,0
+twenga,twenga,2017-12-07,1.0,0,,,brand_twenga,1,1,0,0
+ucfunnel,ucfunnel,2017-12-07,1.0,1,2018-02-02,57,ucfunnel,1,1,0,0
+unruly,unruly,2017-12-07,1.0,1,2018-04-16,130,unruly,1,1,0,0
+vertoz,vertoz,2017-12-07,1.0,1,2018-02-23,78,vertoz,1,1,0,0
+wideorbit,wideorbit,2017-12-07,1.0,0,,,brand_wideorbit,1,1,0,0
+widespace,widespace,2017-12-07,1.0,1,2018-04-13,127,widespace,1,1,0,0
+xhb,xhb,2017-12-07,1.0,1,2018-06-11,186,xaxis,1,1,0,0
+yieldbot,yieldbot,2017-12-07,1.0,1,2018-03-02,85,yieldbot,1,1,0,0
+yieldmo,yieldmo,2017-12-07,1.0,1,2018-01-31,55,yieldmo,2,1,0,0
+7xbid,7xbid,2019-12-11,3.0,1,2020-03-10,90,brand_7xbid,2,1,0,0
+a4g,a4g,2019-12-11,3.0,1,2020-09-07,271,ad4game,1,1,0,0
+adbutler,adbutler,2019-12-11,3.0,1,2019-12-18,7,brand_adbutler,1,1,0,0
+adman,adman,2019-12-11,3.0,1,2020-02-19,70,admanmedia,1,1,0,0
+admixer,admixer,2019-12-11,3.0,1,2020-01-02,22,admixer,4,1,0,0
+adspirit,adspirit,2019-12-11,3.0,1,2024-02-28,1540,adspirit,3,1,0,0
+adtelligent,adtelligent,2019-12-11,3.0,1,2020-01-23,43,adtelligent,6,1,1,1
+aduptech,aduptech,2019-12-11,3.0,1,2019-12-18,7,adup_tech,1,1,0,0
+andbeyond,andbeyond,2019-12-11,3.0,0,,,brand_andbeyond,1,1,0,0
+aniview,aniview,2019-12-11,3.0,1,2019-12-24,13,aniview,2,1,0,0
+arteebee,arteebee,2019-12-11,3.0,0,,,brand_arteebee,1,1,0,0
+audiencenetwork,audiencenetwork,2019-12-11,3.0,1,2020-01-23,43,meta,2,1,1,1
+bizzclick,bizzclick,2019-12-11,3.0,1,2020-11-19,344,blasto,2,1,0,0
+brainy,brainy,2019-12-11,3.0,0,,,brainy_inc,1,1,0,0
+bridgewell,bridgewell,2019-12-11,3.0,1,2020-01-30,50,bridgewell,1,1,0,0
+buyer,dspx,2019-12-11,3.0,1,2019-12-21,10,dspx,2,1,0,0
+ccx,ccx,2019-12-11,3.0,1,2019-12-31,20,clickonometrics,1,1,0,0
+cleanmedianet,cleanmedianet,2019-12-11,3.0,1,2019-12-19,8,cleanmedia,1,1,0,0
+colombia,colombia,2019-12-11,3.0,1,2020-04-27,138,timesinteret,2,1,0,0
+contentignite,contentignite,2019-12-11,3.0,0,,,contentignite,1,1,0,0
+danmarketplace,danmarket,2019-12-11,3.0,0,,,danmarketplace_owner,3,1,0,0
+decenterads,decenterads,2019-12-11,3.0,1,2020-09-08,272,decenterads,1,1,0,0
+dgads,dgads,2019-12-11,3.0,0,,,garage,3,1,0,0
+emx_digital,emx_digital,2019-12-11,3.0,1,2019-12-18,7,emx,5,1,1,1
+eplanning,eplanning,2019-12-11,3.0,1,2020-01-03,23,e_planning,1,1,1,1
+eywamedia,eywamedia,2019-12-11,3.0,0,,,eywamedia,1,1,0,0
+fairtrade,fairtrade,2019-12-11,3.0,0,,,vaticdigital,1,1,0,0
+fidelity,fidelity,2019-12-11,3.0,1,2019-12-18,7,brand_fidelity,1,1,0,0
+freewheel-ssp,freewheel-ssp,2019-12-11,3.0,1,2020-01-03,23,freewheel,4,1,0,0
+fyber,fyber,2019-12-11,3.0,0,,,inner_active,1,1,0,0
+gambid,gamoshi,2019-12-11,3.0,1,2019-12-18,7,gamoshi,6,1,1,1
+gamma,gamma,2019-12-11,3.0,1,2020-01-08,28,gammassp,1,1,1,1
+giants,giants,2019-12-11,3.0,0,,,brand_ipax,1,1,0,0
+gjirafa,gjirafa,2019-12-11,3.0,1,2020-09-08,272,gjirafa,3,1,0,0
+gxone,gxone,2019-12-11,3.0,0,,,geronimo,1,1,0,0
+innity,innity,2019-12-11,3.0,1,2020-01-09,29,brand_innity,1,1,0,0
+inskin,inskin,2019-12-11,3.0,1,2020-01-24,44,inskinmedia,1,1,0,0
+interactiveoffers,interactiveoffers,2019-12-11,3.0,1,2021-03-19,464,interactiveoffers,2,1,0,0
+iqm,iqm,2019-12-11,3.0,1,2021-07-13,580,iqm,1,1,0,0
+kumma,kumma,2019-12-11,3.0,0,,,brand_kumma,1,1,0,0
+lemma,lemma,2019-12-11,3.0,1,2020-02-10,61,lemmatechnologies,2,1,0,0
+lifestreet,lifestreet,2019-12-11,3.0,1,2020-03-11,91,lifestreet,2,1,1,1
+livewrapped,livewrapped,2019-12-11,3.0,1,2019-12-18,7,brand_livewrapped,1,1,0,0
+nasmediaadmixer,nasmediaadmixer,2019-12-11,3.0,1,2019-12-20,9,nasmedia,1,1,0,0
+oneplanetonly,oneplanetonly,2019-12-11,3.0,0,,,oneplanetonly,2,1,0,0
+optimatic,optimatic,2019-12-11,3.0,0,,,optimatic,1,1,0,0
+orbitsoft,orbitsoft,2019-12-11,3.0,1,2023-01-09,1125,brand_orbitsoft,4,1,0,0
+peak226,peak226,2019-12-11,3.0,1,2026-09-30,2485,edge226,2,1,0,0
+platformio,platformio,2019-12-11,3.0,1,2020-03-26,106,brand_platformio,1,1,0,0
+playgroundxyz,playgroundxyz,2019-12-11,3.0,1,2019-12-23,12,playgroundxyz,2,1,0,0
+pollux,pollux,2019-12-11,3.0,0,,,brand_pollux_network,2,1,0,0
+polymorph,polymorph,2019-12-11,3.0,0,,,getpolymorph,2,1,0,0
+pubnx,pubnx,2019-12-11,3.0,0,,,pubnx,1,1,0,0
+rdn,rdn,2019-12-11,3.0,0,,,lob_inc,1,1,0,0
+readpeak,readpeak,2019-12-11,3.0,1,2019-12-18,7,readpeak,1,1,0,0
+rockyou,rockyou,2019-12-11,3.0,0,,,rockyou,2,1,0,0
+rtbdemandadk,rtbdemandadk,2019-12-11,3.0,0,,,rtbdemand,1,1,0,0
+rxrtb,rexrtb,2019-12-11,3.0,0,,,rexrtb,1,1,0,0
+sara,sara,2019-12-11,3.0,0,,,sara,1,1,0,0
+serverbid,serverbid,2019-12-11,3.0,0,,,serverbid,5,1,0,0
+serverbidserver,serverbidserver,2019-12-11,3.0,0,,,brand_serverbidserver,1,1,0,0
+smartadserver,smartadserver,2019-12-11,3.0,1,2020-01-21,41,equativ,3,1,0,0
+smartyads,smartyads,2019-12-11,3.0,1,2020-02-03,54,smartyads,2,1,0,0
+somoaudience,somo,2019-12-11,3.0,1,2019-12-19,8,somoaudience,2,1,0,1
+sortable,sortable,2019-12-11,3.0,1,2020-03-05,85,sortable,1,1,0,0
+supply2,supply2,2019-12-11,3.0,0,,,mediadonuts,1,1,0,0
+trafficroots,trafficroots,2019-12-11,3.0,0,,,trafficroots,1,1,0,0
+trion,trion,2019-12-11,3.0,1,2019-12-18,7,brand_trion_interactive,1,1,0,0
+ucfunnel,ucfunnel,2019-12-11,3.0,1,2020-01-06,26,ucfunnel,1,1,0,0
+uol,uol,2019-12-11,3.0,0,,,brand_uol,1,1,0,0
+vertamedia,vertamedia,2019-12-11,3.0,0,,,brand_vertamedia,1,1,0,0
+vertoz,vertoz,2019-12-11,3.0,0,,,vertoz,1,1,0,0
+videoreach,videoreach,2019-12-11,3.0,1,2020-01-23,43,brand_video_reach,1,1,0,0
+weborama,weborama,2019-12-11,3.0,0,,,brand_weborama,1,1,0,0
+widespace,widespace,2019-12-11,3.0,1,2019-12-19,8,widespace,1,1,0,0
+xendiz,xendiz,2019-12-11,3.0,0,,,xendiz,1,1,0,0
+yieldbot,yieldbot,2019-12-11,3.0,0,,,yieldbot,1,1,0,0
+yieldmo,yieldmo,2019-12-11,3.0,1,2019-12-17,6,yieldmo,2,1,1,1
+yieldnexus,yieldnexus,2019-12-11,3.0,0,,,yieldnexus,1,1,0,0
+yieldone,yieldone,2019-12-11,3.0,1,2020-01-22,42,platform_one,2,1,0,0
+zedo,zedo,2019-12-11,3.0,1,2020-06-11,183,zedo,1,1,0,0
+1ad4good,1ad4good,2021-06-10,5.0,0,,,1ad4good,4,1,0,0
+7xbid,7xbid,2021-06-10,5.0,0,,,brand_7xbid,2,1,0,0
+aardvark,aardvark,2021-06-10,5.0,0,,,brand_aardvark,2,1,0,0
+adbutler,adbutler,2021-06-10,5.0,1,2024-02-19,984,brand_adbutler,1,1,0,0
+adfinity,adfinity,2021-06-10,5.0,0,,,i,1,1,0,0
+adgeneration,adgeneration,2021-06-10,5.0,1,2021-07-08,28,supership,2,1,1,1
+adglare,adglare,2021-06-10,5.0,0,,,adglare,1,1,0,0
+adhash,adhash,2021-06-10,5.0,1,2021-09-17,99,adhash,1,1,0,0
+adhese,adhese,2021-06-10,5.0,1,2021-07-20,40,adhese,1,1,1,1
+adlive,adlive,2021-06-10,5.0,0,,,adlive,1,1,0,0
+adman,adman,2021-06-10,5.0,1,2021-09-08,90,admanmedia,1,1,1,1
+admatic,admatic,2021-06-10,5.0,1,2022-10-31,508,admatic,2,1,0,0
+admedia,admedia,2021-06-10,5.0,1,2023-02-21,621,brand_admedia,1,1,0,0
+adpartner,adpartner,2021-06-10,5.0,1,2021-08-26,77,adpartner,1,1,0,0
+adprime,adprime,2021-06-10,5.0,1,2021-08-05,56,adprime,1,1,1,1
+adspend,adspend,2021-06-10,5.0,0,,,brand_adspend,2,1,0,0
+advenue,advenue,2021-06-10,5.0,0,,,brand_advenue,1,1,0,0
+advertly,advertly,2021-06-10,5.0,0,,,advertly,1,1,0,0
+aja,aja,2021-06-10,5.0,1,2021-07-20,40,aja_kk,1,1,1,1
+atomx,atomx,2021-06-10,5.0,0,,,atomx,1,1,0,0
+avct,avct,2021-06-10,5.0,0,,,avocet,2,1,0,1
+avng,avng,2021-06-10,5.0,1,2021-08-25,76,advangelists,3,1,0,1
+bidfluence,bidfluence,2021-06-10,5.0,0,,,bidfluence,1,1,0,0
+bidlab,bidlab,2021-06-10,5.0,0,,,brand_bidlab,1,1,0,0
+bidphysics,bidphysics,2021-06-10,5.0,0,,,bidphysics,4,1,0,0
+bizzclick,bizzclick,2021-06-10,5.0,1,2021-07-28,48,blasto,2,1,0,0
+boldwin,boldwin,2021-06-10,5.0,1,2021-08-03,54,bold_win,3,1,0,0
+byplay,byplay,2021-06-10,5.0,0,,,tsumikiinc,1,1,0,0
+c1x,c1x,2021-06-10,5.0,1,2022-08-02,418,c1exchange,1,1,0,0
+cedato,cedato,2021-06-10,5.0,0,,,cedato,1,1,0,0
+clickforce,clickforce,2021-06-10,5.0,1,2021-07-20,40,clickforce,1,1,0,0
+clicktripz,clicktripz,2021-06-10,5.0,0,,,clicktripz,2,1,0,0
+collectcent,collectcent,2021-06-10,5.0,0,,,brand_collectcent,1,1,0,0
+colombia,colombia,2021-06-10,5.0,1,2024-05-24,1079,timesinteret,2,1,0,0
+converge,converge,2021-06-10,5.0,0,,,brand_converge_digital,1,1,0,0
+cosmos,cosmos,2021-06-10,5.0,0,,,cosmoshq,1,1,0,0
+cpmstar,cpmstar,2021-06-10,5.0,1,2021-08-11,62,cpmstar,1,1,1,1
+dailyhunt,dailyhunt,2021-06-10,5.0,1,2021-12-08,181,brand_dailyhunt,2,1,0,0
+decenterads,decenterads,2021-06-10,5.0,0,,,decenterads,1,1,1,1
+djax,djax,2021-06-10,5.0,1,2024-08-17,1164,djaxtech,2,1,0,0
+e_volution,e_volution,2021-06-10,5.0,1,2022-01-14,218,e_volution,1,1,1,1
+ebdr,ebdr,2021-06-10,5.0,1,2021-07-20,40,engagebdr,2,1,0,1
+edgequeryx,edgequeryx,2021-06-10,5.0,0,,,edgequery,2,1,0,0
+emoteev,emoteev,2021-06-10,5.0,0,,,emoteev,1,1,0,0
+engageya,engageya,2021-06-10,5.0,1,2021-10-19,131,engageya,1,1,0,0
+envivo,envivo,2021-06-10,5.0,0,,,nvivo,1,1,0,0
+fidelity,fidelity,2021-06-10,5.0,0,,,brand_fidelity,1,1,0,0
+fluct,fluct,2021-06-10,5.0,1,2021-09-16,98,fluct,2,1,0,0
+gamma,gamma,2021-06-10,5.0,1,2021-06-16,6,gammassp,1,1,1,1
+getintent,getintent,2021-06-10,5.0,1,2021-07-20,40,brand_getintent,2,1,0,0
+gnet,gnet,2021-06-10,5.0,1,2021-06-29,19,grumft,1,1,0,0
+haxmedia,haxmedia,2021-06-10,5.0,0,,,haxmediapartners,1,1,0,0
+hpmdnetwork,hpmdnetwork,2021-06-10,5.0,0,,,hpmdnetwork,2,1,0,0
+huddledmasses,colossusssp,2021-06-10,5.0,1,2021-08-03,54,colossus,3,1,0,1
+ias,ias,2021-06-10,5.0,0,,,integralads,1,1,0,0
+imonomy,imonomy,2021-06-10,5.0,0,,,brand_imonomy,1,1,0,0
+impactify,impactify,2021-06-10,5.0,1,2021-06-29,19,impactify,2,1,0,0
+innity,innity,2021-06-10,5.0,1,2021-07-12,32,brand_innity,1,1,0,0
+iprom,iprom,2021-06-10,5.0,1,2021-11-18,161,iprom,1,1,0,0
+ironsource,ironsource,2021-06-10,5.0,0,,,ironsrc,1,1,0,0
+jcm,jcm,2021-06-10,5.0,0,,,jcartermarketing,2,1,0,0
+komoona,komoona,2021-06-10,5.0,0,,,brand_komoona,1,1,0,0
+krushmedia,krushmedia,2021-06-10,5.0,1,2021-08-10,61,krushmedia,1,1,1,1
+kubient,kubient,2021-06-10,5.0,1,2021-07-07,27,kubient,1,1,1,1
+lemma,lemma,2021-06-10,5.0,0,,,lemmatechnologies,2,1,0,0
+lifestreet,lifestreet,2021-06-10,5.0,1,2022-08-26,442,lifestreet,2,1,1,1
+lkqd,lkqd,2021-06-10,5.0,1,2022-02-16,251,lkqd,1,1,0,0
+logan,logan,2021-06-10,5.0,1,2021-08-09,60,logan,1,1,0,0
+logicad,logicad,2021-06-10,5.0,1,2021-07-01,21,so_netmedia,1,1,1,1
+loopme,loopme,2021-06-10,5.0,1,2025-04-27,1417,loopme,1,1,1,1
+lunamedia,lunamedia,2021-06-10,5.0,0,,,lunamedia,2,1,1,1
+luponmedia,luponmedia,2021-06-10,5.0,1,2021-11-18,161,luponmedia,1,1,0,0
+madvertise,madvertise,2021-06-10,5.0,1,2021-06-21,11,madvertise,1,1,1,1
+mantis,mantis,2021-06-10,5.0,1,2021-07-19,39,mantisadnetwork,1,1,0,0
+meazy,meazy,2021-06-10,5.0,0,,,meazy,1,1,0,0
+mediago,mediago,2021-06-10,5.0,1,2022-08-24,440,baidu,3,1,0,0
+mgid,mgid,2021-06-10,5.0,1,2021-08-25,76,mgid,2,1,1,1
+microad,microad,2021-06-10,5.0,1,2021-06-16,6,microad,1,1,0,0
+missena,missena,2021-06-10,5.0,1,2021-11-17,160,missena,2,1,0,0
+mobfox,mobfox,2021-06-10,5.0,0,,,matomy,2,1,0,0
+mobfoxpb,mobfoxpb,2021-06-10,5.0,1,2022-04-28,322,mobfox,1,1,1,1
+mobsmart,mobsmart,2021-06-10,5.0,0,,,kpis,1,1,0,0
+mytarget,mytarget,2021-06-10,5.0,1,2021-09-30,112,brand_mytarget,1,1,0,0
+nafdigital,nafdigital,2021-06-10,5.0,0,,,brand_nafdigital,1,1,0,0
+nanointeractive,nanointeractive,2021-06-10,5.0,0,,,nanointeractive,2,1,1,1
+nasmediaadmixer,nasmediaadmixer,2021-06-10,5.0,0,,,nasmedia,1,1,0,0
+newborntownweb,newborntownweb,2021-06-10,5.0,0,,,newborntown,1,1,0,0
+nextmillenium,nextmillennium,2021-06-10,5.0,1,2021-08-03,54,nextmillennium,2,1,0,0
+nextroll,nextroll,2021-06-10,5.0,1,2021-10-06,118,nextroll,1,1,0,0
+open8,open8,2021-06-10,5.0,1,2022-03-21,284,brand_open8,1,1,0,0
+optimera,optimera,2021-06-10,5.0,0,,,optimera,1,1,0,0
+otm,otm,2021-06-10,5.0,1,2021-10-27,139,brand_otm,1,1,0,0
+outcon,outcon,2021-06-10,5.0,0,,,brand_outcon,1,1,0,0
+papyrus,papyrus,2021-06-10,5.0,0,,,papyrus,1,1,0,0
+performax,performax,2021-06-10,5.0,1,2024-05-07,1062,performax,2,1,0,0
+piximedia,piximedia,2021-06-10,5.0,0,,,brand_piximedia,1,1,0,0
+platformio,platformio,2021-06-10,5.0,0,,,brand_platformio,1,1,0,0
+project-limelight,project-limelight,2021-06-10,5.0,0,,,project_limelight,4,1,0,0
+proxistore,proxistore,2021-06-10,5.0,1,2021-07-08,28,proxistore,1,1,0,0
+pubx,pubx,2021-06-10,5.0,1,2021-06-29,19,pub_x,1,1,0,0
+reklamstore,reklamstore,2021-06-10,5.0,0,,,reklamstore,1,1,0,0
+reload,reload,2021-06-10,5.0,0,,,brand_reload,1,1,0,0
+resultsmedia,resultsmedia,2021-06-10,5.0,0,,,resultsmedia,1,1,0,0
+revcontent,revcontent,2021-06-10,5.0,1,2021-07-06,26,revcontent,1,1,1,1
+rise,rise,2021-06-10,5.0,1,2021-07-06,26,risecodes,1,1,0,0
+rtbdemand,rtbdemand,2021-06-10,5.0,0,,,project_limelight,4,1,0,0
+rtbsape,rtbsape,2021-06-10,5.0,1,2021-07-06,26,sape,2,1,0,0
+rtbsolutions,rtbsolutions,2021-06-10,5.0,0,,,rtbsolutions,2,1,0,0
+saambaa,saambaa,2021-06-10,5.0,1,2021-11-03,146,advangelists,3,1,0,1
+seedingalliance,seedingalliance,2021-06-10,5.0,1,2021-09-17,99,seeding_alliance,2,1,0,0
+segmento,segmento,2021-06-10,5.0,0,,,segmento,1,1,0,0
+sekindoum,sekindoum,2021-06-10,5.0,0,,,brand_sekindoum,1,1,0,0
+shinez,shinez,2021-06-10,5.0,1,2022-06-26,381,shinez,2,1,0,0
+slimcut,slimcut,2021-06-10,5.0,1,2021-09-30,112,brand_slimcut,2,1,0,0
+smartico,smartico,2021-06-10,5.0,1,2021-07-12,32,smartico,1,1,0,0
+smartrtb,smartrtb,2021-06-10,5.0,0,,,smrtb,3,1,1,1
+smms,smms,2021-06-10,5.0,0,,,softbank,1,1,0,0
+somoaudience,somo,2021-06-10,5.0,0,,,somoaudience,2,1,0,1
+sortable,sortable,2021-06-10,5.0,1,2021-07-09,29,sortable,1,1,0,0
+stv,stv,2021-06-10,5.0,1,2023-03-10,638,smartstream,2,1,0,0
+taphype,taphype,2021-06-10,5.0,0,,,taphype,1,1,0,0
+tim,tim,2021-06-10,5.0,0,,,thetimmedia,2,1,0,0
+toprtb,toprtb,2021-06-10,5.0,0,,,djaxtech,2,1,0,0
+trendqube,trendqube,2021-06-10,5.0,0,,,brand_trendqube,1,1,0,0
+tribeos,tribeos,2021-06-10,5.0,0,,,tribeos,1,1,0,0
+turktelekom,turktelekom,2021-06-10,5.0,0,,,brand_t_rk_telekom,1,1,0,0
+unicorn,unicorn,2021-06-10,5.0,1,2021-07-30,50,unicorn,2,1,1,1
+vdoai,vdoai,2021-06-10,5.0,1,2021-06-29,19,z1media,1,1,0,0
+vi,vi,2021-06-10,5.0,0,,,brand_vi,1,1,0,0
+vidazoo,vidazoo,2021-06-10,5.0,1,2021-06-15,5,vidazoo,3,1,0,0
+videofy,videofy,2021-06-10,5.0,0,,,videofy,1,1,0,0
+videonow,videonow,2021-06-10,5.0,1,2022-07-27,412,brand_videonow,1,1,0,0
+videoreach,videoreach,2021-06-10,5.0,1,2021-07-06,26,brand_video_reach,1,1,0,0
+vmg,vmg,2021-06-10,5.0,0,,,vmgood,1,1,0,0
+vrtcal,vrtcal,2021-06-10,5.0,1,2021-06-29,19,vrtcal,1,1,1,1
+vuble,vuble,2021-06-10,5.0,0,,,mediabong,1,1,0,0
+welect,welect,2021-06-10,5.0,1,2022-01-03,207,welect,2,1,0,0
+windtalker,windtalker,2021-06-10,5.0,0,,,brand_windtalker,1,1,0,0
+wipes,wipes,2021-06-10,5.0,1,2021-08-20,71,3_shake,2,1,0,0
+xhb,xhb,2021-06-10,5.0,0,,,xaxis,1,1,0,0
+zedo,zedo,2021-06-10,5.0,0,,,zedo,1,1,0,0
+ebdr,ebdr,2024-06-13,9.0,0,,,engagebdr,2,1,0,0
+iqm,iqm,2024-06-13,9.0,0,,,iqm,1,1,0,0
+spotx,spotx,2024-06-13,9.0,0,,,spotx,1,1,0,0
+optable,optable,2026-03-12,11.0,0,,,optable,1,0,0,0
+adhash,adhash,2026-12-20,12.0 (as if),0,,,adhash,1,0,0,0
+adnow,adnow,2026-12-20,12.0 (as if),0,,,adnow,1,0,0,0
+adpartner,adpartner,2026-12-20,12.0 (as if),0,,,adpartner,1,0,0,0
+adtrue,adtrue,2026-12-20,12.0 (as if),0,,,adtrue,1,0,0,0
+adxcg,adxcg,2026-12-20,12.0 (as if),0,,,adxcg,2,0,1,1
+alkimi,alkimi,2026-12-20,12.0 (as if),0,,,alkimi,1,0,1,1
+ampliffy,ampliffy,2026-12-20,12.0 (as if),0,,,ampliffy,4,0,0,0
+anyclip,anyclip,2026-12-20,12.0 (as if),0,,,anyclip,1,0,0,0
+appmonstamedia,appmonstamedia,2026-12-20,12.0 (as if),0,,,appmonsta,1,0,1,1
+astraone,astraone,2026-12-20,12.0 (as if),0,,,brand_astraone,1,0,0,0
+automatad,automatad,2026-12-20,12.0 (as if),0,,,automatad,2,0,1,1
+axis,axis,2026-12-20,12.0 (as if),0,,,axis_marketplace,1,0,1,1
+bedigitech,bedigitech,2026-12-20,12.0 (as if),0,,,bedigitech,1,0,0,0
+beyondmedia,beyondmedia,2026-12-20,12.0 (as if),0,,,andbeyond,2,0,1,1
+bidfuse,bidfuse,2026-12-20,12.0 (as if),0,,,bidfuse,1,0,1,1
+bizzclick,blasto,2026-12-20,12.0 (as if),0,,,blasto,2,0,1,1
+blue,blue,2026-12-20,12.0 (as if),0,,,getblue,1,0,1,1
+bms,bms,2026-12-20,12.0 (as if),0,,,getbms,1,0,0,0
+brightmountainmedia,bmtm,2026-12-20,12.0 (as if),0,,,brightmountainmedia,2,0,1,1
+bucksense,bucksense,2026-12-20,12.0 (as if),0,,,bucksense,1,0,0,0
+chtnw,chtnw,2026-12-20,12.0 (as if),0,,,cht,1,0,0,0
+clydo,clydo,2026-12-20,12.0 (as if),0,,,clydo,1,0,1,1
+coinzilla,coinzilla,2026-12-20,12.0 (as if),0,,,sevio,3,0,1,1
+dailyhunt,dailyhunt,2026-12-20,12.0 (as if),0,,,brand_dailyhunt,2,0,0,0
+datawrkz,datawrkz,2026-12-20,12.0 (as if),0,,,datawrkz,1,0,0,0
+dexerto,dexerto,2026-12-20,12.0 (as if),0,,,dexerto,1,0,0,0
+distroscale,distroscale,2026-12-20,12.0 (as if),0,,,distroscale,2,0,0,0
+engageya,engageya,2026-12-20,12.0 (as if),0,,,engageya,1,0,0,0
+glomex,glomex,2026-12-20,12.0 (as if),0,,,glomex,1,0,0,0
+greenbids,greenbids,2026-12-20,12.0 (as if),0,,,brand_greenbids,1,0,0,0
+grid,grid,2026-12-20,12.0 (as if),0,,,mediagrid,2,0,1,1
+growads,growads,2026-12-20,12.0 (as if),0,,,brand_growadvertising,2,0,0,0
+harion,harion,2026-12-20,12.0 (as if),0,,,markappmedia,1,0,1,1
+illumin,illumin,2026-12-20,12.0 (as if),0,,,illumin,2,0,0,1
+integr8,integr8,2026-12-20,12.0 (as if),0,,,gjirafa,3,0,0,0
+interactiveoffers,interactiveoffers,2026-12-20,12.0 (as if),0,,,interactiveoffers,2,0,1,1
+iqzone,iqzone,2026-12-20,12.0 (as if),0,,,iqzone,2,0,1,1
+ivs,ivs,2026-12-20,12.0 (as if),0,,,ivs,1,0,0,0
+kiviads,kiviads,2026-12-20,12.0 (as if),0,,,kiviads,4,0,1,1
+kubient,kubient,2026-12-20,12.0 (as if),0,,,kubient,1,0,0,0
+lkqd,lkqd,2026-12-20,12.0 (as if),0,,,lkqd,1,0,0,0
+lm_kiviads,lm_kiviads,2026-12-20,12.0 (as if),0,,,kiviads,4,0,1,1
+malltv,malltv,2026-12-20,12.0 (as if),0,,,gjirafa,3,0,0,0
+mantis,mantis,2026-12-20,12.0 (as if),0,,,mantisadnetwork,1,0,0,0
+mediakeys,mediakeys,2026-12-20,12.0 (as if),0,,,mediakeys,1,0,0,0
+mgidx,mgidx,2026-12-20,12.0 (as if),0,,,mgid,2,0,1,1
+onomagic,onomagic,2026-12-20,12.0 (as if),0,,,brand_onomagic,1,0,0,0
+opamarketplace,opamarketplace,2026-12-20,12.0 (as if),0,,,vidazoo,3,0,0,1
+open8,open8,2026-12-20,12.0 (as if),0,,,brand_open8,1,0,0,0
+oraki,oraki,2026-12-20,12.0 (as if),0,,,oraki,1,0,1,1
+padsquad,padsquad,2026-12-20,12.0 (as if),0,,,bidphysics,4,0,0,0
+pubcircle,pubcircle,2026-12-20,12.0 (as if),0,,,smartyads,2,0,0,1
+pubgenius,pubgenius,2026-12-20,12.0 (as if),0,,,pubgenius,1,0,0,0
+pubrise,pubrise,2026-12-20,12.0 (as if),0,,,pubrise,1,0,1,1
+pubx,pubx,2026-12-20,12.0 (as if),0,,,pub_x,1,0,0,0
+pwbid,pwbid,2026-12-20,12.0 (as if),0,,,pubwise,2,0,1,1
+qt,qt,2026-12-20,12.0 (as if),0,,,qt,1,0,1,1
+qwarry,qwarry,2026-12-20,12.0 (as if),0,,,brand_qwarry,1,0,0,0
+redtram,redtram,2026-12-20,12.0 (as if),0,,,redtram,1,0,0,0
+retailspot,retailspot,2026-12-20,12.0 (as if),0,,,retail_spot,2,0,0,0
+rhythmone,rhythmone,2026-12-20,12.0 (as if),0,,,rhythmone,1,0,0,0
+shinez,shinez,2026-12-20,12.0 (as if),0,,,shinez,2,0,0,0
+shinezrtb,shinezrtb,2026-12-20,12.0 (as if),0,,,shinez,2,0,0,0
+silverpush,silverpush,2026-12-20,12.0 (as if),0,,,silverpush,1,0,1,1
+slimcut,slimcut,2026-12-20,12.0 (as if),0,,,brand_slimcut,2,0,0,0
+smoot,smoot,2026-12-20,12.0 (as if),0,,,smoot,1,0,1,1
+stn,stn,2026-12-20,12.0 (as if),0,,,stnvideo,1,0,0,0
+suim,suim,2026-12-20,12.0 (as if),0,,,suimad,1,0,0,0
+talkads,talkads,2026-12-20,12.0 (as if),0,,,natexo,1,0,0,0
+themoneytizer,themoneytizer,2026-12-20,12.0 (as if),0,,,themoneytizer,1,0,0,0
+tpmn,tpmn,2026-12-20,12.0 (as if),0,,,tpmn,1,0,1,1
+twistdigital,twistdigital,2026-12-20,12.0 (as if),0,,,twist,1,0,0,0
+vibrantmedia,vibrantmedia,2026-12-20,12.0 (as if),0,,,vibrantmedia,1,0,0,0
+viewdeosdx,viewdeosdx,2026-12-20,12.0 (as if),0,,,brand_viewdeosdx,1,0,0,0
+viously,viously,2026-12-20,12.0 (as if),0,,,viously,1,0,0,0
+viqeo,viqeo,2026-12-20,12.0 (as if),0,,,brand_viqeo,1,0,0,0
+vlyby,vlyby,2026-12-20,12.0 (as if),0,,,brand_vlyby,1,0,0,0
+widespace,widespace,2026-12-20,12.0 (as if),0,,,widespace,1,0,0,0
+wipes,wipes,2026-12-20,12.0 (as if),0,,,3_shake,2,0,0,0
+yieldlift,yieldlift,2026-12-20,12.0 (as if),0,,,bidphysics,4,0,0,0
+zmaticoo,zmaticoo,2026-12-20,12.0 (as if),0,,,eclicktech,1,0,1,1

@@ -1,0 +1,8 @@
+row,n,first,occ,gap
+"back at five, last removed by 1.0",13,,,
+"back at five, last removed by 3.0",27,,,
+"back at five, last removed by 5.0",64,,,
+"back at five, last removed by another commit",1,,,
+first removal not in a purge,485,0.919639,0.924613,0.004974
+entered before 5.0,381,0.309711,0.585302,0.275591
+entered on or after 5.0,349,0.94857,0.94857,0.0

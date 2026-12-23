@@ -1,0 +1,19 @@
+platform,adapter_id,exit_date,reason,marked_date,detail,source
+telegraf,outputs/influxdb,2015-08-11,restructure,,refactor in the first months; back the next day,first-parent history
+telegraf,outputs/graylog,2016-05-31,reverted,,add reverted and re-added the same day,#1299 subject
+telegraf,inputs/rollbar_webhooks,2016-06-22,restructure,,folded into the combined webhooks plugin with github_webhooks,commit e603825e3 subject
+telegraf,inputs/pgbouncer,2016-08-17,reverted,,add reverted before release; re-added 2018-08-01 (#3918),commit subject
+telegraf,inputs/tengine,2018-05-23,reverted,,add reverted; re-added 2018-06-07,#4160 subject
+telegraf,inputs/ras,2020-10-16,reverted,,temporarily removed; back four days later (#8293),commit subject
+telegraf,outputs/riemann_legacy,2024-02-26,superseded,1.3.0,"deprecated since 1.3.0, removal scheduled for 1.30.0: use outputs.riemann",#14867 and outputs/deprecations.go
+telegraf,inputs/udp_listener,2024-02-26,superseded,1.3.0,"deprecated since 1.3.0, removal scheduled for 1.30.0: use inputs.socket_listener",#14866 and inputs/deprecations.go
+telegraf,inputs/tcp_listener,2024-02-26,superseded,1.3.0,"deprecated since 1.3.0, removal scheduled for 1.30.0: use inputs.socket_listener",#14865 and inputs/deprecations.go
+telegraf,inputs/snmp,2024-02-26,superseded,1.0.0,"snmp_legacy, deprecated since 1.0.0, removal scheduled for 1.30.0: use inputs.snmp",#14864 and inputs/deprecations.go
+telegraf,inputs/kafka_consumer_legacy,2024-02-26,superseded,1.4.0,"deprecated since 1.4.0, removal scheduled for 1.30.0: use inputs.kafka_consumer",#14863 and inputs/deprecations.go
+telegraf,inputs/jolokia,2024-02-26,superseded,1.5.0,"deprecated since 1.5.0, removal scheduled for 1.30.0: use inputs.jolokia2",#14862 and inputs/deprecations.go
+telegraf,inputs/httpjson,2024-02-26,superseded,1.6.0,"deprecated since 1.6.0, removal scheduled for 1.30.0: use inputs.http",#14860 and inputs/deprecations.go
+telegraf,inputs/cassandra,2024-02-26,superseded,1.7.0,"deprecated since 1.7.0, removal scheduled for 1.30.0: use inputs.jolokia2 with the cassandra example",#14859 and inputs/deprecations.go
+telegraf,inputs/logparser,2025-06-13,superseded,1.15.0,deprecated since 1.15.0: use inputs.tail with grok; removed with a config migration,#17170 and inputs/deprecations.go
+telegraf,inputs/aerospike,2026-08-13,superseded,1.30.0,"deprecated since 1.30.0, removal scheduled for 1.40.0: use inputs.prometheus with the Aerospike Prometheus Exporter",#19125 and inputs/deprecations.go
+telegraf,outputs/amon,2026-08-13,defunct,1.37.0,deprecated since 1.37.0: service doesn't exist anymore and platform code is unmaintained,#19123 and outputs/deprecations.go
+telegraf,inputs/sflow,2026-08-13,superseded,1.31.0,"deprecated since 1.31.0, removal scheduled for 1.40.0: use inputs.netflow",#19124 and inputs/deprecations.go

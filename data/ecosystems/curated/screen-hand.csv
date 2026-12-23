@@ -1,0 +1,230 @@
+ecosystem,commit,module,exit_date,reason,note
+coreboot,eec65a6938,,,restructure,svn sync cleanup; board re-added
+coreboot,444bc4b1c8,,,restructure,island renamed to agami
+coreboot,5346533656,,,rule_noncompliant,unsupported; fails autobuild (abuild log)
+coreboot,b8c2aa2ce8,,,restructure,qemu-i386 renamed qemu-x86
+coreboot,1c53d771c1,,,unstated,no reason given
+coreboot,3063d5dfde,,,restructure,alix2d3 generalized to cover 2d2
+coreboot,c0bde289c2,,,defunct,OLPC boards retired
+coreboot,00cc7f4355,,,restructure,qemu-x86 renamed qemu-i440fx
+coreboot,2d510d01d1,,,restructure,danube renamed pistachio
+coreboot,7c78f07c42,,,restructure,snow renamed daisy; empty dir
+coreboot,fb50124d22,,,superseded,FSP code path duplicated by two native paths
+coreboot,b19425b46b,,,restructure,deduplicated into google/veyron
+coreboot,b952b0d356,,,restructure,folded into variant per change 17329
+coreboot,1dfc0a64d4,,,restructure,per-board dirs folded into variants
+coreboot,7f520c8fe6,,,defunct,deprecated development board
+coreboot,0a6c62fbbe,,,restructure,x11ssh restructured as x11 series
+coreboot,dc0b1875a9,,,unmaintained,last user of AGESA f12 code; removed to drop vendor code
+coreboot,75cd6d2a97,,,restructure,leftover of removed board
+coreboot,d456f65056,,,rule_noncompliant,FSP binaries not public; SoC support dropped
+coreboot,fe18b4ba92,,,restructure,leftover placeholder directories
+coreboot,d8aaa220c8,,,restructure,3500 renamed 3x00 with variants
+coreboot,e02dc13b87,,,restructure,moved under starlabs/adl
+coreboot,7f02993393,,,restructure,moved under starlabs/adl
+u-boot,c935d3bd8b,,,restructure,moved to board/altera
+u-boot,0608e04da9,,,restructure,KUP4K reworked as KUP4X
+u-boot,8a316c9b62,,,restructure,AMCC PPC4xx boards moved to board/amcc
+u-boot,d96f41e016,,,restructure,TQM85xx common code
+u-boot,6d3e010723,,,restructure,solidcard3 renamed sc3
+u-boot,700200c67e,,,restructure,Yosemite and Yellowstone merged
+u-boot,86b116b1b1,,,restructure,cm1_qp1 renamed cm5200
+u-boot,f2302d4430,,,reverted,merge fix
+u-boot,86e9cdf8c4,,,restructure,boards moved into one dir
+u-boot,576afd4fae,,,restructure,integratorap and integratorcp merged
+u-boot,2c15513010,,,restructure,common code moved to driver
+u-boot,7b18c227b8,,,restructure,vendor hierarchy
+u-boot,158557001a,,,restructure,da830 dir renamed
+u-boot,c00ac259f6,,,restructure,X-ES boards renamed
+u-boot,62ddcf05e7,,,restructure,kmeter1 common code shared
+u-boot,5b51e7f3ca,,,restructure,common code moved to arch
+u-boot,6e9e6c36a6,,,restructure,gdsys reset made generic
+u-boot,61c0d6ae77,,,firm_request,removed by its former maintainer
+u-boot,12c79a9578,,,defunct,removed from Linux kernel first
+u-boot,c174797061,,,restructure,mx6qsabresd renamed
+u-boot,2d51bc3036,,,rule_noncompliant,needs new cache functions; maintainer unresponsive
+u-boot,254887a57e,,,restructure,t2080qds generalized
+u-boot,ba650e9b52,,,rule_noncompliant,CONFIG_SYS_HZ must be 1000
+u-boot,e7e9090108,,,restructure,moved to vendor dir ids
+u-boot,2dabac1337,,,restructure,sandbox vendor dir removed
+u-boot,7445207f0f,,,rule_noncompliant,nand_spl removal announced before v2014.07
+u-boot,62d636aa2a,,,unmaintained,maintainer email bouncing
+u-boot,4109cb023f,,,rule_noncompliant,only user of CONFIG_SPI_X
+u-boot,d1db97aaa4,,,restructure,colibri_t20-common folded
+u-boot,41582e2e77,,,restructure,vendor lge renamed lg
+u-boot,1d15eb01ae,,,restructure,leftover of earlier removal
+u-boot,367d789d87,,,restructure,leftover common dirs
+u-boot,c418addfa9,,,restructure,moved to board/rockchip
+u-boot,3913191c8a,,,defunct,legacy boards
+u-boot,d7c11502df,,,restructure,renamed for SPL-only
+u-boot,52aaddd6f4,,,restructure,engicam boards renamed
+u-boot,ff8822998f,,,restructure,leftover after move
+u-boot,664fa567ef,,,reverted,file added by mistake
+u-boot,8bbfb40e57,,,restructure,derivatives folded into p212
+u-boot,302987b6c5,,,restructure,moved into q200
+u-boot,9a4b90015a,,,unstated,dropped per list discussion
+u-boot,b1a6bb3b59,,,restructure,replaced by common Owl framework
+u-boot,df9ebbe17e,,,restructure,converted to CRS3xx
+u-boot,20b1ae018f,,,unmaintained,no longer maintained
+u-boot,bedab97a21,,,defunct,old bring-up board without Linux support
+u-boot,47bcc0d056,,,defunct,never left sample state
+u-boot,11232139e3,,,defunct,nds32 architecture removed from Linux
+u-boot,08f80184a9,,,rule_noncompliant,behind on mandatory DM migrations
+u-boot,7751f54f91,,,rule_noncompliant,behind on mandatory DM migrations
+u-boot,0fb054b3f7,,,rule_noncompliant,behind on mandatory DM migrations
+u-boot,d8d5ab40d5,,,rule_noncompliant,behind on mandatory DM migrations
+u-boot,40463b9c4a,,,rule_noncompliant,behind on mandatory DM migrations
+u-boot,88383fd864,,,unmaintained,out of maintenance
+u-boot,07f97bde54,,,restructure,moved under ARCH_BCMBCA
+u-boot,367c9e0614,,,restructure,evm renamed omap3evm
+u-boot,7a3ee61f55,,,rule_noncompliant,missing DM conversions; unsupported by TI
+u-boot,4835e86cba,,,restructure,leftover MAINTAINERS of removed boards
+u-boot,1f2e4027fa,,,restructure,leftover of removed platform
+u-boot,bded724104,,,restructure,leftover common code
+u-boot,493fd3363f,,,rule_noncompliant,behind on migrations; maintainer left
+u-boot,0218b20888,,,restructure,moved to beagle vendor dir
+u-boot,110b07c8bc,,,restructure,keys moved to mach-k3
+u-boot,2def0df217,,,firm_request,egnite no longer interested in supporting
+u-boot,d577665526,,,restructure,K1 multi-board restructure
+activemerchant,969f18ea,,,superseded,NV gateways folded into PayPal and Payflow gateways
+activemerchant,b62d2942,,,restructure,file renamed for dynamic loading
+activemerchant,5fb10f9c,,,superseded,replaced by CardStream Modern
+activemerchant,c390deec,,,defunct,defunct Samurai gateway
+activemerchant,6274ed17,,,unstated,issue 1578
+activemerchant,5512ac26,,,firm_request,Adyen closed third-party API access
+activemerchant,288daf0a,,,unstated,issue 2028
+activemerchant,88935456,,,defunct,CertoDirect no longer exists
+activemerchant,e1bba0b4,,,relocated,moved to offsite_payments gem
+activemerchant,776f0735,,,restructure,renamed Bambora Asia-Pacific
+superset,1a54b761c1,,,defunct,Rockset service stopped after acquisition
+superset,850fe54de3,,,defunct,ascend.io wound down
+authjs,f50ac194,,,defunct,Mixer service closed
+authjs,31426b94,,,restructure,file renamed to match provider id
+authjs,7c65bda6,,,restructure,provider config rework
+authjs,533320eb,,,restructure,generated file
+authjs,22860bb1,,,rule_noncompliant,OAuth 1.0 dropped; only OAuth 2.0 and OIDC supported
+segment,94e1391,,,unstated,no reason given
+rudderstack,3b803127,,,defunct,platform decommissioned
+n8n,a94d289d81,,,restructure,Google nodes regrouped
+n8n,7950c38f5a,,,unstated,no reason given
+n8n,ca9a155c69,,,restructure,Elastic nodes moved to Elastic dir
+n8n,832fb87954,,,restructure,node overhaul
+n8n,ef8c867ec7,,,restructure,Citrix ADC renamed Netscaler
+n8n,bae0116d78,,,reverted,revert of new node
+n8n,d4116630a6,,,restructure,node rework
+n8n,a4757cf009,,,defunct,n8n 2.0 removed nodes for services that no longer exist (automizy flagged as possibly gone)
+n8n,2f4cda5a8e,,,superseded,Start node replaced by trigger nodes
+n8n,e9c0059bd3,,,superseded,legacy Function nodes replaced by Code node in 3.x
+n8n,1905085028,,,superseded,Item Lists node replaced in 3.x
+langchain,c5296fd42,,,restructure,NVIDIA package renamed
+langchain,7cfb643a1,,,relocated,moved to langchain-ai/langchain-postgres
+langchain,1023fbc98,,,relocated,moved to partner repo
+langchain,8fb594fd2,,,relocated,moved to external repo
+langchain,ca304ae04,,,relocated,now langchain-sema4
+langchain,002e1c905,,,relocated,kept on v0.2 branch only
+langchain,919d1c7da,,,relocated,leftover readme of relocated package
+langchain,ae5b105d1,,,relocated,leftover readmes of relocated packages
+airbyte,639cb2a7da,,,unstated,stock ticker source removed; no reason given
+airbyte,0b9b038ca4,,,superseded,Singer connector replaced by native connector
+airbyte,890e0396c9,,,unstated,issue 4266
+airbyte,5560df7747,,,superseded,Singer connector replaced by CDK connector
+airbyte,fdb4c852a8,,,superseded,Singer connector replaced by native connector
+airbyte,63425923d0,,,superseded,deprecated Singer connectors
+airbyte,9e666e7f7c,,,superseded,Singer connector replaced by low-code connector
+airbyte,aa08378edd,,,firm_request,Heap Analytics team asked Airbyte to remove it
+airbyte,775f203e0c,,,superseded,demo duplicate of approved connector
+airbyte,a992167f90,,,superseded,Singer connector migrated to low-code
+airbyte,7310494846,,,restructure,metadata clean-up
+airbyte,efbdb73e24,,,restructure,metadata files
+airbyte,def78eaacc,,,restructure,demo connector no longer needed after Shopify approval
+airbyte,da32fc86bf,,,restructure,Java CDK launch moved shared modules
+airbyte,26787a82e5,,,restructure,internal POC removed
+airbyte,e3e231e371,,,unstated,AlloyDB removed after last registry publish
+airbyte,f0b03cd77d,,,superseded,strict-encrypt variant folded into main connector
+airbyte,3ca67b9764,,,restructure,empty metadata-only directory
+airbyte,b17f73be14,,,superseded,strict-encrypt variant folded into main connector
+airbyte,63e1f4c1e7,,,unstated,AlloyDB removed again
+airbyte,796b2e8dad,,,superseded,strict-encrypt variant folded
+airbyte,588ce5627e,,,relocated,moved to connector-archive repo; never published
+airbyte,4a661bb816,,,superseded,replaced by source-mongodb-v2
+airbyte,d4952010c5,,,restructure,merged into dev-null destination
+airbyte,049382e680,,,relocated,archived; code in connector-archive repo
+airbyte,346c23f137,,,restructure,S3 v2 merged into S3
+airbyte,6adbcff7bd,,,restructure,renamed s3-data-lake
+airbyte,cbd55b3ff6,,,restructure,MSSQL V2 renamed MSSQL
+airbyte,bf99d28486,,,restructure,ClickHouse V2 release rename
+airbyte,b7c0ad0770,,,restructure,re-delete after registry cleanup
+llamaindex,f470398e9,,,restructure,helper classes removed
+llamaindex,9c5637d8d,,,restructure,readme reorganization
+llamaindex,da2f3fadc,,,unstated,release commit
+llamaindex,d4a31cf6d,,,restructure,package republished under llama-index
+llamaindex,a05fbca9f,,,unstated,removed per discussion 18990
+llamaindex,98816394d,,,unstated,v0.13.0 release removals
+llamaindex,92a9d01c0,,,superseded,multi-modal LLM classes folded into LLM integrations
+llamaindex,98c52d8ac,,,unmaintained,removed while resolving security alerts
+llamaindex,8b7f97c31,,,superseded,v0.13.0 removed deprecated agents
+llamaindex,90bab149e,,,superseded,WatsonX replaced by IBM integration
+coreboot,ce8763fb13,,,rule_noncompliant,does not support RISC-V privileged spec 1.10
+u-boot,03b004074f,,,rule_noncompliant,code licence incompatible with GPL
+langchain,f058e45df,,,unmaintained,deleted; separate repo only if there is interest
+airbyte,,destination_jdbc,2023-04-17,restructure,shared JDBC base module moved into the CDK; not a connector
+airbyte,,source_braintree_singer,2020-12-02,reverted,exit undone by revert
+airbyte,,source_postgres_singer,2020-11-04,superseded,replaced by native Postgres source
+airbyte,,source_rest_api,2020-11-28,restructure,renamed
+authjs,,index,2021-04-20,restructure,generated provider index file; not a provider
+authjs,,google_client_oauth2,2020-05-17,restructure,helper file; not a provider
+authjs,,basecamp,2021-12-01,defunct,Basecamp states its OAuth must not be used to authenticate users; provider unusable for its purpose
+llamaindex,,llama_index_embeddings_huggingface_optimum_intel,2026-09-18,unmaintained,read by hand
+llamaindex,,llama_index_embeddings_ipex_llm,2026-09-18,unmaintained,read by hand
+llamaindex,,llama_index_llms_ipex_llm,2026-09-18,unmaintained,read by hand
+llamaindex,,llama_index_llms_optimum_intel,2026-09-18,unmaintained,read by hand
+llamaindex,,llama_index_graph_rag_cognee,2025-08-08,rule_noncompliant,read by hand
+llamaindex,,llama_index_indices_managed_zilliz,2025-04-08,defunct,read by hand
+llamaindex,,llama_index_llms_sambanovacloud,2024-11-18,restructure,renamed
+llamaindex,,llama_index_embeddings_gaudi,2026-12-02,rule_noncompliant,retired: dependency pins block a critical security fix (PR 24666)
+llamaindex,,llama_index_llms_gaudi,2026-12-02,rule_noncompliant,retired: dependency pins block a critical security fix (PR 24666)
+llamaindex,,llama_index_postprocessor_aimon_rerank,2026-12-02,rule_noncompliant,retired: dependency pins block a critical security fix (PR 24668)
+llamaindex,,llama_index_vector_stores_myscale,2025-03-28,unmaintained,moved to the stale-packages area
+n8n,,aitransform,2026-12-01,superseded,read by hand
+n8n,,evaluationmetrics,2025-05-23,superseded,replaced by evaluations backend
+n8n,,cron,2026-12-01,superseded,Cron node replaced by Schedule Trigger; dead-node cleanup
+segment,,hellobar,2021-03-03,restructure,alias fix; key renamed
+segment,,trackjs,2021-03-03,restructure,alias fix; key renamed
+segment,,tvsquared,2021-03-03,restructure,alias fix; key renamed
+segment,,tell_apart,2020-12-14,defunct,service shut down
+segment,,doubleclick_floodlight,2019-06-14,unstated,monorepo cleanup gives no reason
+activemerchant,,card_stream_modern,2014-02-07,restructure,CardStream Modern code moved into card_stream; rename
+activemerchant,,samurai,2014-06-04,reverted,removal undone two days later
+activemerchant,,samurai,2014-10-16,defunct,re-applied removal of defunct Samurai gateway
+airbyte,,destination_scaffold_destination_python,2024-07-09,restructure,scaffold template; not a connector
+airbyte,,source_scaffold_source_http,2024-07-09,restructure,scaffold template; not a connector
+airbyte,,source_scaffold_source_python,2024-07-09,restructure,scaffold template; not a connector
+airbyte,,source_mongodb_strict_encrypt,2024-02-08,restructure,strict-encrypt packaging variant folded into main connector
+airbyte,,source_mssql_strict_encrypt,2023-12-01,restructure,strict-encrypt packaging variant folded into main connector
+airbyte,,source_postgres_strict_encrypt,2023-10-19,restructure,strict-encrypt packaging variant folded into main connector
+airbyte,,source_declarative_manifest,2025-05-21,relocated,SDM code lives outside the monorepo
+airbyte,,source_file_secure,2023-10-16,restructure,secure variant of source-file
+airbyte,,source_hubspot_singer,2021-03-23,superseded,double revert re-applies the removal
+airbyte,,source_metadata_test_folder,2023-05-10,restructure,test fixture folder; not a connector
+airbyte,,source_twilio_singer,2021-07-05,superseded,replaced by native Twilio connector
+coreboot,,google/falco,2016-12-05,restructure,folded into a shared board as a variant
+coreboot,,google/peppy,2016-12-05,restructure,folded into a shared board as a variant
+langchain,,airbyte,2024-11-01,unstated,dropped from master and kept on the v0.2 branch; no reason given
+langchain,,ai21,2025-10-02,relocated,README pointer removed; code left at e1aff00cc 2025-06-27
+langchain,,astradb,2025-10-02,relocated,README pointer removed; code left at eb18f4e15 2024-04-22
+langchain,,azure_dynamic_sessions,2025-10-02,relocated,README pointer removed; code left at a562c54f7 2024-10-18
+langchain,,couchbase,2025-10-02,relocated,README pointer removed; code left at 1051fa572 2025-01-15
+langchain,,ibm,2025-10-02,relocated,README pointer removed; code left at e8ee781a4 2024-07-12
+langchain,,milvus,2025-10-02,relocated,README pointer removed; code left at a8e1577f8 2024-10-01
+langchain,,mongodb,2025-10-02,relocated,README pointer removed; code left at 4ceb28009 2024-10-18
+langchain,,pinecone,2025-10-02,relocated,README pointer removed; code left at e1aff00cc 2025-06-27
+langchain,,together,2025-10-02,relocated,README pointer removed; code left at 164087205 2024-08-29
+langchain,,unstructured,2025-10-02,relocated,README pointer removed; code left at 35f639314 2024-09-30
+langchain,,voyageai,2025-10-02,relocated,README pointer removed; code left at bf645c83f 2025-05-19
+langchain,,box,2025-01-03,relocated,README pointer removed; code left at 8a5b9bf2a 2024-11-07
+u-boot,,adsvix,2008-08-06,unstated,removed inside a merge fix; no reason given
+u-boot,,logicpd/am3517evm,2026-09-30,unstated,removed by its maintainer; no reason given
+u-boot,,phytec/phycore_imx93,2026-04-06,restructure,renamed phycore_imx91_93
+u-boot,,siemens/common,2012-10-28,restructure,shared helper folder; not a board
+u-boot,,xilinx/common,2013-02-04,restructure,shared helper folder; not a board
+u-boot,,stamp,2007-03-22,restructure,renamed bf533_stamp in the same commit

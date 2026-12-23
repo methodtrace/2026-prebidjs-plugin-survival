@@ -1,0 +1,291 @@
+module,exit_date,exit_commit,exit_type,reason,return_type,note
+camel-jbi,2007-08-08,b6e933e36db,real,relocated,,moved to ServiceMix
+camel-activemq,2007-09-07,9b05b5ea71c,real,relocated,real,moved into ActiveMQ; brought back into Camel in 2019 (CAMEL-13149)
+camel-rest,2009-02-16,91bd9afd93a,artifact,restructure,successor,merged into camel-web; new rest component moved out of core in 2019
+camel-activemq-web,2009-06-01,ebb6196ce82,real,relocated,,moved to sandbox (unused)
+camel-hamcrest,2009-06-01,ebb6196ce82,real,relocated,,moved to sandbox (unused)
+camel-jhc,2009-06-01,ebb6196ce82,real,relocated,,moved to sandbox (unused)
+camel-supercsv,2009-06-01,ebb6196ce82,real,relocated,,moved to sandbox (unused)
+camel-swing,2009-06-01,ebb6196ce82,real,relocated,,moved to sandbox (unused)
+camel-testng,2009-06-01,ebb6196ce82,real,relocated,successor,moved to sandbox; new camel-testng component 2011
+camel-uface,2009-06-01,ebb6196ce82,real,relocated,,moved to sandbox (unused)
+camel-http,2010-04-10,9b4dbbb553e,artifact,restructure,artifact,moved to camel-http4 directory; old component restored same day
+camel-jmxconnect,2010-05-22,5b71296f884,real,relocated,,moved to sandbox (unused)
+camel-spring-osgi,2010-06-02,69af64009dc,artifact,restructure,,merged into camel-spring
+camel-ode,2010-08-27,5fc66131d7a,real,unstated,,
+camel-quickfix,2010-09-28,0633e78b375,artifact,restructure,artifact,replaced with a rewrite in the same day
+camel-spring-ws,2010-11-04,8e7a306f79f,artifact,reverted,artifact,removed to be re-added from the JIRA zip next day
+camel-osgi,2010-11-24,78ea50af6e7,real,unmaintained,,"obsolete, not used"
+camel-jdbc-aggregator,2011-02-21,0ed65ea0f72,artifact,restructure,,merged into camel-sql
+camel-dynamicep,2012-06-27,798a023d7a2,artifact,reverted,,
+camel-neo4j,2013-03-11,f5b73ce48ba,artifact,restructure,successor,renamed to spring-*; unrelated new component later under the old key
+camel-redis,2013-03-11,f5b73ce48ba,artifact,restructure,successor,renamed to spring-*; unrelated new component later under the old key
+camel-spring-neo4j,2013-03-28,ffacf90f8b3,artifact,reverted,,added then reverted for a license issue
+camel-scala29,2013-05-10,e6eff40bc50,real,rule_noncompliant,,Scala 2.9 no longer supported
+camel-netty4,2014-02-14,4290a7825ca,artifact,restructure,artifact,merge commit; branch work
+camel-ws,2014-03-27,0f6f2e32b76,artifact,restructure,,renamed ahc-ws
+camel-pgasync,2014-12-23,4b885d025f5,artifact,restructure,,
+camel-jetty,2015-01-19,8b2a8877ace,artifact,restructure,artifact,"split into jetty8/jetty9, merged back 2019"
+camel-web,2015-03-23,0f1d5c75716,real,unstated,,removed in a merge
+camel-web-standalone,2015-03-23,0f1d5c75716,real,unstated,,removed in a merge
+camel-gridfs,2016-03-04,b4845575fcf,artifact,restructure,,renamed mongodb-gridfs
+camel-spring-boot-sample,2016-03-17,a30e54e89d5,artifact,restructure,,moved to examples
+camel-test-spring3,2016-03-23,ab388bf2ee1,real,rule_noncompliant,,Spring 3.x unsupported
+camel-cm,2016-03-23,58515451194,real,unstated,,
+camel-gae,2016-03-30,8f0bcd803e6,real,deprecated_removed,,
+camel-test-spring40,2016-04-16,09cbccad273,real,rule_noncompliant,,Spring 4.0 unsupported
+camel-jetty8,2016-04-27,3f5e225543d,real,superseded,,jetty 8 dropped for jetty 9
+camel-spring-boot-starter,2016-08-15,4a0896cf234,artifact,restructure,,starter moved
+camel-zipkin-starter,2016-09-22,c1058f6e412,artifact,restructure,,starter moved
+camel-firebase,2016-11-25,e234e4fdf14,real,unstated,,
+camel-box,2017-03-06,b51280c8921,real,superseded,,"replaced by box2, renamed box"
+camel-box2-api,2017-03-06,db0ca73478c,artifact,restructure,,renamed box
+camel-box2-component,2017-03-06,db0ca73478c,artifact,restructure,,renamed box
+camel-spring-dm,2017-07-20,b0802ae195e,real,deprecated_removed,,
+camel-servicenow,2017-08-04,109da7c9a62,artifact,restructure,,
+camel-everit-json-schema,2017-10-07,1fa64e6d9cf,artifact,restructure,,renamed json-validator
+camel-elasticsearch5-rest,2018-02-05,cd81c2e804a,artifact,restructure,,renamed elasticsearch-rest
+camel-fhir,2018-07-09,35a99d14d8f,artifact,restructure,,
+camel-castor,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-hessian,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-josql,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-juel,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-jxpath,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-ruby,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-xmlbeans,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-xmljson,2018-10-21,586f3f38740,real,deprecated_removed,,"CAMEL-12811 deprecated languages and dataformats, removed for 3.0"
+camel-bam,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-cache,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-context,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-eclipse,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-elasticsearch,2018-10-21,4b6e3d0f952,real,superseded,successor,old ES client; new component on the Java API client in 2022
+camel-elasticsearch5,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-groovy-dsl,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-guice,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-hawtdb,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-hdfs,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-http,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-ibatis,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-javaspace,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-jira,2018-10-21,4b6e3d0f952,real,deprecated_removed,successor,new camel-jira on an updated client library (CAMEL-13390)
+camel-kestrel,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-krati,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-mina,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-mongodb,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-netty,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-netty-http,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-openshift,2018-10-21,4b6e3d0f952,artifact,same_day,artifact,"re-added the same day, removed again 2019-01-10"
+camel-quartz,2018-10-21,4b6e3d0f952,real,superseded,successor,"old version removed; the newer major (hdfs2, http4, mina2, mongodb3, netty4, quartz2) renamed to the default name in 3.0"
+camel-routebox,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-rx,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-scala,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-scr,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-servletlistener,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-swagger,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-testng,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-urlrewrite,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-xmlrpc,2018-10-21,4b6e3d0f952,real,deprecated_removed,,"CAMEL-12814 deprecated components, removed for 3.0"
+camel-yql,2019-01-09,2b0be4194eb,real,deprecated_removed,,
+camel-openshift,2019-01-10,f26827d05f0,real,defunct,,OpenShift v2 API gone
+camel-chronicle,2019-01-29,28e3947b143,real,deprecated_removed,,
+camel-jetty9,2019-02-19,c7919d9e4fc,artifact,restructure,,merged back into camel-jetty
+camel-aws,2019-02-27,90aa71ac0ad,artifact,restructure,artifact,split into per-service AWS components; parent folder later
+camel-aws-msk,2019-02-28,b017abe2333,artifact,reverted,artifact,revert of a first spike
+camel-core-osgi,2019-03-04,f7c1db20f8d,artifact,restructure,,moved to core
+camel-core-xml,2019-03-04,f7c1db20f8d,artifact,restructure,,moved to core
+camel-headersmap,2019-03-26,98db54340e3,artifact,restructure,artifact,"moved to core, back in components 2020"
+camel-rmi,2019-04-17,89652a7c163,real,unstated,,
+camel-script,2019-04-22,35b1bab78b4,real,deprecated_removed,,
+camel-jibx,2019-05-13,3422be4f69e,real,deprecated_removed,,
+camel-jaxp,2019-05-20,f42540f7bbb,artifact,restructure,,moved to core
+camel-ejb,2019-07-31,3d72d773453,real,deprecated_removed,,
+camel-http4,2019-07-31,e779fed117e,artifact,restructure,,renamed to default name
+camel-boon,2019-08-01,0b9ad3bc654,real,deprecated_removed,,
+camel-mongodb3,2019-08-02,198e5bbe409,artifact,restructure,,renamed to default name
+camel-hdfs2,2019-08-05,a25c0c8093a,artifact,restructure,,renamed to default name
+camel-rxjava2,2019-08-05,bf2c7830617,artifact,restructure,,renamed to default name
+camel-mina2,2019-08-05,799f829ddab,artifact,restructure,,renamed to default name
+camel-quartz2,2019-08-06,2450fd9fabb,artifact,restructure,,renamed to default name
+camel-netty4,2019-08-07,60f1d55fea2,artifact,restructure,,renamed to default name
+camel-netty4-http,2019-08-08,9dbd15e9643,artifact,restructure,,renamed to default name
+camel-properties,2019-09-26,8a988ebfa00,artifact,restructure,,moved to core
+camel-restlet,2019-10-16,65a11063eed,real,deprecated_removed,,
+camel-debezium,2019-10-18,d877d23eab5,artifact,restructure,artifact,split into submodules; parent folder later
+camel-mqtt,2019-10-19,cb492086ad7,real,superseded,,replaced by camel-paho
+camel-debezium-component,2019-10-30,33f4915ac33,artifact,restructure,,split into debezium-common and connectors
+camel-linkedin-api,2019-11-11,2804e001599,real,defunct,,LinkedIn API closed
+camel-linkedin-component,2019-11-11,2804e001599,real,defunct,,LinkedIn API closed
+camel-spring-boot,2019-12-16,edeb1e76f3b,real,relocated,,moved to the camel-spring-boot repository
+camel-spring-cloud,2019-12-16,edeb1e76f3b,real,relocated,,moved to the camel-spring-boot repository
+camel-spring-cloud-consul,2019-12-16,edeb1e76f3b,real,relocated,,moved to the camel-spring-boot repository
+camel-spring-cloud-netflix,2019-12-16,edeb1e76f3b,real,relocated,,moved to the camel-spring-boot repository
+camel-spring-cloud-zookeeper,2019-12-16,edeb1e76f3b,real,relocated,,moved to the camel-spring-boot repository
+camel-paxlogging,2020-03-26,9140deb76df,real,relocated,,moved to camel-karaf
+camel-osgi-activator,2020-03-27,66ea338981f,real,relocated,,moved to camel-karaf
+camel-blueprint,2020-03-27,7aee2551881,real,relocated,,moved to camel-karaf
+camel-test-blueprint,2020-03-27,6170013c183,real,relocated,,moved to camel-karaf
+camel-kura,2020-03-27,a2f9e7d414f,real,relocated,,moved to camel-karaf
+camel-eventadmin,2020-03-27,e4a451a5a51,real,relocated,,moved to camel-karaf
+camel-test-karaf,2020-03-29,37956a246f1,real,relocated,,moved to camel-karaf
+camel-spark-rest,2020-04-01,b0f375992ba,real,deprecated_removed,,
+camel-hipchat,2020-10-14,570d86140bb,real,defunct,,HipChat shut down
+camel-aws-sdb,2021-02-15,07adb223717,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-translate,2021-02-16,3b5c775cede,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-sqs,2021-02-17,92a906fc356,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-sns,2021-02-18,28a1e059764,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-ses,2021-02-18,ea9c64e8bb9,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-msk,2021-02-22,de3aa467ba6,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-mq,2021-02-22,429e4e475ba,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-lambda,2021-02-22,ee7fa0ddf48,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-kms,2021-02-22,e2763151977,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-kinesis,2021-02-22,ba1f080bd18,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-iam,2021-02-23,4a315ee796f,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-eks,2021-02-23,0b4ae8b6f97,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-ecs,2021-02-23,14dc8087bd7,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-ec2,2021-02-24,e2b7efb565a,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-ddb,2021-02-24,e1f0190733f,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-cw,2021-02-24,a3571df66b3,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-azure,2021-02-24,d235457c4e6,real,superseded,artifact,legacy Azure component replaced by azure-storage-*; parent folder later
+camel-aws-s3,2021-02-25,1d0580a2039,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-aws-swf,2021-02-25,153f05edfdc,real,superseded,,AWS SDK v1 components removed in favor of aws2-*
+camel-azure-eventhubs,2021-03-10,b2f9b1bc774,artifact,move,artifact,moved under a group folder the same day
+camel-azure-storage-blob,2021-03-10,b2f9b1bc774,artifact,move,artifact,moved under a group folder the same day
+camel-azure-storage-datalake,2021-03-10,b2f9b1bc774,artifact,move,artifact,moved under a group folder the same day
+camel-azure-storage-queue,2021-03-10,b2f9b1bc774,artifact,move,artifact,moved under a group folder the same day
+camel-google-bigquery,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-google-calendar,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-google-drive,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-google-mail,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-google-pubsub,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-google-sheets,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-google-storage,2021-03-10,87c5f9730ff,artifact,move,artifact,moved under a group folder the same day
+camel-microprofile-config,2021-03-11,112d65e3192,artifact,move,artifact,moved under a group folder the same day
+camel-microprofile-fault-tolerance,2021-03-11,112d65e3192,artifact,move,artifact,moved under a group folder the same day
+camel-microprofile-health,2021-03-11,112d65e3192,artifact,move,artifact,moved under a group folder the same day
+camel-microprofile-metrics,2021-03-11,112d65e3192,artifact,move,artifact,moved under a group folder the same day
+camel-test,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-test-cdi,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-test-junit5,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-test-spring,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-test-spring-junit5,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-testcontainers,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-testcontainers-junit5,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-testcontainers-spring,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-testcontainers-spring-junit5,2021-03-12,bd72c627d6b,artifact,move,artifact,moved under a group folder the same day
+camel-crypto-cms,2021-04-16,573a7092ab2,real,deprecated_removed,,
+camel-resourceloader-github,2021-05-21,09dc5625db3,artifact,restructure,,
+camel-kamelet-main,2021-05-25,465c5b303cd,artifact,restructure,,
+camel-apns,2021-06-08,79faebfd760,real,defunct,,APNS legacy API retired
+camel-avro-rpc,2021-06-22,084f6898274,artifact,restructure,,
+camel-kamelet-reify,2021-12-25,1b9ef7e288b,real,unmaintained,,no longer in use
+camel-spring-javaconfig,2022-01-10,dbb1e913a15,real,deprecated_removed,,
+camel-testcontainers-spring-junit5,2022-02-10,ebde2822f2c,real,deprecated_removed,,
+camel-testcontainers-spring,2022-02-10,fa54d30a16f,real,deprecated_removed,,
+camel-testcontainers-junit5,2022-02-10,102d2153956,real,deprecated_removed,,
+camel-testcontainers,2022-02-10,51d91b5e974,real,deprecated_removed,,
+camel-google-secrets-manager,2022-02-23,3b9b8160f16,artifact,restructure,,renamed
+camel-atomix,2022-03-30,4b112a85b92,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-beanstalk,2022-04-01,0a978dde30f,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-beanio,2022-04-01,3cf4982e1df,real,deprecated_removed,real,brought back on beanio v3 (CAMEL-20369)
+camel-elsql,2022-04-01,d738f345120,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-soroush,2022-04-01,7c7a8a2c435,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-ganglia,2022-04-01,54a27e9f6c9,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-leveldb-legacy,2022-04-01,01f0b2fe7ca,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-yammer,2022-04-04,48435bf6c6e,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-tagsoup,2022-04-04,7137278869f,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-sip,2022-04-04,71ea1d8ad34,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-ribbon,2022-04-04,e604be1888c,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-nagios,2022-04-04,5ca21359226,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-jing,2022-04-04,1900d1e94a3,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-msv,2022-04-04,ee0394ceede,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-hystrix,2022-04-05,a71ee54d0ac,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-nsq,2022-04-05,ea46c960f18,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-etcd,2022-04-05,7580c1f6ecd,real,deprecated_removed,,CAMEL-17879 deprecated components removed in 3.17
+camel-cxf,2022-06-29,eb0acef79b5,artifact,restructure,,split into modules
+camel-ahc,2022-09-21,6f76693d284,real,deprecated_removed,,
+camel-ahc-ws,2022-09-21,6f76693d284,real,deprecated_removed,,
+camel-dozer,2023-01-04,d45d6bcaf4c,real,deprecated_removed,,removed on main for 4.0
+camel-cmis,2023-01-04,6ff720a24cf,real,deprecated_removed,,removed on main for 4.0
+camel-cdi,2023-01-11,f6e3d4f99ed,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-cdi-jta,2023-01-11,f6e3d4f99ed,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-cdi-main,2023-01-11,f6e3d4f99ed,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-test-cdi,2023-01-11,f6e3d4f99ed,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-test-cdi-junit5,2023-01-11,f6e3d4f99ed,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-zipkin,2023-01-12,792ce8e454f,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-swagger-java,2023-01-12,8953d75835d,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-xstream,2023-01-12,fa68665ea5d,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-caffeine-lrucache,2023-01-12,763d0cb6ba4,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-elasticsearch-rest,2023-01-12,d160f356176,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-test-spring,2023-01-12,5758bd1360b,real,rule_noncompliant,,JUnit 4 modules dropped
+camel-rabbitmq,2023-01-12,4c990697d68,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-resteasy,2023-01-12,1262d802763,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-test,2023-01-12,6526080fee8,real,rule_noncompliant,,JUnit 4 modules dropped
+camel-vertx-kafka-component,2023-01-12,19fd99461b9,real,superseded,,replaced by camel-kafka
+camel-vertx-kafka-maven-plugin,2023-01-12,19fd99461b9,real,superseded,,replaced by camel-kafka
+camel-spark,2023-01-12,8f0c6e1bba4,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-opentracing,2023-01-12,611e948271e,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-ipfs,2023-01-12,bc3f9bbb7ec,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-microprofile-metrics,2023-01-12,ab072029768,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-hbase,2023-01-12,3baf45c09e6,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-iota,2023-01-12,0034d37090c,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-gora,2023-01-12,7f6d5c2f3f0,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-jclouds,2023-01-13,1b6ac134676,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-atmos,2023-01-13,4b6f79fb400,real,rule_noncompliant,,not Jakarta compatible
+camel-rest-swagger,2023-01-14,b4969e7114b,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-websocket-jsr356,2023-01-15,debe4a26f8c,real,rule_noncompliant,,not Jakarta compatible
+camel-activemq,2023-01-16,305f2ae2c67,real,rule_noncompliant,real,re-added on activemq-client-jakarta
+camel-johnzon,2023-01-16,35da7ca95df,real,rule_noncompliant,,CAMEL-18928: library not yet Jakarta compatible
+camel-jbpm,2023-01-16,af17206e26b,real,rule_noncompliant,,CAMEL-18928: library not yet Jakarta compatible
+camel-datasonnet,2023-01-16,5cf00396a7b,real,rule_noncompliant,real,DataSonnet support re-added after 11 days
+camel-optaplanner,2023-01-16,b61b22cccb2,real,rule_noncompliant,real,brought back on OptaPlanner 9 (CAMEL-19230)
+camel-milo,2023-01-16,c4f112dc787,real,rule_noncompliant,real,removal reverted in 2025 when Milo supported Jakarta
+camel-swift,2023-01-16,dfe25ea04a5,real,rule_noncompliant,real,restored: the prowide library now supports Jakarta (CAMEL-19408)
+camel-websocket,2023-01-19,ce21312e111,real,rule_noncompliant,,not Jakarta compatible
+camel-spring-integration,2023-01-19,08061f70d32,real,deprecated_removed,,"removed for Camel 4.0 (Jakarta EE, Java 17)"
+camel-any23,2023-01-26,534d7085b32,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-directvm,2023-03-11,d0b0c9a9482,real,superseded,,replaced by direct and seda
+camel-vm,2023-03-12,659016bcc00,real,superseded,,replaced by direct and seda
+camel-solr,2023-04-26,3625f5ab705,real,unmaintained,real,revived on Solr 9.6.1 (CAMEL-20996)
+camel-hyperledger-aries,2023-07-20,a708a32528a,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-weka,2023-07-20,a708a32528a,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-corda,2023-07-27,70375eb9719,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-atlasmap,2023-07-31,2bc8a101b39,real,rule_noncompliant,,"removed for the Camel 4.0 baseline (Java 17, Jakarta EE) without a prior deprecation; listed in the 4.0 migration guide"
+camel-hdfs,2023-12-20,705e6a151f9,real,deprecated_removed,,
+camel-facebook,2024-01-19,1e668299e0b,real,defunct,,Facebook API
+camel-langchain-chat,2024-03-30,0912d0d85eb,artifact,restructure,,renamed
+camel-langchain-embeddings,2024-03-30,0912d0d85eb,artifact,restructure,,renamed
+camel-etcd3,2025-03-17,4ccb68b166c,real,unmaintained,,
+camel-fury,2025-06-23,fb4f962b76e,artifact,restructure,,renamed
+camel-chroma,2026-01-23,6bc0fd879f3,real,unstated,,
+camel-google-pubsub-lite,2026-02-23,e29286fc62a,real,deprecated_removed,,
+camel-nitrite,2026-02-27,b40106c146b,real,deprecated_removed,,
+camel-service,2026-03-02,c216fd94aea,real,deprecated_removed,,
+camel-groovy-xml,2026-03-06,8b9eb5d7c23,artifact,restructure,,merged into camel-groovy
+camel-torchserve,2026-03-08,a2db2ac5868,real,deprecated_removed,,
+camel-stomp,2026-04-29,38ee539e919,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-aws-xray,2026-04-29,ba9f8c5340a,real,defunct,,AWS X-Ray in maintenance mode
+camel-guava-eventbus,2026-05-04,6b6f64bfc5f,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-grape,2026-05-05,1db51220b0c,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-elytron,2026-05-06,1c935e37308,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-github,2026-05-21,2eec2f35fae,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-spring-ai-tools,2026-08-03,baf7da98ba7,real,superseded,,replaced by camel-ai-tool
+camel-zeebe,2026-08-25,c0198f05b1e,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-leveldb,2026-08-25,83b6b0f9655,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-reactive-executor-tomcat,2026-08-26,05d8c5b7d32,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-iec60870,2026-08-26,80f6c7b177b,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-headersmap,2026-08-26,7d58968236e,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-ironmq,2026-08-26,54c92825588,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-threadpoolfactory-vertx,2026-08-26,0bb43295c5c,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-digitalocean,2026-08-27,4fccebb8da4,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-json-patch,2026-08-27,2c538511af7,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-splunk,2026-08-27,53912a500d6,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-irc,2026-08-27,933913a0ce2,real,deprecated_removed,,"deprecated in an earlier 4.x release, then removed"
+camel-langchain4j-tools,2026-08-27,2a2b0e1bb71,real,superseded,,replaced by camel-ai-tool
+camel-state-store-caffeine,2026-08-27,1d70c58d626,real,superseded,,replaced by the KeyValueRepository SPI
+camel-state-store-infinispan,2026-08-27,1d70c58d626,real,superseded,,replaced by the KeyValueRepository SPI
+camel-state-store-redis,2026-08-27,1d70c58d626,real,superseded,,replaced by the KeyValueRepository SPI
+camel-csimple-joor,2026-08-28,9e8d8e4fe97,real,deprecated_removed,,
+camel-reactive-executor-vertx,2026-08-28,64a4351ff78,real,deprecated_removed,,
+camel-jev,2026-09-23,ccb0e2b3ccf,artifact,restructure,,renamed
+camel-wolf-defender,2026-10-15,96ed7318a46,artifact,restructure,,renamed
+camel-ognl,2026-11-12,73de30fa589,real,unstated,,

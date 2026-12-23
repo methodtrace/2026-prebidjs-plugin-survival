@@ -1,0 +1,522 @@
+platform,adapter_id,name,event,date,commit,pr,path,prev_name,alias_of,method,note
+pbs-go,appnexus,appnexus,add,2017-05-01,0d092cd76eb721896938eb217dd2fab96b4fd73c,,adapters/appnexus,,,presence,
+pbs-go,audiencenetwork,audiencenetwork,add,2017-05-01,0d092cd76eb721896938eb217dd2fab96b4fd73c,,adapters/facebook,,,presence,
+pbs-go,indexexchange,indexexchange,add,2017-05-01,0d092cd76eb721896938eb217dd2fab96b4fd73c,,adapters/index,,,presence,
+pbs-go,pubmatic,pubmatic,add,2017-05-01,0d092cd76eb721896938eb217dd2fab96b4fd73c,,adapters/pubmatic,,,presence,
+pbs-go,rubicon,rubicon,add,2017-05-01,0d092cd76eb721896938eb217dd2fab96b4fd73c,,adapters/rubicon,,,presence,
+pbs-go,appnexus,districtm,alias_add,2017-05-01,0d092cd76eb721896938eb217dd2fab96b4fd73c,,adapters/appnexus,,appnexus,config,code registration
+pbs-go,pulsepoint,pulsepoint,add,2017-05-16,c9993d49360a04ea0b074ff4562052e9c869eee8,25,adapters/pulsepoint,,,presence,
+pbs-go,lifestreet,lifestreet,add,2017-09-21,6bec9060c35dcc25da563efca254e6190ce06eba,128,adapters/lifestreet,,,presence,
+pbs-go,conversant,conversant,add,2017-11-29,f3d040224515912cd3a7086b95d97617d583d6f1,202,adapters/conversant,,,presence,
+pbs-go,audiencenetwork,facebook,alias_add,2018-01-04,a9483509b86adbe198e82aac3fdc7781e1c3f9b6,268,adapters/facebook,,audiencenetwork,config,code registration
+pbs-go,indexexchange,index,alias_add,2018-01-04,a9483509b86adbe198e82aac3fdc7781e1c3f9b6,268,adapters/index,,indexexchange,config,code registration
+pbs-go,indexexchange,index,alias_delete,2018-01-12,f5a592b6f5a28506e1a5e3a91f85e170507abe85,278,adapters/index,,indexexchange,config,parent module removed
+pbs-go,audiencenetwork,facebook,alias_delete,2018-01-30,9f2847caa139cf6070f905562e6d5e153246495b,304,adapters/facebook,,audiencenetwork,config,parent module removed
+pbs-go,adform,adform,add,2018-02-23,8b36937f7e38638077739f16977a129fc42de9a6,342,adapters/adform,,,presence,
+pbs-go,sovrn,sovrn,add,2018-03-01,8305fe69c9282b3114edda1f1cf1dec2cc621a89,248,adapters/sovrn,,,presence,
+pbs-go,adtelligent,adtelligent,add,2018-03-12,6cb39afcc81614ef95bd697c24c6ca2aac7073e2,344,adapters/adtelligent,,,presence,
+pbs-go,openx,openx,add,2018-04-09,ee5ed109162e7c1b6b639b0aa1689f369e36434d,429,adapters/openx,,,presence,
+pbs-go,eplanning,eplanning,add,2018-04-16,039e385c12cae49be7e2d19fab2618a3e89ba800,444,adapters/eplanning,,,presence,
+pbs-go,brightroll,brightroll,add,2018-06-01,0f513c5a1c740fa88c0fed31c0f3d5ff284e9a8d,520,adapters/brightroll,,,presence,
+pbs-go,somoaudience,somoaudience,add,2018-06-04,9645b35e536fc319fc1e40c6965c0d83306bf860,516,adapters/somoaudience,,,presence,
+pbs-go,beachfront,beachfront,add,2018-07-09,df05e99db117ed24c08e24ae55c90807e75c16af,538,adapters/beachfront,,,presence,
+pbs-go,adkerneladn,adkerneladn,add,2018-08-21,dd726bb404eaf6b9df8cab3e9597e633a413d0df,655,adapters/adkernelAdn,,,presence,
+pbs-go,rhythmone,rhythmone,add,2018-10-15,7be7989ccb4dad2913e3119233d4a3a26a052dfe,704,adapters/rhythmone,,,presence,
+pbs-go,indexexchange,ix,rename,2018-10-22,c47da1364010681b56795434a0f976a73e9bd098,712,adapters/ix,indexexchange,,git-M,directory indexExchange -> ix; bidder code indexexchange -> ix
+pbs-go,33across,33across,add,2018-11-16,d12a421ac5bbaad903324a2e905ef4988d734445,727,adapters/33across,,,presence,
+pbs-go,gumgum,gumgum,add,2018-12-06,c30e46934cdce19e199bac21a15795f6f42cb9fe,748,adapters/gumgum,,,presence,
+pbs-go,grid,grid,add,2018-12-10,c72bcb2338b9d813d1c634fa7ef3954ab7bb19ab,762,adapters/grid,,,presence,
+pbs-go,yieldmo,yieldmo,add,2019-01-23,df15a57dbcd5bf91b21b55ac54aa95fd26f1f438,776,adapters/yieldmo,,,presence,
+pbs-go,sonobi,sonobi,add,2019-02-07,514b97932ac2a1d2d70c17cd670fad7cf0e1ce92,796,adapters/sonobi,,,presence,
+pbs-go,consumable,consumable,add,2019-02-19,ee0d293f58ac10fd3b4c70e6980f97a032b260e8,801,adapters/consumable,,,presence,
+pbs-go,gamoshi,gamoshi,add,2019-03-12,f32c5f38e7f5fd0dc1fa34c8c850ff4e5a82e5d4,819,adapters/gamoshi,,,presence,
+pbs-go,improvedigital,improvedigital,add,2019-04-16,4636421b300376360af53c3e7aa46b707f43bef3,867,adapters/improvedigital,,,presence,
+pbs-go,sharethrough,sharethrough,add,2019-06-05,71915a4b713733b0822782f7490d537d96d60e52,903,adapters/sharethrough,,,presence,
+pbs-go,mgid,mgid,add,2019-06-05,295e48358b3e7e7306ad4a125677bad53f99a08e,907,adapters/mgid,,,presence,
+pbs-go,rtbhouse,rtbhouse,add,2019-06-14,5492fbf17fbca318b333ea8855903cd541825c88,918,adapters/rtbhouse,,,presence,
+pbs-go,unruly,unruly,add,2019-06-17,b43904ebbaa41a4d99bb65ecb38ecad116965d97,915,adapters/unruly,,,presence,
+pbs-go,vrtcal,vrtcal,add,2019-06-25,f5eb606b06000e2af2bd1b0bfc9590eebce14799,928,adapters/vrtcal,,,presence,
+pbs-go,visx,visx,add,2019-07-01,af461f66efcdcdef6b60eea2cc2cb33c56970e50,925,adapters/visx,,,presence,
+pbs-go,tappx,tappx,add,2019-07-16,b4d519e42eae8e5bb8692f5010125c4e72bd2d53,957,adapters/tappx,,,presence,
+pbs-go,advangelists,advangelists,add,2019-07-24,bbcd2d0d3de9f3db3283448c592a96a3235fa7b9,952,adapters/advangelists,,,presence,
+pbs-go,verizonmedia,verizonmedia,add,2019-08-01,898238cbc93fff347aa717ac5434b299ed053a63,960,adapters/verizonmedia,,,presence,
+pbs-go,emx_digital,emx_digital,add,2019-08-01,9c3442eb61160b24c134ad1d2b45ab6f01deadbf,943,adapters/emx_digital,,,presence,
+pbs-go,triplelift,triplelift,add,2019-08-06,1de99fa55aeaa71810e51d3ae190844e9343e3f5,954,adapters/triplelift,,,presence,
+pbs-go,adkernel,adkernel,add,2019-08-14,d0d0cd842bcaeabbac9dae2eac82677af4a2d6e8,997,adapters/adkernel,,,presence,
+pbs-go,gamma,gamma,add,2019-09-05,a1b4a84d4e2193c4d11b76bf6dc2b7912a19fd65,944,adapters/gamma,,,presence,
+pbs-go,engagebdr,engagebdr,add,2019-09-11,692d6de0ba6ea0f87949daa6a91428c8ea9a43a0,966,adapters/engagebdr,,,presence,
+pbs-go,adpone,adpone,add,2019-10-01,2de7bb6588d6eb9241a688c86b53db03800b54c7,1033,adapters/adpone,,,presence,
+pbs-go,lockerdome,lockerdome,add,2019-10-01,aa46a25b335ee033ed1e8aec26a7b0d133578d04,1026,adapters/lockerdome,,,presence,
+pbs-go,synacormedia,synacormedia,add,2019-10-16,fe0aa4ded2252f0c43fd16b7959084b8fcb20790,1029,adapters/synacormedia,,,presence,
+pbs-go,datablocks,datablocks,add,2019-11-11,01ef41ec57bf11734fd9ceb262057e93b786c03e,1095,adapters/datablocks,,,presence,
+pbs-go,kubient,kubient,add,2019-11-14,65b72dbfb28865393bedf5e9c75086b71004955b,1094,adapters/kubient,,,presence,
+pbs-go,triplelift_native,triplelift_native,add,2019-11-21,4eb5d76bfcfad1edc44affb2af27ac34fb56abb1,1114,adapters/triplelift_native,,,presence,
+pbs-go,pubnative,pubnative,add,2019-12-12,9067c603b980245f9d055a39507bee8054470849,1134,adapters/pubnative,,,presence,
+pbs-go,marsmedia,marsmedia,add,2019-12-19,a0cba2820400c7b3f713c758f8fc7bf0acd1dba6,1118,adapters/marsmedia,,,presence,
+pbs-go,applogy,applogy,add,2020-01-03,d31c0721c65824a3e61a0b7c9b6f3ceed98c98cd,1151,adapters/applogy,,,presence,
+pbs-go,smartrtb,smartrtb,add,2020-01-16,7d9b1ece872c8fb1a339ebba99f0878ac121de16,1071,adapters/smartrtb,,,presence,
+pbs-go,cpmstar,cpmstar,add,2020-01-16,bd43afbca80114e76d1b14a2843b71f8a5f62894,1159,adapters/cpmstar,,,presence,
+pbs-go,adoppler,adoppler,add,2020-02-21,8e382e7b8c12b66e4ce6392078b00c2151ce6f32,1186,adapters/adoppler,,,presence,
+pbs-go,admixer,admixer,add,2020-02-27,6a26430d7e6516cd5e3c80bfa89f8738a8211dd8,1195,adapters/admixer,,,presence,
+pbs-go,ucfunnel,ucfunnel,add,2020-03-05,8686f03a46ad51ccc4a96f9756628abdc8e60176,1192,adapters/ucfunnel,,,presence,
+pbs-go,zeroclickfraud,zeroclickfraud,add,2020-03-12,5a9da6672f5c51b4c90b8d0feb4e7649d039bf1e,1207,adapters/zeroclickfraud,,,presence,
+pbs-go,valueimpression,valueimpression,add,2020-03-16,2bad06903f480e6117a7905f916d59f3aadafab8,1204,adapters/valueimpression,,,presence,
+pbs-go,kidoz,kidoz,add,2020-03-18,95c269f3740c4c0e1bf82b481ca78f52e634cb17,1210,adapters/kidoz,,,presence,
+pbs-go,nanointeractive,nanointeractive,add,2020-04-02,3665275ff778b6a95fe583053dedf4c0a1365529,1213,adapters/nanointeractive,,,presence,
+pbs-go,telaria,telaria,add,2020-04-15,cc7a247bee26b46c53d6bf7473b9146ce8f8ef57,1231,adapters/telaria,,,presence,
+pbs-go,yieldone,yieldone,add,2020-04-22,dc9335ca0a343d4ccc89def2307562a6576c86df,1242,adapters/yieldone,,,presence,
+pbs-go,adgeneration,adgeneration,add,2020-04-23,62a135779b88ada41ac9872c2455a8d092fb02c4,1253,adapters/adgeneration,,,presence,
+pbs-go,ninthdecimal,ninthdecimal,add,2020-04-24,f1f2b094a9c202300087a3c9bcc99c06e711e9c6,1249,adapters/ninthdecimal,,,presence,
+pbs-go,aja,aja,add,2020-04-30,0714ef7e477d56104d8604494720970c50bf89fd,1269,adapters/aja,,,presence,
+pbs-go,adocean,adocean,add,2020-05-04,e4980fac028e85170c85efb2e59212ee285f3162,1273,adapters/adocean,,,presence,
+pbs-go,lunamedia,lunamedia,add,2020-05-06,8db5479aecd52455facbcc9484a8bb8f128984e5,1285,adapters/lunamedia,,,presence,
+pbs-go,orbidder,orbidder,add,2020-05-11,2481fea01f9b339f5455d93a370e2550c58ac087,1275,adapters/orbidder,,,presence,
+pbs-go,beintoo,beintoo,add,2020-05-14,6e5d0445ad29a9af1259a175843cb3f531cacd5a,1274,adapters/beintoo,,,presence,
+pbs-go,yeahmobi,yeahmobi,add,2020-05-14,ce94bf436c4853c150084031fbe0479a83bddc6b,1279,adapters/yeahmobi,,,presence,
+pbs-go,mobilefuse,mobilefuse,add,2020-05-26,b929c4ec30cdddab34b0860c27355871d60e0cd7,1303,adapters/mobilefuse,,,presence,
+pbs-go,adhese,adhese,add,2020-05-28,8a128ce28d7a21ad150ccb631313935bd6548723,1292,adapters/adhese,,,presence,
+pbs-go,yieldlab,yieldlab,add,2020-06-02,d00ff3f1a81b51af8c95a9d87fead9f8c11d6f37,1287,adapters/yieldlab,,,presence,
+pbs-go,dmx,dmx,add,2020-06-03,352784573cbdb29d725c45328dda7fa335096116,1209,adapters/dmx,,,presence,
+pbs-go,adtarget,adtarget,add,2020-06-09,4361bf64f83a085227ac97781b43f0f30e60a053,1319,adapters/adtarget,,,presence,
+pbs-go,avocet,avocet,add,2020-06-18,6eed87311b4a5a2f05bcceb758296a6b798f4dfb,1354,adapters/avocet,,,presence,
+pbs-go,smartadserver,smartadserver,add,2020-06-20,5f39344c43d56331c69a855c979483a5e3d84086,1346,adapters/smartadserver,,,presence,
+pbs-go,adman,adman,add,2020-06-23,aaff1568c385f2e9b1c7bda32f4c037d81db5199,1356,adapters/adman,,,presence,
+pbs-go,logicad,logicad,add,2020-07-09,034928ebb64b0aecab6c935188027fd45614f2a8,1382,adapters/logicad,,,presence,
+pbs-go,smaato,smaato,add,2020-08-06,8740179c573f966147a91ce5f32b060bcc3e8243,1413,adapters/smaato,,,presence,
+pbs-go,adprime,adprime,add,2020-08-06,7615d472149c9dd7ffd06360e54792cd54a0d51f,1418,adapters/adprime,,,presence,
+pbs-go,colossus,colossus,add,2020-09-15,d3ba8a94e3830af798b26a5c97c10ff0d94b44de,1495,adapters/colossus,,,presence,
+pbs-go,inmobi,inmobi,add,2020-09-15,7b59a4bd49e502b05f81624bcc908259aec757cf,1489,adapters/inmobi,,,presence,
+pbs-go,connectad,connectad,add,2020-09-23,811bb896ce8005df11e6dcc68c6223e98e852846,1505,adapters/connectad,,,presence,
+pbs-go,between,between,add,2020-09-23,1e92554002d0af57ba29c0ef1e530d3c7c00c7dc,1437,adapters/between,,,presence,
+pbs-go,invibes,invibes,add,2020-09-23,cfb05984217abf6282ced3f158bd1a1bc8fdbf9e,1469,adapters/invibes,,,presence,
+pbs-go,krushmedia,krushmedia,add,2020-10-01,b46d49da42ee59371e5c3d55723ba8e4fda9563c,1504,adapters/krushmedia,,,presence,
+pbs-go,smartyads,smartyads,add,2020-10-01,1e9ecd45e307f5b2c82cda337d1e784255ff59d6,1500,adapters/smartyads,,,presence,
+pbs-go,acuityads,acuityads,add,2020-10-22,3f314292396c118e3832942434369dda1b12170c,1537,adapters/acuityads,,,presence,
+pbs-go,nobid,nobid,add,2020-11-03,75f71f591cb82f81b38646dce6543a1ce4283722,1547,adapters/nobid,,,presence,
+pbs-go,amx,amx,add,2020-11-05,7db8fe05f015ae19eb30976827cc6aef16a63d60,1549,adapters/amx,,,presence,
+pbs-go,silvermob,silvermob,add,2020-11-11,c481f56a9f3ca5b405a3d623e107f7389c34dc18,1561,adapters/silvermob,,,presence,
+pbs-go,deepintent,deepintent,add,2020-12-03,0f76d20eac379dc18ef1a82b6959ba3be8494018,1524,adapters/deepintent,,,presence,
+pbs-go,mobfoxpb,mobfoxpb,add,2021-01-05,0284a70e8fdef045e338a55337fea6759a5a2bd8,1585,adapters/mobfoxpb,,,presence,
+pbs-go,adot,adot,add,2021-01-11,be4aa7312e2b59b722199fd616de2a1052253863,1605,adapters/adot,,,presence,
+pbs-go,adtelligent,mediafuse,alias_add,2021-01-12,2336b64f13bd84e7adbb01e462d8a7599facff75,1635,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,revcontent,revcontent,add,2021-01-12,b6b64e7de1a416aab7840cf3e97dde2235fa12c1,1622,adapters/revcontent,,,presence,
+pbs-go,decenterads,decenterads,add,2021-02-04,3b93511eb8076a6e47a65f83930c09a425b9b759,1669,adapters/decenterads,,,presence,
+pbs-go,onetag,onetag,add,2021-02-11,e93a781123510cdf4ffce6bc6a0930b13b9900fb,1695,adapters/onetag,,,presence,
+pbs-go,epom,epom,add,2021-02-18,30b5b9acec62cca6a936aa8bf3cd8bddcf7150c6,1680,adapters/epom,,,presence,
+pbs-go,pangle,pangle,add,2021-02-18,ad943a7b1c195d2603443b93b1b5bc5ac9b75f06,1697,adapters/pangle,,,presence,
+pbs-go,jixie,jixie,add,2021-02-25,fc4bb44aab914ed301669154c0a060d7f0905728,1698,adapters/jixie,,,presence,
+pbs-go,grid,trustx,alias_add,2021-03-03,dc14698e3c8a129e4a3dbbe148f45f2f81eac091,1726,adapters/grid,,grid,config,code registration
+pbs-go,unicorn,unicorn,add,2021-03-04,ee2ec39d520fc12daa8e567ad93b6b9cf3d23e10,1719,adapters/unicorn,,,presence,
+pbs-go,adyoulike,adyoulike,add,2021-03-07,c15c66c4f3a8717688382ef4df3bf23ec94b4865,1700,adapters/adyoulike,,,presence,
+pbs-go,bidmachine,bidmachine,add,2021-04-01,6fa5771c0e380f5c9864434f0cfae517361a9507,1769,adapters/bidmachine,,,presence,
+pbs-go,criteo,criteo,add,2021-04-01,8193e30d8f8e6175b8cb4884bcdbc83b3cddcd20,1775,adapters/criteo,,,presence,
+pbs-go,zemanta,zemanta,add,2021-04-08,28de9fd0bcc0ec208bd142132a1cfe776386fb5e,1774,adapters/zemanta,,,presence,
+pbs-go,zemanta,outbrain,rename,2021-04-09,aad97984cce29249caea5b1cbe4b05ca0c8e892b,1797,adapters/outbrain,zemanta,,git-M,directory zemanta -> outbrain; bidder code zemanta -> outbrain
+pbs-go,adxcg,adxcg,add,2021-04-15,1628e1af0ffb64b7f2545e57f55103b678422e5c,1803,adapters/adxcg,,,presence,
+pbs-go,adf,adf,add,2021-04-23,89fc6483b99cdb112ca7618a120f5c46154780a1,1815,adapters/adf,,,presence,
+pbs-go,adf,adf,succession,2021-04-23,89fc6483b99cdb112ca7618a120f5c46154780a1,1815,adapters/adf,adform,,curated,"Adform adds an OpenRTB adapter (adf, 'adformOpenRTB', PR #1815), then removes its original adapter and keeps adform as an alias of adf (PR #2055); predecessor deleted 2021-10-28"
+pbs-go,interactiveoffers,interactiveoffers,add,2021-05-05,01f3cd5149436b079e81a4bb564a1124a886c6aa,1835,adapters/interactiveoffers,,,presence,
+pbs-go,madvertise,madvertise,add,2021-05-10,585283f30b66892c5a5e6f466e4715db29959a3b,1834,adapters/madvertise,,,presence,
+pbs-go,kayzen,kayzen,add,2021-05-13,5d8db6b75e15938fff4b8243892632f8b94d5c3c,1838,adapters/kayzen,,,presence,
+pbs-go,bidscube,bidscube,add,2021-05-13,deda503949b0cd953c1a12ccece05ed2e00a82fc,1843,adapters/bidscube,,,presence,
+pbs-go,adtelligent,viewdeos,alias_add,2021-05-13,8425c109073ce2608479ba1c4cb9f93e99442bce,1846,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,bmtm,bmtm,add,2021-06-09,e0562bcac9684c79b2854946ec0a76b1e161adb5,1855,adapters/bmtm,,,presence,
+pbs-go,algorix,algorix,add,2021-06-09,e57ce464bc792cc4f52e3f1374f679cd51b33632,1861,adapters/algorix,,,presence,
+pbs-go,lifestreet,lifestreet,delete,2021-06-10,cba9c0f63818b8307cf82adb5603238e5b889be4,1883,adapters/lifestreet,,,presence,
+pbs-go,e_volution,e_volution,add,2021-06-10,7267f6e855f9f38eda179ea3c4f1629a22b62766,1868,adapters/e_volution,,,presence,
+pbs-go,smilewanted,smilewanted,add,2021-06-16,ad3e22f0b194dc970b24f5c0616b96e3dcd092a6,1877,adapters/smilewanted,,,presence,
+pbs-go,bidmyadz,bidmyadz,add,2021-06-30,beaf6432f6926b0f73c16da4d964a8d29fc5e4e0,1882,adapters/bidmyadz,,,presence,
+pbs-go,sa_lunamedia,sa_lunamedia,add,2021-06-30,8335d83bef45b6e249a845c2d68ec1062f78f527,1891,adapters/sa_lunamedia,,,presence,
+pbs-go,axonix,axonix,add,2021-07-08,e7f7b558951684f1fb75bc4c180506cdc91b5f98,1912,adapters/axonix,,,presence,
+pbs-go,operaads,operaads,add,2021-07-21,ba1fe79ae1719c87a791329920808dabaa57b295,1916,adapters/operaads,,,presence,
+pbs-go,adagio,adagio,add,2021-07-29,88589d5c39baf1ed41bf22abd86f5ea341ae992c,1907,adapters/adagio,,,presence,
+pbs-go,smarthub,smarthub,add,2021-08-05,854ff54475e5da87f374e1b19d39ef32ca31e16f,1932,adapters/smarthub,,,presence,
+pbs-go,iqzone,iqzone,add,2021-08-19,a35b0d01905f4a9c103f5425dbc7942774b6b7ce,1964,adapters/iqzone,,,presence,
+pbs-go,huaweiads,huaweiads,add,2021-08-25,498d2cfa0492c8c0a0eddf85349bf19db40c0df5,1905,adapters/huaweiads,,,presence,
+pbs-go,verizonmedia,yssp,rename,2021-09-02,9a9f355a929da1274cd9bf36e48968373adc00ee,1946,adapters/yssp,verizonmedia,,git-M,directory verizonmedia -> yssp; bidder code verizonmedia -> yssp; verizonmedia kept as alias
+pbs-go,verizonmedia,verizonmedia,alias_add,2021-09-02,9a9f355a929da1274cd9bf36e48968373adc00ee,1946,adapters/yssp,,verizonmedia,config,former primary code kept as alias
+pbs-go,openweb,openweb,add,2021-09-02,dbdb311826278508b16aaf45e974a1678f22a96b,1927,adapters/openweb,,,presence,
+pbs-go,aceex,aceex,add,2021-09-02,cff2b3fb1d4c123e7c38ab17644bcf8ec872cd64,1979,adapters/aceex,,,presence,
+pbs-go,adview,adview,add,2021-09-08,fd4f16cb24e0384f6c5336d59c259ec9b3f799a8,1982,adapters/adview,,,presence,
+pbs-go,verizonmedia,yahoossp,rename,2021-09-23,657232bcdbae4c39867edd648ab3581ac0b7fc95,1994,adapters/yahoossp,yssp,,git-M,directory yssp -> yahoossp; bidder code yssp -> yahoossp; yssp kept as alias
+pbs-go,verizonmedia,yssp,alias_add,2021-09-23,657232bcdbae4c39867edd648ab3581ac0b7fc95,1994,adapters/yahoossp,,verizonmedia,config,former primary code kept as alias
+pbs-go,impactify,impactify,add,2021-10-05,078ce00aa89c207d892ca9a13521c0775448d368,2004,adapters/impactify,,,presence,
+pbs-go,nextmillennium,nextmillennium,add,2021-10-13,af99d6932e7a49e0a044d17a363b2ef2851cf74a,2016,adapters/nextmillennium,,,presence,
+pbs-go,appnexus,districtm,alias_delete,2021-10-18,fe211a9010bc264e43bfa7a396a3078c19de5ebf,2033,adapters/appnexus,,appnexus,config,
+pbs-go,appnexus,districtm,alias_add,2021-10-18,08488d2c8b25b3effd7ed0e382dbc674536023f9,2048,adapters/appnexus,,appnexus,config,code registration
+pbs-go,appnexus,districtm,alias_delete,2021-10-21,607fa0f2bbc2a229ebbf8e03751c71840ae85130,2049,adapters/appnexus,,appnexus,config,
+pbs-go,richaudience,richaudience,add,2021-10-22,d7d4b8b14c76f148b53cab9349b9c1dcb63ff372,2001,adapters/richaudience,,,presence,
+pbs-go,adform,adform,delete,2021-10-28,8eaa2e67006150832a425e60f434aed5c3d267c3,2055,adapters/adform,,adf,presence,"absorbed: code removed, bidder code adform continues as alias of adf"
+pbs-go,adf,adform,alias_add,2021-10-28,8eaa2e67006150832a425e60f434aed5c3d267c3,2055,adapters/adf,,adf,config,code registration
+pbs-go,adnuntius,adnuntius,add,2021-10-29,56e11d0f8831bf35ef2b74146831b1b7fdb237a1,2014,adapters/adnuntius,,,presence,
+pbs-go,adtelligent,streamkey,alias_add,2021-11-04,b3fea58b934fe160e816c01af48010cff861c291,2067,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,videobyte,videobyte,add,2021-11-17,2b72c5efcfcc58e2e47ff849b6563b8fe4c7b43c,2058,adapters/videobyte,,,presence,
+pbs-go,coinzilla,coinzilla,add,2021-11-22,b2dcd7dfe0af1c5c162a0a3bed4f103e7b6ad92d,2074,adapters/coinzilla,,,presence,
+pbs-go,pubmatic,groupm,alias_add,2021-11-29,d00d8bcae1fa180e72712a1c95eb6e1c84bb7620,2042,adapters/pubmatic,,pubmatic,config,code registration
+pbs-go,bizzclick,bizzclick,add,2021-12-13,a6cbed7ca7648512d015b7c4de100af82bb96d65,2056,adapters/bizzclick,,,presence,
+pbs-go,compass,compass,add,2021-12-20,d4d25d1e58df46a87cdf1ae36a6365879f96379e,2102,adapters/compass,,,presence,
+pbs-go,valueimpression,apacdex,rename,2021-12-20,61ece3521f3c3b6838896633f7b5a7b6747b0cee,2097,adapters/apacdex,valueimpression,,git-M,directory valueimpression -> apacdex; bidder code valueimpression -> apacdex; valueimpression kept as alias
+pbs-go,valueimpression,valueimpression,alias_add,2021-12-20,61ece3521f3c3b6838896633f7b5a7b6747b0cee,2097,adapters/apacdex,,valueimpression,config,former primary code kept as alias
+pbs-go,valueimpression,quantumdex,alias_add,2021-12-20,61ece3521f3c3b6838896633f7b5a7b6747b0cee,2097,adapters/apacdex,,valueimpression,config,code registration
+pbs-go,vidoomy,vidoomy,add,2022-01-18,62d679b3ca322c793c99023152d7544d2c6f58a8,2119,adapters/vidoomy,,,presence,
+pbs-go,adagio,adagio,delete,2022-01-18,145499d2a1cd716cbfe1c8c1d893d9c1e03716b9,2117,adapters/adagio,,,presence,
+pbs-go,medianet,medianet,add,2022-02-07,67bf288d8e382fab4bdddc45869ba7b693d63615,2133,adapters/medianet,,,presence,
+pbs-go,somoaudience,somoaudience,delete,2022-02-14,e0879fd5f694bc4d2ade9bf88d1de39131f6374f,2154,adapters/somoaudience,,,presence,
+pbs-go,adtelligent,janet,alias_add,2022-03-07,6f63f9db80e3fc21e70856d32631f1bdeec0b24d,2165,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,adtelligent,pgam,alias_add,2022-03-30,ec4045bd77df03be5a70ddb1383f123b61004428,2198,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,aax,aax,add,2022-05-03,3dd65409f2056049c964ba62768e62e23c0634df,2219,adapters/aax,,,presence,
+pbs-go,bliink,bliink,add,2022-05-23,bec87847e2421e49b93b28b964d949061d4b8ee9,2243,adapters/bliink,,,presence,
+pbs-go,trafficgate,trafficgate,add,2022-05-25,4a2d25d6a66b20ac9cf41f702429f0081feb452f,2226,adapters/trafficgate,,,presence,
+pbs-go,stroeercore,stroeercore,add,2022-05-31,678dd95ce1d929e80cdc876859fa5dfe95fe0bd3,2249,adapters/stroeerCore,,,presence,
+pbs-go,automatad,automatad,add,2022-06-06,4b3fa3a5674ec4fe070dc0d9e864d7e0a6bf573b,2255,adapters/automatad,,,presence,
+pbs-go,adtelligent,mediafuse,alias_delete,2022-06-22,6cd3b1d2308e4322329753f04d037ea972f5a70d,2273,adapters/adtelligent,,adtelligent,config,moved to appnexus
+pbs-go,appnexus,mediafuse,alias_add,2022-06-22,6cd3b1d2308e4322329753f04d037ea972f5a70d,2273,adapters/appnexus,,appnexus,config,code registration
+pbs-go,infytv,infytv,add,2022-06-28,fb480a77c483e019d131d383e298e282fd39a863,2278,adapters/infytv,,,presence,
+pbs-go,kargo,kargo,add,2022-06-29,7c0322a1d3dc757c5fb939e9fadea8ce39a488c0,2268,adapters/kargo,,,presence,
+pbs-go,sspbc,sspbc,add,2022-07-25,6e7642addd138c3f29af478d8e1ec0af16f99cc7,2274,adapters/sspBC,,,presence,
+pbs-go,blue,blue,add,2022-07-27,a84f1a7b9dfb809d7782297204c53df0c4774379,2323,adapters/blue,,,presence,
+pbs-go,dianomi,dianomi,add,2022-07-28,59361064ed5d986642d13920db228e82bc9bd3f5,2285,adapters/dianomi,,,presence,
+pbs-go,adtelligent,oftmedia,alias_add,2022-08-01,9a4f234b523c444a9fab411d62177631f1c98a9d,2302,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,adrino,adrino,add,2022-08-04,1967b6ebea2d5486d59d66e7ed63bc5939c10ea9,2329,adapters/adrino,,,presence,
+pbs-go,adtrgtme,adtrgtme,add,2022-08-05,b4e01ddaed71dea9b07a0e55bdc950acd1d1f417,2296,adapters/adtrgtme,,,presence,
+pbs-go,boldwin,boldwin,add,2022-08-15,54661d319d29d00e5a83ae9245cf75d16c11f388,2320,adapters/boldwin,,,presence,
+pbs-go,andbeyondmedia,andbeyondmedia,add,2022-08-17,a1a5f8a37cc151ee07d413790c67ec10c8f2154a,2322,adapters/andbeyondmedia,,,presence,
+pbs-go,seedingalliance,seedingalliance,add,2022-08-17,27c510009dd2744ba0c5f01c08d39c9addafc67f,2325,adapters/seedingAlliance,,,presence,
+pbs-go,verizonmedia,yssp,alias_delete,2022-09-01,f96947e0f846f15b14d222ae051c4432fefa215d,2360,adapters/yahoossp,,verizonmedia,config,
+pbs-go,adxcg,adxcg,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/adxcg.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,audiencenetwork,audiencenetwork,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/audiencenetwork.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,avocet,avocet,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/avocet.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,dianomi,dianomi,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/dianomi.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,epom,epom,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/epom.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,huaweiads,huaweiads,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/huaweiads.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,indexexchange,ix,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/ix.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,pangle,pangle,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/pangle.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,revcontent,revcontent,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/revcontent.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,rubicon,rubicon,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/rubicon.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,stroeercore,stroeercore,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/stroeercore.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,triplelift_native,triplelift_native,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/triplelift_native.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,verizonmedia,verizonmedia,disable,2022-09-20,fb564dd4ce583745b931780a54d8658c471c307b,2353,static/bidder-info/verizonmedia.yaml,,,config,config migration (#2353): default-disabled flag moved from config.go; not a dated disable
+pbs-go,andbeyondmedia,beyondmedia,rename,2022-10-18,32f88e3bad00caad9bda2be7d6e3d7c1e0769367,2408,adapters/beyondmedia,andbeyondmedia,,git-M,directory andbeyondmedia -> beyondmedia; bidder code andbeyondmedia -> beyondmedia
+pbs-go,bidstack,bidstack,add,2022-10-20,1a240292c850374e5906e101e222a9605315f8a7,2416,adapters/bidstack,,,presence,
+pbs-go,suntcontent,suntcontent,add,2022-11-02,d51f0da2bf6276b19f7f9deb1ee11a1184eebdaf,2420,adapters/suntContent,,,presence,
+pbs-go,appush,appush,add,2022-11-07,1347dfb23df95052697f3021269d7932bfd4da38,2432,adapters/appush,,,presence,
+pbs-go,ccx,ccx,add,2022-11-07,452ea6f490c3203b6b0e0a5f3ce437c316929866,2410,adapters/ccx,,,presence,
+pbs-go,freewheelssp,freewheelssp,add,2022-11-15,d912d2a53ed4dba773425cc8399ec45dada353bb,2392,adapters/freewheelssp,,,presence,
+pbs-go,freewheelssp,freewheel-ssp,alias_add,2022-11-15,d912d2a53ed4dba773425cc8399ec45dada353bb,2392,adapters/freewheelssp,,freewheelssp,config,code registration
+pbs-go,taboola,taboola,add,2022-12-14,1b3fa7a5adda794dfcb92c1ceb5774217b3c9025,2455,adapters/taboola,,,presence,
+pbs-go,videoheroes,videoheroes,add,2023-01-04,fa50f2e7fcb3f3a94384fda73bc5c54836a2ddf6,2399,adapters/videoheroes,,,presence,
+pbs-go,definemedia,definemedia,add,2023-01-19,dac7ddeda6fe2c997eed884db320219ca59a7313,2506,adapters/definemedia,,,presence,
+pbs-go,synacormedia,imds,rename,2023-01-19,09ee9ad4a723225c50693c1dc949ab3f92af8e25,2508,adapters/imds,synacormedia,,git-M,directory synacormedia -> imds; bidder code synacormedia -> imds; synacormedia kept as alias
+pbs-go,synacormedia,synacormedia,alias_add,2023-01-19,09ee9ad4a723225c50693c1dc949ab3f92af8e25,2508,adapters/imds,,synacormedia,config,former primary code kept as alias
+pbs-go,cwire,cwire,add,2023-01-19,bb2157f7b630f5c7736b052492d6356d0b321ac4,2511,adapters/cwire,,,presence,
+pbs-go,brave,brave,add,2023-01-31,30c86d4262e9b47535eac2837db680759a5b8986,2396,adapters/brave,,,presence,
+pbs-go,adsinteractive,adsinteractive,add,2023-02-06,6636bff78226abd4129f92adc2c7a1f5a2f9c451,2523,adapters/adsinteractive,,,presence,
+pbs-go,kiviads,kiviads,add,2023-02-06,d76217706d8dc4e500d5d28b84f2fb3e659964f5,2446,adapters/kiviads,,,presence,
+pbs-go,logan,logan,add,2023-02-09,1fce16590f5995f52b14e60065c2c9fddb500e5b,2510,adapters/logan,,,presence,
+pbs-go,visiblemeasures,visiblemeasures,add,2023-02-24,907facb298ab1cfa5c53c4662f83e8c1f87f4c57,2560,adapters/visiblemeasures,,,presence,
+pbs-go,undertone,undertone,add,2023-02-27,769d6803bf15a43505d4dcb5b948c4610fcfe614,2527,adapters/undertone,,,presence,
+pbs-go,limelightdigital,limelightdigital,add,2023-03-02,8f265d4b26bf95e7d6c3d85972ed6882294155ca,2539,adapters/limelightDigital,,,presence,
+pbs-go,limelightdigital,iionads,alias_add,2023-03-02,8f265d4b26bf95e7d6c3d85972ed6882294155ca,2539,adapters/limelightDigital,,limelightdigital,config,code registration
+pbs-go,globalsun,globalsun,add,2023-03-13,2acd334851f68c2839ab45e9617f30f3322b5ddd,2477,adapters/globalsun,,,presence,
+pbs-go,limelightdigital,evtech,alias_add,2023-03-29,afbd86779367a1509ed6c53961bf90bc56747125,2653,adapters/limelightDigital,,limelightdigital,config,code registration
+pbs-go,pwbid,pwbid,add,2023-04-03,6810d8424909030f24c5e41ef1db888545cf75ba,2657,adapters/pwbid,,,presence,
+pbs-go,adtelligent,oftmedia,alias_delete,2023-04-04,08d644d7e3541830a7e537cbcecd9a0582fdf5a0,2670,adapters/adtelligent,,adtelligent,config,
+pbs-go,zeta_global_ssp,zeta_global_ssp,add,2023-04-20,754a0ebcdc8b3ac5666986fc81ea762f1b8e1de9,2676,adapters/zeta_global_ssp,,,presence,
+pbs-go,axis,axis,add,2023-04-24,d210e3e32770f9c048e4aa51e15ce5133d2b56e1,2655,adapters/axis,,,presence,
+pbs-go,frvradn,frvradn,add,2023-05-02,41c7cb54616350241466da78e1522ebc0b4df76c,2719,adapters/frvradn,,,presence,
+pbs-go,limelightdigital,adsyield,alias_add,2023-05-05,049e96f9a97c7df9adfd0e24879cff90272bd84c,2741,adapters/limelightDigital,,limelightdigital,config,code registration
+pbs-go,emtv,emtv,add,2023-05-11,254545d7d673fe41d3289418ca537ff5cbdf9274,2683,adapters/emtv,,,presence,
+pbs-go,flipp,flipp,add,2023-05-17,1e8faa72f15772b71a1e1d0f41ce2b9b8dedf0f8,2759,adapters/flipp,,,presence,
+pbs-go,adtelligent,copper6,alias_add,2023-05-22,302be5dcf6f3781531a257f28ac1df6ba5fb2f22,2790,adapters/adtelligent,,adtelligent,config,code registration
+pbs-go,xeworks,xeworks,add,2023-05-29,f390f79595de9d113f6923ae1f0b7a71343a1483,2752,adapters/xeworks,,,presence,
+pbs-go,pubmatic,groupm,alias_delete,2023-06-02,0b66a33231a00907d97d53e98e14949f64aef908,2798,adapters/pubmatic,,pubmatic,config,
+pbs-go,motorik,motorik,add,2023-06-05,e0766a988d2b32a59a0ed197a26cb46fc46a4b62,2753,adapters/motorik,,,presence,
+pbs-go,conversant,epsilon,alias_add,2023-06-08,a34179df8a3bff9461107579b122b636c223ed01,2781,adapters/conversant,,conversant,config,code registration
+pbs-go,verizonmedia,verizonmedia,alias_delete,2023-06-08,ccecbd8c49f8034838b795a35400f16bed5abc76,2826,adapters/yahoossp,,verizonmedia,config,parent module removed
+pbs-go,verizonmedia,yahooadvertising,rename,2023-06-08,ccecbd8c49f8034838b795a35400f16bed5abc76,2826,adapters/yahooAdvertising,yahoossp,,git-M,directory yahoossp -> yahooAdvertising; bidder code yahoossp -> yahooadvertising; yahoossp kept as alias
+pbs-go,verizonmedia,yahoossp,alias_add,2023-06-08,ccecbd8c49f8034838b795a35400f16bed5abc76,2826,adapters/yahooAdvertising,,verizonmedia,config,former primary code kept as alias
+pbs-go,mgidx,mgidx,add,2023-06-08,82607c7f4ec9723ee76111876bbb262e3319843b,2814,adapters/mgidX,,,presence,
+pbs-go,rise,rise,add,2023-06-09,2c2adcf9e69cb38cd2494adfecc1c330e4a4f579,2815,adapters/rise,,,presence,
+pbs-go,bluesea,bluesea,add,2023-06-12,0ad788720816a612ee3954009293fb230182f845,2816,adapters/bluesea,,,presence,
+pbs-go,aidem,aidem,add,2023-07-05,f275f3287f644293d102c07be4306a6b81cf2642,2824,adapters/aidem,,,presence,
+pbs-go,verizonmedia,yahooads,rename,2023-07-05,230213dceac479e5fb785af6e9d3bb3ac2c5a5d5,2872,adapters/yahooAds,yahooadvertising,,git-M,directory yahooAdvertising -> yahooAds; bidder code yahooadvertising -> yahooads; yahooadvertising kept as alias
+pbs-go,verizonmedia,yahooadvertising,alias_add,2023-07-05,230213dceac479e5fb785af6e9d3bb3ac2c5a5d5,2872,adapters/yahooAds,,verizonmedia,config,former primary code kept as alias
+pbs-go,gothamads,gothamads,add,2023-07-17,8e7a6a014180ea226a789e8e50df81ace4892b99,2879,adapters/gothamads,,,presence,
+pbs-go,vox,vox,add,2023-07-26,74cce61af15f133038565d691ad5327d9f165c0c,2928,adapters/vox,,,presence,
+pbs-go,brightroll,brightroll,delete,2023-07-26,23bed063b947b15dfbdc7810f300d0ce660f4aa1,2894,adapters/brightroll,,,presence,
+pbs-go,ownadx,ownadx,add,2023-07-26,33714f275908f709738689681d9b12cdcdd06e6b,2850,adapters/ownadx,,,presence,
+pbs-go,tpmn,tpmn,add,2023-07-28,462bb1d83ac6218a4a1f8887456ca54c712dc931,2947,adapters/tpmn,,,presence,
+pbs-go,screencore,screencore,add,2023-07-31,3bf447b3f577e906a9124f5c52872aceaa9ccb09,2969,adapters/screencore,,,presence,
+pbs-go,limelightdigital,xtrmqb,alias_add,2023-08-02,6d2215a89c0b8a429f0cf34425aa619faeedb5fc,2982,adapters/limelightDigital,,limelightdigital,config,code registration
+pbs-go,lm_kiviads,lm_kiviads,add,2023-08-07,ea14290ca4d71d1d07608f2d3905a26db4d71e94,2998,adapters/lm_kiviads,,,presence,
+pbs-go,emx_digital,cadent_aperture_mx,alias_add,2023-08-08,4b7dba0ab6a675a1dff0d3bbf86abec0e3e84534,2912,adapters/emx_digital,,emx_digital,config,code registration
+pbs-go,liftoff,liftoff,add,2023-08-11,d4016a4448f807dae3540af5e9c965c9c0a9dac4,2968,adapters/liftoff,,,presence,
+pbs-go,silverpush,silverpush,add,2023-08-11,4897506cfee438726dd4e1013fc27a44e8543f6e,2957,adapters/silverpush,,,presence,
+pbs-go,emx_digital,cadent_aperture_mx,alias_delete,2023-08-22,af7a5b530deb92127516265c92a745a04ab1c697,3021,adapters/cadent_aperture_mx,,emx_digital,config,alias promoted to primary code
+pbs-go,emx_digital,cadent_aperture_mx,rename,2023-08-22,af7a5b530deb92127516265c92a745a04ab1c697,3021,adapters/cadent_aperture_mx,emx_digital,,git-M,directory emx_digital -> cadent_aperture_mx; bidder code emx_digital -> cadent_aperture_mx; emx_digital kept as alias
+pbs-go,emx_digital,emx_digital,alias_add,2023-08-22,af7a5b530deb92127516265c92a745a04ab1c697,3021,adapters/cadent_aperture_mx,,emx_digital,config,former primary code kept as alias
+pbs-go,adquery,adquery,add,2023-08-22,e0999b8ef1db3c9e8dffde915de4ec0b355e6232,3020,adapters/adquery,,,presence,
+pbs-go,bematterfull,bematterfull,add,2023-08-28,a4e205fa6f4e1e14e5a4d37b0d000c4c41e85dc0,3036,adapters/bematterfull,,,presence,
+pbs-go,limelightdigital,appstock,alias_add,2023-09-08,01bd679d1fca8f30a831258c0690747081e7191f,3054,adapters/limelightDigital,,limelightdigital,config,code registration
+pbs-go,limelightdigital,greedygame,alias_add,2023-09-12,4ec839e06a11566a37a26e89776c0dbd47a979db,3083,adapters/limelightDigital,,limelightdigital,config,code registration
+pbs-go,pgamssp,pgamssp,add,2023-09-15,23342eee10e943999c59bab51b8ad7a53fb7dbbf,3035,adapters/pgamssp,,,presence,
+pbs-go,mabidder,mabidder,add,2023-09-15,e8632b0ec81f301c29f384731edb14321fedb412,3080,adapters/mabidder,,,presence,
+pbs-go,rhythmone,rhythmone,delete,2023-09-26,6738217a311ec4f53b10f09ddaf98d619268fd49,3129,adapters/rhythmone,,,presence,
+pbs-go,applogy,applogy,delete,2023-09-26,d10ccf6f36e104ce0aa9f4a03066999e30ea5769,3130,adapters/applogy,,,presence,
+pbs-go,definemedia,definemedia,delete,2023-09-26,aff482fb9476391e899feffd929503b3042bb810,3132,adapters/definemedia,,,presence,
+pbs-go,kubient,kubient,delete,2023-09-26,10d854cd3fcae8cd3b41cd59ae2f84890b8a4805,3133,adapters/kubient,,,presence,
+pbs-go,ninthdecimal,ninthdecimal,delete,2023-09-26,03779e3624f443d90bf987307239d02044f1646c,3142,adapters/ninthdecimal,,,presence,
+pbs-go,yeahmobi,yeahmobi,delete,2023-09-26,e3cf3c38b8efd82ac7efe59e137179713c61b804,3143,adapters/yeahmobi,,,presence,
+pbs-go,engagebdr,engagebdr,delete,2023-09-26,f2230c88b4dc0985c6a8dc7fde08b2189cd64167,3131,adapters/engagebdr,,,presence,
+pbs-go,nanointeractive,nanointeractive,delete,2023-09-26,0d96c9d1799b3634cd587fdca8ed0d71f6541f1b,3134,adapters/nanointeractive,,,presence,
+pbs-go,smartx,smartx,add,2023-10-09,23bc394e8218bb3f6c860c37bd13c56ea50d3df1,3109,adapters/smartx,,,presence,
+pbs-go,edge226,edge226,add,2023-10-16,3c7d8528cad8cd4d1f598b50197e345ddb0bec24,3105,adapters/edge226,,,presence,
+pbs-go,teads,teads,add,2023-10-16,6f4bb597a93a34d2cd08ef99c811fb316c3b511b,3112,adapters/teads,,,presence,
+pbs-go,lemmadigital,lemmadigital,add,2023-10-16,05e06bb1b22f9a957813ec77fdbbe29947d5aa25,3157,adapters/lemmadigital,,,presence,
+pbs-go,yeahmobi,yeahmobi,add,2023-10-18,17109ca1a600463f4ba18da6ab2bee43cf88c020,3228,adapters/yeahmobi,,,presence,re-entry; last exit 2023-09-26
+pbs-go,iqx,iqx,add,2023-10-19,8131a14f69dbb585a3f0b699e794634589b823ee,3164,adapters/iqx,,,presence,
+pbs-go,dxkulture,dxkulture,add,2023-10-19,34ddf1a1adc46d88023d15a4b7b684921fdcc3c4,3176,adapters/dxkulture,,,presence,
+pbs-go,definemedia,definemedia,add,2023-10-19,50ad642976f3de1e06a310eb87dc694de866123a,3242,adapters/definemedia,,,presence,re-entry; last exit 2023-09-26
+pbs-go,oms,oms,add,2023-11-20,01f3320e4ea1a6c794418817ae80ad9d107835a6,3264,adapters/oms,,,presence,
+pbs-go,alkimi,alkimi,add,2023-11-20,06e1145971c81c66c884a77b1fe2cf0752d1d2f0,3247,adapters/alkimi,,,presence,
+pbs-go,adtelligent,indicue,alias_add,2023-11-23,54039e9288d7697a10b2ecaccff88419c42881c3,3291,adapters/adtelligent,,adtelligent,config,yaml aliasOf
+pbs-go,limelightdigital,embimedia,alias_add,2023-12-05,c7f3e2298d9236fbff6ad79cf888ffe78c1ade6a,3325,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,relevantdigital,relevantdigital,add,2023-12-05,005a2d176c0e133a52384c21ca6c026d8bc03644,3216,adapters/relevantdigital,,,presence,
+pbs-go,suntcontent,suntcontent,delete,2023-12-07,96445436a008457bed0e919557201304726b57df,3309,adapters/suntContent,,seedingalliance,presence,"absorbed: code removed, bidder code suntcontent continues as alias of seedingalliance"
+pbs-go,seedingalliance,finative,alias_add,2023-12-07,96445436a008457bed0e919557201304726b57df,3309,adapters/seedingAlliance,,seedingalliance,config,yaml aliasOf
+pbs-go,seedingalliance,suntcontent,alias_add,2023-12-07,96445436a008457bed0e919557201304726b57df,3309,adapters/seedingAlliance,,seedingalliance,config,yaml aliasOf
+pbs-go,rubicon,magnite,alias_add,2023-12-18,869a3e599253ef181f8eca99c6cc7eef51b91436,3354,adapters/rubicon,,rubicon,config,yaml aliasOf
+pbs-go,sovrnxsp,sovrnxsp,add,2024-01-04,0f89ed6dd370f42e7a72aa584f4b48a26789c877,3312,adapters/sovrnXsp,,,presence,
+pbs-go,zmaticoo,zmaticoo,add,2024-01-22,b806a53b4b8045b106004ac7d86700368c619582,3349,adapters/zmaticoo,,,presence,
+pbs-go,minutemedia,minutemedia,add,2024-01-22,daebdcc43389a8b357551b20427e4d50fbe00a00,3399,adapters/minutemedia,,,presence,
+pbs-go,yandex,yandex,add,2024-01-25,106f22d6152f4bebaebdc6aeeed8572bf1a91f97,3419,adapters/yandex,,,presence,
+pbs-go,adelement,adelement,add,2024-01-30,723d2d07b29eb46d577220566bb97a1da0c33808,3420,adapters/adelement,,,presence,
+pbs-go,bwx,bwx,add,2024-02-19,8e5a7857e2397eb2e8a73820af605301adb7fac8,3430,adapters/bwx,,,presence,
+pbs-go,theadx,theadx,add,2024-03-07,7c4f5f11bf767f946f6c0dd99a108203c0da1bd7,3498,adapters/theadx,,,presence,
+pbs-go,roulax,roulax,add,2024-03-07,0362eb44e417f0cf1d9387a3795bba671a579068,3447,adapters/roulax,,,presence,
+pbs-go,mgidx,mgidx,disable,2024-03-12,c13178991cbdd2ee8c62531c17295cbd85f103c1,3562,static/bidder-info/mgidx.yaml,,,config,
+pbs-go,aso,aso,add,2024-03-18,db3415592c3126f7c76fdaa2f631aa215b2c9071,3565,adapters/aso,,,presence,
+pbs-go,aso,bcmint,alias_add,2024-03-18,db3415592c3126f7c76fdaa2f631aa215b2c9071,3565,adapters/aso,,aso,config,yaml aliasOf
+pbs-go,aso,bidgency,alias_add,2024-03-18,db3415592c3126f7c76fdaa2f631aa215b2c9071,3565,adapters/aso,,aso,config,yaml aliasOf
+pbs-go,smrtconnect,smrtconnect,add,2024-04-03,fb0384bb94352f13607d22d52781e8bd01ea328d,3571,adapters/smrtconnect,,,presence,
+pbs-go,loyal,loyal,add,2024-04-25,74ff6ae220dbdc5a8052f48cd40638d9f7ee2dab,3586,adapters/loyal,,,presence,
+pbs-go,readpeak,readpeak,add,2024-04-25,440ba5ca14f23d5054a1950a0c77485ecf32202f,3610,adapters/readpeak,,,presence,
+pbs-go,trustedstack,trustedstack,add,2024-05-02,bc89164de1ea415ccc8d6ff2b5aacdea161e04f2,3618,adapters/trustedstack,,,presence,
+pbs-go,playdigo,playdigo,add,2024-05-02,6fa583e8b8c9221088bc85b548fdcadd7af13f20,3636,adapters/playdigo,,,presence,
+pbs-go,smarthub,markapp,alias_add,2024-05-07,6cef5f90b58ea207925112513eb9878d1c82ab90,3627,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,smarthub,jdpmedia,alias_add,2024-05-22,884b0d0611563f9dabe84990c05e38b3d5c4401f,3689,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,smarthub,tredio,alias_add,2024-05-31,c528d182af1f5701b1605b2bd688594a9ddfde75,3707,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,liftoff,vungle,rename,2024-06-11,2d2bf71aa3b2db5f55bc290028d5ae99252c22ec,3727,adapters/vungle,liftoff,,git-M,directory liftoff -> vungle; bidder code liftoff -> vungle
+pbs-go,concert,concert,add,2024-06-17,fb15da3ae96efbf92ca7bbd61b3c18ee15031d2d,3651,adapters/concert,,,presence,
+pbs-go,driftpixel,driftpixel,add,2024-06-17,4dc40058f8f117b39d975da83170bb45db6f67de,3684,adapters/driftpixel,,,presence,
+pbs-go,mediago,mediago,add,2024-06-24,8500d569c4be11545b6e81fe6e2c048b8b4533a5,3705,adapters/mediago,,,presence,
+pbs-go,cointraffic,cointraffic,add,2024-06-28,057e25d6ab740d636dd27a2f1d6d3ae90c349427,3647,adapters/cointraffic,,,presence,
+pbs-go,vidazoo,vidazoo,add,2024-07-01,09a3dd4c3d9005babe88868c1fdc029f630cf857,3698,adapters/vidazoo,,,presence,
+pbs-go,bizzclick,blasto,rename,2024-07-01,670e1d4d0d30fa22c46a9059c68fddbde95d701c,3688,adapters/blasto,bizzclick,,git-M,directory bizzclick -> blasto; bidder code bizzclick -> blasto
+pbs-go,admatic,admatic,add,2024-07-03,99431ad83fa7546d8e8d60acc3feae77c815f37f,3654,adapters/admatic,,,presence,
+pbs-go,displayio,displayio,add,2024-07-22,0a3271dc7808d8da9d49c018deea365eaa53bc14,3691,adapters/displayio,,,presence,
+pbs-go,bigoad,bigoad,add,2024-07-24,115f77317c7484cf73710f86d30f4ecb9a76214a,3711,adapters/bigoad,,,presence,
+pbs-go,qt,qt,add,2024-08-01,7c92e10701a338dfede742fcc0269ec3b62d16a0,3696,adapters/qt,,,presence,
+pbs-go,thetradedesk,thetradedesk,add,2024-08-06,efc1e8b194a532605d13a457a24d44c1d7d1764d,3738,adapters/thetradedesk,,,presence,
+pbs-go,smarthub,felixads,alias_add,2024-08-06,e8e2848f04a6bdfc4739ca8bebdeb5d2054ac571,3837,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,metax,metax,add,2024-08-06,804334a3528381004c32832e0bb7a1329dfea0db,3712,adapters/metax,,,presence,
+pbs-go,smarthub,vimayx,alias_add,2024-08-08,cba6221243159fefc06c3a7193d9bc3cdcce1ca0,3760,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,limelightdigital,filmzie,alias_add,2024-08-08,211f13ada532b8a6bd9576dc490f4300d0393b2b,3758,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,melozen,melozen,add,2024-08-12,4f177cae3b1ca96a9e9ed5145610eb6ab9ada42e,3784,adapters/melozen,,,presence,
+pbs-go,pubrise,pubrise,add,2024-08-21,d16171226aacf9d3aeaf4426c10e499fcd57d9eb,3833,adapters/pubrise,,,presence,
+pbs-go,copper6ssp,copper6ssp,add,2024-08-30,4ea0e33a37c77b2167c72a1448a975d1841fb58a,3755,adapters/copper6ssp,,,presence,
+pbs-go,escalax,escalax,add,2024-08-30,2e2b49fb166c0b6f95692a58ca662a8cf3d178a9,3798,adapters/escalax,,,presence,
+pbs-go,oraki,oraki,add,2024-08-30,e825553a70ce9143a821c851eb7d77b2b01a2830,3839,adapters/oraki,,,presence,
+pbs-go,adtonos,adtonos,add,2024-09-12,ffdd75f6fe1f24cf8ed7891b6af7b65afbda9761,3853,adapters/adtonos,,,presence,
+pbs-go,limelightdigital,tgm,alias_add,2024-09-13,3e24be7950bea48b960a3d68206083e4995cd97b,3848,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,limelightdigital,streamlyn,alias_add,2024-09-25,6c154e0f7f86d63227026506cf38872f6fe61cb1,3900,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,bidmatic,bidmatic,add,2024-10-03,f27bcefd0ffa351a1b844f26cc5d6250fd071c64,3731,adapters/bidmatic,,,presence,
+pbs-go,missena,missena,add,2024-10-08,d54c3ed22d437a590092870e611903208f840969,3761,adapters/missena,,,presence,
+pbs-go,nativo,nativo,add,2024-11-13,63af8af36f5deabad3ebd70f5931f37a69c55941,3790,adapters/nativo,,,presence,
+pbs-go,connatix,connatix,add,2024-12-10,f46883bd37bbdcc14e6ebe9a88a44a340729855d,3916,adapters/connatix,,,presence,
+pbs-go,adkernel,rxnetwork,alias_add,2024-12-10,f762017b74fefc16a52dd27ea328b86dfbc3911e,3956,adapters/adkernel,,adkernel,config,yaml aliasOf
+pbs-go,smartadserver,equativ,alias_add,2024-12-10,2bc2d36b2802c85531eef6728a8c09aada53577f,4045,adapters/smartadserver,,smartadserver,config,yaml aliasOf
+pbs-go,insticator,insticator,add,2024-12-12,69dd6e9e4e26ebca4c317add078e16a065c73b59,3806,adapters/insticator,,,presence,
+pbs-go,kobler,kobler,add,2025-01-08,950b76f678adc19663919c44f0d42a5ae6179d69,3904,adapters/kobler,,,presence,
+pbs-go,adverxo,adverxo,add,2025-01-14,f49410b7e6f2852908c8951e59b72641086a19a9,4018,adapters/adverxo,,,presence,
+pbs-go,adverxo,adport,alias_add,2025-01-14,f49410b7e6f2852908c8951e59b72641086a19a9,4018,adapters/adverxo,,adverxo,config,yaml aliasOf
+pbs-go,adverxo,bidsmind,alias_add,2025-01-14,f49410b7e6f2852908c8951e59b72641086a19a9,4018,adapters/adverxo,,adverxo,config,yaml aliasOf
+pbs-go,adverxo,mobupps,alias_add,2025-01-14,f49410b7e6f2852908c8951e59b72641086a19a9,4018,adapters/adverxo,,adverxo,config,yaml aliasOf
+pbs-go,kueezrtb,kueezrtb,add,2025-01-16,243c0f06f0f9ea2cb6cf0994dc7791ae63e957ed,4038,adapters/kueezrtb,,,presence,
+pbs-go,ads_interactive,ads_interactive,add,2025-01-21,14abf2fb8e0ab66d2060509b6bcf45ed7c089e53,3929,adapters/ads_interactive,,,presence,
+pbs-go,intertech,intertech,add,2025-01-22,4d2b9427366e4c242fa7626555bbdd91296196de,3718,adapters/intertech,,,presence,
+pbs-go,ogury,ogury,add,2025-01-24,f45db3dd3f88c2e440f0039d38c1ffcb950eda12,4082,adapters/ogury,,,presence,
+pbs-go,tradplus,tradplus,add,2025-01-24,9b0d74ae43b5273978cdbb2b07fc303efb12f5bc,3987,adapters/tradplus,,,presence,
+pbs-go,resetdigital,resetdigital,add,2025-01-28,0c90e46f14acacccc4afbced49d62c7ca02e072c,3766,adapters/resetdigital,,,presence,
+pbs-go,aduptech,aduptech,add,2025-01-30,502a4385a5dcd4da51fc16a24627da50ec84a954,4076,adapters/aduptech,,,presence,
+pbs-go,feedad,feedad,add,2025-01-30,a266557d2e9c5d3a64d790f6fe78fbabeabf840a,4104,adapters/feedad,,,presence,
+pbs-go,bidtheatre,bidtheatre,add,2025-02-04,0d8f0da1041df834608b03d94515d3a2891f206e,4069,adapters/bidtheatre,,,presence,
+pbs-go,adkernel,152media,alias_add,2025-02-05,50679b6c212fc872ecc5d19cec2e1ba448f506ac,4116,adapters/adkernel,,adkernel,config,yaml aliasOf
+pbs-go,xeworks,connektai,alias_add,2025-02-05,687b8e6d9aba181a85b411f31a8d93f7c6c1e4fb,4149,adapters/xeworks,,xeworks,config,yaml aliasOf
+pbs-go,smoot,smoot,add,2025-02-11,3ad6b42045b90ecf1f7d30140960e5aa18f56bab,4148,adapters/smoot,,,presence,
+pbs-go,smarthub,addigi,alias_add,2025-02-12,1b34580a44b367cd2b00a71c8db6bb69713e2a81,4176,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,loopme,loopme,add,2025-02-12,6ac29380b8d98374ae95c448f1283e0dfc5396fe,4023,adapters/loopme,,,presence,
+pbs-go,admatic,adt,alias_add,2025-02-12,2b230169f3f8efb3b7aa8ec7be7eab414e7dfa89,4183,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,mediasquare,mediasquare,add,2025-02-18,71b585801660c24bfdae7ecb6f58f70e5c4afabe,3994,adapters/mediasquare,,,presence,
+pbs-go,smarthub,jambojar,alias_add,2025-02-25,3b4f6a1a489426b1429ec3ae7901b6539dd7843f,4199,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,smarthub,adinify,alias_add,2025-02-25,82cdfc4ad7b3085a32c98e95e9195c1ae8c29458,4164,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,smarthub,artechnology,alias_add,2025-02-25,63b7d6b1dcdc73484ca01f46fe6f5ac95e16f99e,4165,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,seedtag,seedtag,add,2025-02-25,17f40d133486d8b65074cc4ad0b3dc3ab0d8e567,4198,adapters/seedtag,,,presence,
+pbs-go,limelightdigital,streamvision,alias_add,2025-03-03,9d303f1a13fea1081750dc0f1e35c6050eeba44d,4209,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,zeta_global_ssp,zeta_global_ssp,disable,2025-03-10,50721c8aa4a29a7f7b31de57f729c691c8e876b0,3939,static/bidder-info/zeta_global_ssp.yaml,,,config,
+pbs-go,limelightdigital,orangeclickmedia,alias_add,2025-03-10,09006e7fee71342242755af541e74e49a717314b,4210,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,limelightdigital,velonium,alias_add,2025-03-11,aa0edd4a87347b468e875e148bbfc853fa42735f,4212,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,admatic,pixad,alias_add,2025-03-13,b2efcdf9d98f02b0383214452cfdd5b1ef3bd3fe,4214,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,admatic,monetixads,alias_add,2025-03-13,dbe41e45cdc04097e1fd0877ce529231b6adeef9,4215,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,admatic,admaticde,alias_add,2025-03-13,57ebb19bc8192474ff59285a6f842a13406fa853,4216,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,admatic,yobee,alias_add,2025-03-24,13766061a26b1652bd5c4ccfcb4f9802faa08ad7,4217,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,madsense,madsense,add,2025-04-07,242593bbeafb4a5a82acd2a9cceaf49b3733899e,4169,adapters/madsense,,,presence,
+pbs-go,limelightdigital,adtg_org,alias_add,2025-04-07,ed9ed1a8bba3e78dc04afe96161f71eb13773ad5,4211,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,mobkoi,mobkoi,add,2025-04-22,222febeb146ead2d85b0c270053e44213967ab72,4240,adapters/mobkoi,,,presence,
+pbs-go,adagio,adagio,add,2025-06-05,9397524063b0ccb1e9754b3c93253a4f9754e060,4300,adapters/adagio,,,presence,re-entry; last exit 2022-01-18
+pbs-go,adagio,adagio,disable,2025-06-05,9397524063b0ccb1e9754b3c93253a4f9754e060,4300,static/bidder-info/adagio.yaml,,,config,
+pbs-go,optidigital,optidigital,add,2025-06-05,1a3d88c7e152d8294f3765c8b5fc0fd0645f2190,4287,adapters/optidigital,,,presence,
+pbs-go,startio,startio,add,2025-06-05,e77f0dc6c96743d3bbb5fb539112eff5e9e983ed,4324,adapters/startio,,,presence,
+pbs-go,fwssp,fwssp,add,2025-06-05,e9795f323be7add08eb042f4f585cf87de0bf4ab,4309,adapters/fwssp,,,presence,
+pbs-go,admatic,netaddiction,alias_add,2025-06-05,3d584ab99d328c1901dac6b36a301f848a910fe7,4201,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,thetradedesk,ttd,alias_add,2025-06-05,3748aad0d2a063eff5db6c02ade72039bae6c4e5,4357,adapters/thetradedesk,,thetradedesk,config,yaml aliasOf
+pbs-go,flatads,flatads,add,2025-06-25,2ca5bb576b88ebbe1d3c5a1f5eecfb36ff4a52f7,4243,adapters/flatads,,,presence,
+pbs-go,gothamads,intenze,alias_add,2025-06-25,488c89559dafeeec175d254514f5c0ad83f5a601,4319,adapters/gothamads,,gothamads,config,yaml aliasOf
+pbs-go,nexx360,nexx360,add,2025-06-25,a6a6bf5d183810322e3c838e5012189be8a774f5,4286,adapters/nexx360,,,presence,
+pbs-go,nexx360,1accord,alias_add,2025-06-25,a6a6bf5d183810322e3c838e5012189be8a774f5,4286,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,easybid,alias_add,2025-06-25,a6a6bf5d183810322e3c838e5012189be8a774f5,4286,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,prismassp,alias_add,2025-06-25,a6a6bf5d183810322e3c838e5012189be8a774f5,4286,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,sparteo,sparteo,add,2025-06-27,8c047894339d8fe7cde0a1445d04de8d5535b31d,4275,adapters/sparteo,,,presence,
+pbs-go,rediads,rediads,add,2025-07-14,b7ba074dc84d4ca4c739ae0adf9bd3c87bb8fe21,4233,adapters/rediads,,,presence,
+pbs-go,akcelo,akcelo,add,2025-07-14,cc01c7c9e06df27aec0fa3b23f7359ca4b4ad35b,4237,adapters/akcelo,,,presence,
+pbs-go,zentotem,zentotem,add,2025-07-14,9a7b75aacb66bf38af4a2fc0e95dd511cfb628bd,4053,adapters/zentotem,,,presence,
+pbs-go,exco,exco,add,2025-07-16,9de1ba22883e64863dedbfe1de7f60d938977c92,4250,adapters/exco,,,presence,
+pbs-go,vidazoo,progx,alias_add,2025-07-28,d8cdcd69e1f813708008a28fdc0d27cb6387214c,4428,adapters/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-go,aso,kuantyx,alias_add,2025-07-28,b15dfc2619302b83ceeab0f4dbffefe18a1fdcba,4420,adapters/aso,,aso,config,yaml aliasOf
+pbs-go,blis,blis,add,2025-07-29,e5570892b3c7e32a210149ab670dbaa7d21d0517,4304,adapters/blis,,,presence,
+pbs-go,vidazoo,tagoras,alias_add,2025-08-07,f1778be652a6691e50af27331edd1acf442de633,4329,adapters/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-go,vidazoo,omnidex,alias_add,2025-08-07,f7fade902718729e2c33e2393bfa72f0607af871,4441,adapters/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-go,xeworks,adipolo,alias_add,2025-08-19,09883a827939103b2be7e6b328d7153e040bb3d3,4350,adapters/xeworks,,xeworks,config,yaml aliasOf
+pbs-go,afront,afront,add,2025-08-19,52afcade36fd0bd164af03fac4e55f7a3debcae4,4380,adapters/afront,,,presence,
+pbs-go,teqblaze,teqblaze,add,2025-08-21,c6bf80ca6e8628455b165ffc764f19ebb6b67a88,4480,adapters/teqblaze,,,presence,
+pbs-go,teqblaze,rocketlab,alias_add,2025-08-26,ade6baf1319f21a8aee68fdc9cf411847c8d49f6,4383,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,pinklion,alias_add,2025-09-04,689c5c8dd46ebbdaa6c1dc42e15199b5c3a00afc,4376,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,nativery,nativery,add,2025-09-22,51c04c6439af10408d0f40f44236c96b73087b95,4321,adapters/nativery,,,presence,
+pbs-go,teqblaze,360playvid,alias_add,2025-09-23,2df158fbacdf98ff6d5d057fb374926c6fa89571,4395,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,mediayo,alias_add,2025-09-23,b415ca49e5c6567131186fc3aecd75c802ed5c70,4391,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,xeworks,robustapps,alias_add,2025-09-23,13c49224de99472142b5e6bd42b1e0d9192f0fe9,4434,adapters/xeworks,,xeworks,config,yaml aliasOf
+pbs-go,contxtful,contxtful,add,2025-09-24,30ec1b5e6e5701033816be75df9aa5ddab24aed2,4443,adapters/contxtful,,,presence,
+pbs-go,adkernel,xapads,alias_add,2025-10-08,66e98bec168a847fe656dacbca0241a7bdefdb33,4534,adapters/adkernel,,adkernel,config,yaml aliasOf
+pbs-go,teqblaze,appstockssp,alias_add,2025-10-23,366b71506a2625305e714aaee0eae1df9de8baa5,4502,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,appstockssp,disable,2025-10-23,366b71506a2625305e714aaee0eae1df9de8baa5,4502,static/bidder-info/appstockssp.yaml,,,config,
+pbs-go,teqblaze,gravite,alias_add,2025-10-28,bdb39036413eede380c4ed18aa31be04d54c5239,4547,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,goldbach,goldbach,add,2025-10-28,4dc672d1d93f038d23a768e29eea4ea631d6e25a,4476,adapters/goldbach,,,presence,
+pbs-go,showheroes,showheroes,add,2025-10-29,6df9618595f53aee00cf720310d78466d492637a,4533,adapters/showheroes,,,presence,
+pbs-go,showheroes,showheroes-bs,alias_add,2025-10-29,6df9618595f53aee00cf720310d78466d492637a,4533,adapters/showheroes,,showheroes,config,yaml aliasOf
+pbs-go,showheroes,showheroesbs,alias_add,2025-10-29,6df9618595f53aee00cf720310d78466d492637a,4533,adapters/showheroes,,showheroes,config,yaml aliasOf
+pbs-go,limelightdigital,performist,alias_add,2025-10-30,21e0f06a3ffac317cd710c23a3b7742cb1939c8c,4283,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,boldwin_rapid,boldwin_rapid,add,2025-11-11,63abe48c63a4a954a2dd3d9a1a70327d0aa02e74,4478,adapters/boldwin_rapid,,,presence,
+pbs-go,clydo,clydo,add,2025-11-19,c9b63e1befd7bfe34d685d0e1102d1357f13f55a,4535,adapters/clydo,,,presence,
+pbs-go,msft,msft,add,2025-11-21,be0a6b2151dd162934a55f3cfe04e748369210d7,4592,adapters/msft,,,presence,
+pbs-go,msft,msft,succession,2025-11-21,be0a6b2151dd162934a55f3cfe04e748369210d7,4592,adapters/msft,appnexus,,curated,"Microsoft adds an OpenRTB adapter (msft, PR #4592) alongside its AppNexus adapter; Microsoft announced AppNexus adapter retirement for March 2027 (PPC Land 2026-12-16, citing a Microsoft post of 2026-12-10); predecessor still present at head"
+pbs-go,adocean,adocean,delete,2026-01-10,83ce1cd576dc524fe0944ac2eb713ac6fcee3177,4296,adapters/adocean,,,presence,
+pbs-go,vidazoo,progx,alias_delete,2026-01-10,1f3371fe1ea9096a3068f188a4c1191aa7cbe416,4352,adapters/vidazoo,,vidazoo,config,moved to teqblaze
+pbs-go,teqblaze,progx,alias_add,2026-01-10,1f3371fe1ea9096a3068f188a4c1191aa7cbe416,4352,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,ads_interactive,ads_interactive,delete,2026-01-10,9428862202ed9a3ee5e7a5ab71be99c570727a2d,4359,adapters/ads_interactive,,teqblaze,presence,"absorbed: code removed, bidder code ads_interactive continues as alias of teqblaze"
+pbs-go,adsinteractive,adsinteractive,delete,2026-01-10,9428862202ed9a3ee5e7a5ab71be99c570727a2d,4359,adapters/adsinteractive,,teqblaze,presence,"absorbed: code removed, bidder code adsinteractive continues as alias of teqblaze"
+pbs-go,teqblaze,ads_interactive,alias_add,2026-01-10,9428862202ed9a3ee5e7a5ab71be99c570727a2d,4359,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,adsinteractive,alias_add,2026-01-10,9428862202ed9a3ee5e7a5ab71be99c570727a2d,4359,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,smarthub,vimayx,alias_delete,2026-01-10,3fb0066c3c06c62861b0a9e6ed0b2c501f77137b,4546,adapters/smarthub,,smarthub,config,
+pbs-go,adverxo,mobupps,alias_delete,2026-01-10,a57a3acd89d893841e0723bf737d05cdafe56fab,4323,adapters/adverxo,,adverxo,config,
+pbs-go,smarthub,radiantfusion,alias_add,2026-01-11,7816fe214131ff53d672fbfd71f6f63bd242773d,4616,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,teqblaze,bidfuse,alias_add,2026-01-11,ed6ed552091dea61daf0a31b11c4503de8f13936,4532,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,dxkulture,dxkulture,delete,2026-01-30,6395368ca643546b4c4a73fa6925b19d00348e40,4653,adapters/dxkulture,,,presence,
+pbs-go,vidazoo,programmaticx,alias_add,2026-02-02,50810480e9ef1b265ea670cb490416eaa5b8d345,4456,adapters/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-go,gothamads,intenze,alias_delete,2026-02-03,8619d9f5cac46ca680bcffbf854783f80b031d12,4333,adapters/intenze,,gothamads,config,alias promoted to primary code
+pbs-go,gothamads,intenze,rename,2026-02-03,8619d9f5cac46ca680bcffbf854783f80b031d12,4333,adapters/intenze,gothamads,,git-M,directory gothamads -> intenze; bidder code gothamads -> intenze
+pbs-go,screencore,screencore,delete,2026-02-03,21e01fd3fdb642417a1f50a9fb1605812f8e2386,4611,adapters/screencore,,teqblaze,presence,"absorbed: code removed, bidder code screencore continues as alias of teqblaze"
+pbs-go,teqblaze,screencore,alias_add,2026-02-03,21e01fd3fdb642417a1f50a9fb1605812f8e2386,4611,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,grid,trustx,alias_delete,2026-02-03,828b830b467c5c55d1e32696a74efafcdfaece63,4614,adapters/grid,,grid,config,moved to trustx
+pbs-go,trustx,trustx,add,2026-02-03,828b830b467c5c55d1e32696a74efafcdfaece63,4614,adapters/trustx,,,presence,
+pbs-go,adverxo,alchemyx,alias_add,2026-02-24,ec0c87ab1757f60d698ae2d897287663c8bd4658,4663,adapters/adverxo,,adverxo,config,yaml aliasOf
+pbs-go,alliance_gravity,alliance_gravity,add,2026-02-25,24e2245f59a45d68504472cf078d8c906eb6742d,4522,adapters/alliance_gravity,,,presence,
+pbs-go,intertech,intertech,delete,2026-02-25,4898ef00419a5c9147eb3d39f3def5f74d74a5b6,4680,adapters/intertech,,,presence,
+pbs-go,limelightdigital,altstar,alias_add,2026-03-03,c3a6f51aa208530ca6826b03cb6e8bd0982d992d,4651,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,limelightdigital,anzuexchange,alias_add,2026-03-03,c3a6f51aa208530ca6826b03cb6e8bd0982d992d,4651,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,limelightdigital,oveeo,alias_add,2026-03-03,c3a6f51aa208530ca6826b03cb6e8bd0982d992d,4651,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,limelightdigital,rtbdemand,alias_add,2026-03-03,c3a6f51aa208530ca6826b03cb6e8bd0982d992d,4651,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,limelightdigital,smootai,alias_add,2026-03-03,c3a6f51aa208530ca6826b03cb6e8bd0982d992d,4651,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,beop,beop,add,2026-03-03,15b40f377e695ad34c8c6b80ee3733c0e6c6dbb4,4660,adapters/beop,,,presence,
+pbs-go,smarthub,adastra,alias_add,2026-03-03,230d70bd8184e7e51a512f1fa1df17780d7be2bd,4607,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,adoppler,elementaltv,rename,2026-03-04,f601e3f3db83b21f6bab6abb4ca5d4197a65013e,4639,adapters/elementaltv,adoppler,,git-M,directory adoppler -> elementaltv; bidder code adoppler -> elementaltv
+pbs-go,teqblaze,nuba,alias_add,2026-03-20,5d6c775cb34455536196b8efe12457221feb6298,4565,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,dpai,alias_add,2026-04-03,33c0e5eb2251ba2b1964f157404ee417516804f7,4684,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,smarthub,amcom,alias_add,2026-04-03,51756a8e1132802fd89319e8e3cbde37b27739e5,4617,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,vidazoo,adnimation,alias_add,2026-04-03,3061e44e28a078e2cfd73323450da78ce4c263d0,4695,adapters/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-go,teqblaze,verben,alias_add,2026-04-03,86cff4b102992e1b9787d20af1d467502f1a4ed8,4693,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,vidazoo,apester,alias_add,2026-04-04,3c215fbea0ab8d84fead940af5615dd0945518f2,4698,adapters/vidazoo,,vidazoo,config,yaml aliasOf
+pbs-go,teqblaze,harion,alias_add,2026-04-04,8fdb72f6d0b3049529c1dd94ce4054792d36c678,4671,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,adverxo,harrenmedia,alias_add,2026-04-04,5744c6a086d9f76ea6b3c9029ef014963b080cfd,4597,adapters/adverxo,,adverxo,config,yaml aliasOf
+pbs-go,teqblaze,mycodemedia,alias_add,2026-04-04,5f775386fb53bfc25e3da421e6c5938101559a4e,4630,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,adsmovil,alias_add,2026-04-10,e3b3d452c77ae233d7ab9113e64e8c36e8ce4eeb,4712,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,appmonstamedia,alias_add,2026-04-16,d7f8515b86258688304b0d9b6668c6a0e258bc9e,4727,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,reklamup,alias_add,2026-05-01,2fae16f31693452b62dd2a0924b78e71bbec43ec,4711,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,limelightdigital,9dotsmedialtd,alias_add,2026-05-06,c472bd0bc330038cc2dda9c6f61993bf433b1a70,4281,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,tadvertising_blis,tadvertising_blis,add,2026-05-12,48a6be239e1cad34772758f3f07bc80e4076d1b1,4706,adapters/tadvertising_blis,,,presence,
+pbs-go,adkernel,waardex_ak,alias_add,2026-05-13,5be4149afaf832036844939934ad6484b5ae3dbb,4645,adapters/adkernel,,adkernel,config,yaml aliasOf
+pbs-go,teqblaze,cortex,alias_add,2026-05-13,d980070d67a62025d82cc121d40e110657ba6759,4755,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,rtbstack,rtbstack,add,2026-05-13,4f77129830789234fe4493e5b4595bbd06504450,4685,adapters/rtbstack,,,presence,
+pbs-go,scalibur,scalibur,add,2026-06-02,f0a03396bd5189af815ed4f5b26f08076f64f475,4640,adapters/scalibur,,,presence,
+pbs-go,targetvideo,targetvideo,add,2026-06-08,e56ddb2fb29d18fe3d8c67eca45230fc7db1a481,4593,adapters/targetVideo,,,presence,
+pbs-go,limelightdigital,pgamrtb,alias_add,2026-06-08,1649c14527a57caaae798a19d4595beb31907d74,4714,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,aso,adklip,alias_add,2026-06-09,b814614609a9fb415b1f6d7542885998fd47cfbf,4581,adapters/aso,,aso,config,yaml aliasOf
+pbs-go,teqblaze,selectmedia,alias_add,2026-06-09,5efee055df1557021bd891f9d80d40f7d4332b9e,4769,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,selectmedia,disable,2026-06-09,5efee055df1557021bd891f9d80d40f7d4332b9e,4769,static/bidder-info/selectmedia.yaml,,,config,
+pbs-go,teqblaze,ntvagents,alias_add,2026-06-09,f455d83a6134982e03ef32f0b7fa4d6f0ca6949e,4745,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,teqblaze,anzussp,alias_add,2026-06-09,09313bef64e5961febdcd05794819dc826294c58,4778,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,synapsehx,synapsehx,add,2026-06-09,f5f6439fe4ff2cb5991c2e7437a97dfd7ca04d70,4795,adapters/synapseHX,,,presence,
+pbs-go,teal,teal,add,2026-07-20,643268cac948fc198c901414b981c4a836f540d4,4765,adapters/teal,,,presence,
+pbs-go,limelightdigital,nuclion,alias_add,2026-07-21,caaa6fd43c5efce9e2a771f37c74c319bc190012,4751,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,mediago,mgtechnology,alias_add,2026-07-25,4176778b8febe685f6888528e70f381bf1070fd3,4842,adapters/mediago,,mediago,config,yaml aliasOf
+pbs-go,admatic,adrubi,alias_add,2026-08-04,0147ea3fdae740bc43c52113288e1f8d3289401a,4808,adapters/admatic,,admatic,config,yaml aliasOf
+pbs-go,eskimi,eskimi,add,2026-08-04,93c33deeec8391d4208d208ee226d0a7b74f5a88,4806,adapters/eskimi,,,presence,
+pbs-go,teqblaze,smb,alias_add,2026-08-11,ec99cc6ddada68f5af128d0eef338ab8eef36b3f,4834,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,ezoic,ezoic,add,2026-08-11,85e52d8e2dab3b1b9a82d9be9e2de94d57cb57a6,4823,adapters/ezoic,,,presence,
+pbs-go,proxistore,proxistore,add,2026-08-18,ec855e70ffbf6c2f84149e7a36ed40368c7107ca,4731,adapters/proxistore,,,presence,
+pbs-go,stackadapt,stackadapt,add,2026-08-18,3d8624c1f54998bd9b1683d9c7f913aff55cdcad,4724,adapters/stackadapt,,,presence,
+pbs-go,pixfuture,pixfuture,add,2026-08-18,f15f9435e152ee2795f30b168bfefd5e58c9cc37,4715,adapters/pixfuture,,,presence,
+pbs-go,xeworks,anzudsp,alias_add,2026-08-18,589814a4b752a89fbc7ac45644b67cdc11029847,4810,adapters/xeworks,,xeworks,config,yaml aliasOf
+pbs-go,teqblaze,m152,alias_add,2026-08-18,2cb75c208d70fd0cac900a9e91d11740eb233a73,4816,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,xeworks,matterfull,alias_add,2026-08-18,422d8ac7f5b1683d91f12f94e77fad177917ced7,4835,adapters/xeworks,,xeworks,config,yaml aliasOf
+pbs-go,teqblaze,m152,disable,2026-08-25,8537cb10dc72944e64a287200b0e30a8c8be7b0c,4921,static/bidder-info/m152.yaml,,,config,
+pbs-go,ferio,ferio,add,2026-09-17,8afb3e99c1c956df7272f6bb5ac3bf16da89aaba,4780,adapters/ferio,,,presence,
+pbs-go,matterfullrtb,matterfullrtb,add,2026-10-02,fa73b89049767eaab6d9f48dc3b0a275db563233,4343,adapters/matterfullrtb,,,presence,
+pbs-go,aps,aps,add,2026-10-12,46670d63b5b749cb4d52eb0d2b0a801ee28c7721,4999,adapters/aps,,,presence,
+pbs-go,peak226,peak226,add,2026-10-13,ca02ec0befe6dfa691100ad7338b440c0e234d7b,4919,adapters/peak226,,,presence,
+pbs-go,limelightdigital,balancex,alias_add,2026-10-13,373fcb4f401c99666005bc0c1f93be2971cf6858,4902,adapters/limelightDigital,,limelightdigital,config,yaml aliasOf
+pbs-go,viant,viant,add,2026-10-14,952aa73a9f4050e7e1cf5d70db16beb2fc9cc8da,4854,adapters/viant,,,presence,
+pbs-go,xeworks,slikk,alias_add,2026-10-15,54b4c54b3e8dab1f082497f413c2a9c4aceb248f,4873,adapters/xeworks,,xeworks,config,yaml aliasOf
+pbs-go,tunnl,tunnl,add,2026-10-16,590824a7c1a851e90906b1b68b3301dc024a5247,4897,adapters/tunnl,,,presence,
+pbs-go,odeeo,odeeo,add,2026-10-16,4d41bb56f7a22a72f245aac2b44bc36494eddfed,4967,adapters/odeeo,,,presence,
+pbs-go,teqblaze,mcodemedia,alias_add,2026-10-16,a916b19ef9e859b51c561f82ce7de07781858561,4988,adapters/teqblaze,,teqblaze,config,yaml aliasOf
+pbs-go,floxis,floxis,add,2026-10-22,653cc1b2183adc264cc8cc47f776a1e80aa81c79,4811,adapters/floxis,,,presence,
+pbs-go,superedge,superedge,add,2026-10-26,4239545b20e9ca4f6e7ff288738b37f7a57a691a,4846,adapters/superedge,,,presence,
+pbs-go,panxo,panxo,add,2026-11-12,4e296450de2fcc62741340b2e5f7d1df6c1744a5,4723,adapters/panxo,,,presence,
+pbs-go,nexx360,glomexbidder,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,netads,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,pubxai,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,revnew,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,scoremedia,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,stmbidder,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,nexx360,ybidder,alias_add,2026-11-19,ce44c16de92a17e991dd88f78413ff5370fb156a,4738,adapters/nexx360,,nexx360,config,yaml aliasOf
+pbs-go,clickio,clickio,add,2026-11-19,7b373d5d2c56684660179a654f413c959aa999fc,4786,adapters/clickio,,,presence,
+pbs-go,bidwave,bidwave,add,2026-11-19,9b8ab68c8c64e145c592f615af36a2435cc98c11,4805,adapters/bidwave,,,presence,
+pbs-go,adelerate,adelerate,add,2026-11-19,995196946802ca1ce9f27df45bef60232f2891cd,4767,adapters/adelerate,,,presence,
+pbs-go,smarthub,adnex,alias_add,2026-11-19,0f7916bfd975b82a185e9677d8196d94b2ea4dcc,4836,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,aniview,aniview,add,2026-12-01,6ca82e7efba0dc572a81eb2c67f44bb33771da62,4852,adapters/aniview,,,presence,
+pbs-go,sspbc,gopl,rename,2026-12-02,ef8eab52a5c8438dabece9c9bdfa1b2c106f3a88,4888,adapters/gopl,sspbc,,git-M,directory sspBC -> gopl; bidder code sspbc -> gopl; sspbc kept as alias
+pbs-go,sspbc,sspbc,alias_add,2026-12-02,ef8eab52a5c8438dabece9c9bdfa1b2c106f3a88,4888,adapters/gopl,,sspbc,config,former primary code kept as alias
+pbs-go,adswag,adswag,add,2026-12-02,f288ae38573029e0ad62f64ca710373b1d38ce12,4908,adapters/adswag,,,presence,
+pbs-go,agenticx,agenticx,add,2026-12-07,1b49b474476fd9c90e276fe209f2e48fac1ea0e8,4864,adapters/agenticx,,,presence,
+pbs-go,smarthub,ppcbuzz,alias_add,2026-12-07,5e614efcb80c09898c512a0abeed27b7c4513916,4984,adapters/smarthub,,smarthub,config,yaml aliasOf
+pbs-go,jjtech,jjtech,add,2026-12-07,4b3fd2ac66fba8cbc751efce33034c9bac19e560,4990,adapters/jjtech,,,presence,

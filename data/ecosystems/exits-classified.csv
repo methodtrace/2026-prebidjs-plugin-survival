@@ -1,0 +1,317 @@
+platform,adapter_id,name,exit_date,commit,pr,reason,exit_class,marked,deprecation_lag_days,returned,gap_days,detail,source
+otel-contrib,receiver/zipkinscribereceiver,receiver/zipkinscribereceiver,2020-07-07,86c8ef5fd321affeb772a82226e7f8c8891dc1af,410,superseded,enforcement,,,,,Zipkin Scribe transport dropped,#410 subject
+otel-contrib,receiver/sapmreceiver,receiver/sapmreceiver,2025-09-05,37c961aec2ec507252893a8bf5453831330520e5,41411,firm_request,firm,2025-03-03,186,,,Splunk's own SAPM protocol deprecated by a Splunk engineer,#38144 and #41411
+otel-contrib,exporter/sapmexporter,exporter/sapmexporter,2026-03-02,efbd9c630ebccc9fac2f783fd169ed34a71422b6,46555,firm_request,firm,2025-12-19,73,,,Splunk's own SAPM exporter deprecated by a Splunk engineer,#45062 and #46555
+otel-contrib,receiver/signalfxreceiver,receiver/signalfxreceiver,2026-10-26,19b8585fdeb1d39813a622b6d5dabfe2bcb0696b,51934,firm_request,firm,2026-08-12,75,,,Splunk's own SignalFx receiver deprecated by a Splunk engineer,#50201 and #51934
+otel-contrib,exporter/awsxrayexporter,exporter/awsxrayexporter,2019-12-16,1e0d0317b1eb766cc38b48305dee5b61f27166a3,72,reverted,artifact,,,2019-12-18,2,revert of the initial add (#41); re-added two days later,#72 subject
+otel-contrib,exporter/carbonexporter,exporter/carbonexporter,2025-11-27,e3f0e54055ac30348ba27e339421bcd818fbc505,44532,unmaintained,cleanup,2023-06-14,897,,,lost its code owner; followed the unmaintained process,#23379 and #44532
+otel-contrib,receiver/wavefrontreceiver,receiver/wavefrontreceiver,2026-09-25,77196b8e9fae9234fb9dd4f209ea34eb7c05dc60,51397,unstated,unstated,2026-02-15,222,,,deprecated by a maintainer; reason not in commit text,#46087 and #51397
+otel-contrib,exporter/honeycombexporter,exporter/honeycombexporter,2022-08-10,c4561badd604b587d56f0e1e8bad7b975c0f2fc6,13173,unstated,unstated,,,,,removed in a batch of deprecated components; who deprecated it not traced,#13173 body
+otel-contrib,exporter/lightstepexporter,exporter/lightstepexporter,2020-08-26,1226f12cfe919d74712d51706b453d687f53e725,828,firm_request,firm,,,,,"Lightstep employee: remove legacy exporter, we accept OTLP natively now",#828 body and author
+otel-contrib,receiver/jaegerlegacyreceiver,receiver/jaegerlegacyreceiver,2020-07-07,4e6b6760b0d301fb37deb223893e3f8e8c1b5fe6,397,superseded,enforcement,,,,,legacy TChannel Jaeger protocol dropped,#397 subject
+otel-contrib,exporter/jaegerthrifthttpexporter,exporter/jaegerthrifthttpexporter,2021-07-02,f00504b33432794e6c42d24cf9468deec5e1cc88,4089,superseded,enforcement,,,2021-11-01,122,removed by a maintainer; restored 2021-11-01 on user request for platforms without gRPC (#5666),#4089 and #5666
+otel-contrib,exporter/jaegerthrifthttpexporter,exporter/jaegerthrifthttpexporter,2023-09-12,8eea663cd8b3ae26673133501b2f0e12f6f354aa,26546,superseded,enforcement,2023-02-13,211,,,Jaeger exporters deprecated after Jaeger accepted OTLP (spec issue 3551),#18503 and #26546
+otel-contrib,exporter/elasticexporter,exporter/elasticexporter,2022-08-10,c4561badd604b587d56f0e1e8bad7b975c0f2fc6,13173,unstated,unstated,,,,,removed in a batch of deprecated components; who deprecated it not traced,#13173 body
+otel-contrib,exporter/newrelicexporter,exporter/newrelicexporter,2022-05-10,912a43c1c7e1e9c25918c0f64199fed1fe0c6bcd,9894,firm_request,firm,2022-01-21,109,,,deprecation notice added by a New Relic engineer (#7284),#7284 and #9894
+otel-contrib,receiver/prometheusexecreceiver,receiver/prometheusexecreceiver,2023-08-02,eca86f11707b030914a89c972264da665ed1c2cc,24740,superseded,enforcement,,,,,deprecated over a year before removal,#24740 body
+otel-contrib,extension/jmxmetricsextension,receiver/jmxreceiver,2026-07-10,30b5ee0f2235b0f26bf97589708b2a930d2496b2,49478,unstated,unstated,2026-01-30,161,,,JMX receiver deprecated by an outside contributor; replacement not stated in commit text,#45741 and #49478
+otel-contrib,processor/routingprocessor,processor/routingprocessor,2025-08-20,71fc94173de0ee2cf1bd9d38d4c16ea20722a362,42154,unmaintained,cleanup,2025-07-18,33,,,no active code owners; routingconnector replaces it,#41425 and #42154
+otel-contrib,extension/httpforwarder,extension/httpforwarder,2024-02-29,2d1224c40c83d18722fc2505cf655d9878235537,31501,alias_removed,artifact,,,,,old module path removed; httpforwarderextension continues,#31501 body
+otel-contrib,receiver/stanzareceiver,receiver/stanzareceiver,2021-02-18,28d721dea3701333e8913d51a8562edad3a52185,2376,restructure,artifact,,,,,moved into an internal package (pkg/stanza); not a user-facing exit,#2376 subject
+otel-contrib,exporter/signalfxcorrelationexporter,exporter/signalfxcorrelationexporter,2020-12-14,edb91c363df735c0b202fd69e34627ede703fa00,1795,merged_same_firm,firm,,,,,correlation moved into the Splunk signalfx exporter config,#1795 body
+otel-contrib,exporter/awsprometheusremotewriteexporter,exporter/awsprometheusremotewriteexporter,2022-08-10,c4561badd604b587d56f0e1e8bad7b975c0f2fc6,13173,unstated,unstated,,,,,removed in a batch of deprecated components; who deprecated it not traced,#13173 body
+otel-contrib,exporter/dynatraceexporter,exporter/dynatraceexporter,2024-04-11,648da7b8cc6272bdad9a98aa57e77e188e16f1b2,32278,firm_request,firm,2023-07-06,280,,,deprecation note added by a Dynatrace engineer,#23992 and #32278
+otel-contrib,exporter/lokiexporter,exporter/lokiexporter,2025-07-26,ef72f9e9904f887122072f787391c7a09573dd3f,41413,superseded,enforcement,2025-03-03,145,,,deprecated after Loki accepted OTLP natively (core issue 12359),#38311 and #41413
+otel-contrib,processor/spanmetricsprocessor,processor/spanmetricsprocessor,2024-02-29,b01fd364d01962e666dc347eb13421053ea93bac,31508,superseded,enforcement,2023-03-17,349,,,replaced by spanmetricsconnector,#19751 and #31508
+otel-contrib,exporter/f5cloudexporter,exporter/f5cloudexporter,2024-03-01,4d4938aef6634ab29fac42c206a799499b1ef3d7,31531,firm_abandoned,firm,2024-02-12,18,,,deprecated after F5 said it no longer maintains the component,#31186 body
+otel-contrib,receiver/dotnetdiagnosticsreceiver,receiver/dotnetdiagnosticsreceiver,2023-05-03,b2bd1ac623b519277fb81cb9c9c45ecd108a0856,20346,unmaintained,cleanup,2023-04-10,23,,,unmaintained component removed,#20740 and #20346
+otel-contrib,exporter/uptraceexporter,exporter/uptraceexporter,2021-08-09,f358354294c8cc07a95cbc49b9c7da6fc1ecd187,4458,firm_request,firm,,,,,Uptrace (in PR text): we added native OTLP support,#4458 body
+otel-contrib,exporter/stackdriverexporter#2,exporter/stackdriverexporter,2022-04-14,11536b815dea7a5c715a57885c8ccb1a942b8113,9274,alias_removed,artifact,2021-03-16,394,,,deprecated wrapper kept after the rename to googlecloudexporter (#2677) and then removed,#9274 subject
+otel-contrib,extension/fluentbitextension,extension/fluentbitextension,2023-02-10,10a947651cf222257d049f38b73d3df38a264743,18505,superseded,enforcement,,,,,deprecated over 6 months and not shipped in the contrib image,#18505 body
+otel-contrib,exporter/humioexporter,exporter/humioexporter,2023-01-24,a9b315a56f0f874090e454c80f028adfd056c440,17438,unstated,unstated,2022-12-15,40,,,deprecated by a maintainer without a stated reason (#17023),#17023 and #17438
+otel-contrib,exporter/tanzuobservabilityexporter,exporter/tanzuobservabilityexporter,2024-01-03,72f98b26d9d981050fff0393220d7768508d7f36,30184,firm_request,firm,2023-08-23,133,,,deprecated by a VMware engineer with a removal date,#25904 and #30184
+otel-contrib,exporter/observiqexporter,exporter/observiqexporter,2022-07-14,253cd916b9de9d1e6dfdb8027f8282e41af31928,12408,firm_request,firm,2022-06-13,31,,,deprecated by the vendor (observIQ/Blue Medora),#10977 and #12408
+otel-contrib,exporter/opencensusexporter,exporter/opencensusexporter,2025-08-28,b8571e09afa409c8ab50af4a8ca38828d7a75871,42239,superseded,enforcement,2025-08-22,6,,,OpenCensus sunset; deprecated for 6 months,#42172 and #42239
+otel-contrib,receiver/opencensusreceiver,receiver/opencensusreceiver,2025-08-28,b8571e09afa409c8ab50af4a8ca38828d7a75871,42239,superseded,enforcement,2025-08-22,6,,,OpenCensus sunset; deprecated for 6 months,#42172 and #42239
+otel-contrib,exporter/jaegerexporter,exporter/jaegerexporter,2023-09-12,8eea663cd8b3ae26673133501b2f0e12f6f354aa,26546,superseded,enforcement,2023-02-13,211,,,Jaeger exporters deprecated after Jaeger accepted OTLP (spec issue 3551),#18503 and #26546
+otel-contrib,receiver/googlecloudspannerreceiver,receiver/googlecloudspannerreceiver,2024-10-22,9cb697d021b895ce887f24273eb7f44839dd2362,35724,unmaintained,cleanup,2024-06-04,140,2024-10-30,8,removed as unmaintained; restored 8 days later by a Google engineer with new code owners (#35998),#33382 #35724 #35998
+otel-contrib,exporter/skywalkingexporter,exporter/skywalkingexporter,2024-07-05,6b87fd97d2081514a6c283e1573ed4aa0ce069c6,33907,unmaintained,cleanup,2024-01-26,161,,,marked unmaintained then removed,#30781 and #33907
+otel-contrib,extension/observer/ecstaskobserver,extension/observer/ecstaskobserver,2025-11-04,3b3c4d23ebe578ffd2a30457d1181e3711fc28a8,43818,unmaintained,cleanup,2025-05-14,174,,,unmaintained component removed,#40064 and #43818
+otel-contrib,exporter/parquetexporter,exporter/parquetexporter,2023-10-10,e5e0aa00202909b26779dd8e22b3ae51d0639630,27285,unstated,unstated,2023-10-03,7,,,deprecated a week before removal; reason not in commit text,#27290 and #27285
+otel-contrib,receiver/couchbasereceiver,receiver/couchbasereceiver,2022-06-01,e6f35461e6a85823677c9b9e8571fa53d5fc6dd0,10482,unfinished,cleanup,,,,,never finished,#10482 subject
+otel-contrib,receiver/bigipreceiver,receiver/bigipreceiver,2026-02-19,11879594858649edd7603c92d5d669e59d8ed7ff,46040,unmaintained,cleanup,,,,,unmaintained component removed,#46040 subject
+otel-contrib,exporter/mezmoexporter,exporter/mezmoexporter,2026-09-11,a9ce3a031e596365e8040b949f6c39c9da141ffd,50932,firm_request,firm,2026-07-31,42,,,Mezmo accepts OTLP/HTTP directly,#49977 and #50932
+otel-contrib,extension/headerssetter,extension/headerssetter,2022-10-19,81935cf01dfe8e54045a32ee6314a81296421ce9,14973,alias_removed,artifact,,,,,old module path removed after the rename to headerssetterextension,#14973 subject
+otel-contrib,exporter/instanaexporter,exporter/instanaexporter,2024-09-24,3999d2c7079069245370d5df2267d70e959043c8,35367,unstated,unstated,2024-09-09,15,,,deprecated by an outside contributor following the Jaeger precedent; vendor role not traced,#35052 and #35367
+otel-contrib,processor/servicegraphprocessor,processor/servicegraphprocessor,2024-02-02,d02d376f20a67762c85766590249911b77198b8b,30149,superseded,enforcement,2023-11-17,77,,,replaced by servicegraphconnector; code moved into the connector,#29324 and #30149
+otel-contrib,receiver/promtailreceiver,receiver/promtailreceiver,2023-02-14,610a00cf2c50febc60948727a36af6f25a460183,18524,unstated,unstated,2023-02-13,1,,,deprecated one day before removal; reason not in commit text,#18534 and #18524
+otel-contrib,processor/datadogprocessor,processor/datadogprocessor,2024-02-05,8a8d576674f50a9ad84bacf6760c2777876616aa,31037,merged_same_firm,firm,2023-08-18,171,,,deprecated in favor of the Datadog connector,#25437 and #31037
+otel-contrib,receiver/filereceiver,receiver/filereceiver,2024-02-08,3ad413f534ff56ef84517419c4f6d31d459665ba,31051,unfinished,cleanup,,,,,never advanced beyond development status,#31051 body
+otel-contrib,receiver/awscloudwatchmetricsreceiver,receiver/awscloudwatchmetricsreceiver,2025-08-26,8901da8c212bf7bac065b58609a9a7db4635b517,42238,unmaintained,cleanup,2025-01-21,217,,,marked unmaintained then removed,#36570 and #42238
+otel-contrib,extension/encodingextension,extension/encodingextension,2023-09-29,fbd602678c94ebea0120023866a8a676e062f06d,27092,restructure,artifact,,,,,split into extension/encoding/* codec extensions in the same commit,#27092 file list
+otel-contrib,exporter/kineticaexporter,exporter/kineticaexporter,2025-07-22,a0223297d85397c2dc432a486e6d101e28c6a09b,41427,unmaintained,cleanup,2025-05-14,69,,,unmaintained component removed,#40064 and #41427
+otel-contrib,extension/observer/kafkatopicsobserver,extension/observer/kafkatopicsobserver,2026-08-07,e86757b2340ac9765c9dd42b26509550943ef368,50025,superseded,enforcement,2026-05-08,91,,,replaced by kafkareceiver topic regex; code owner approved,#48218 and #50025
+otel-contrib,processor/datadogsemanticsprocessor,processor/datadogsemanticsprocessor,2026-03-13,743cc79059edcec3c07ca69c4dcfee98314e65c0,46893,firm_request,firm,2026-02-12,29,,,never left development; removed without replacement with a pointer to Datadog support,#46052 and #46893
+otel-contrib,receiver/k8slogreceiver,receiver/k8slogreceiver,2026-03-03,807d5a19b716ada6f2e59a8e17981c67a1a80931,46544,unmaintained,cleanup,2025-11-27,96,,,marked unmaintained; removed after the 3-month window,#44578 and #46544
+otel-contrib,extension/tpmextension,extension/tpmextension,2025-05-21,a9db3be86c84d976304ea773976c49fb310cee0f,40125,unfinished,cleanup,,,,,unused scaffolding,#40125 subject
+otel-contrib,processor/dnslookupprocessor,processor/dnslookupprocessor,2026-04-23,82351342e892582099ebe1aa8fd027ff9ff0285b,47874,unfinished,cleanup,,,,,skeleton that never left development,#47874 body
+otel-contrib,exporter/googlesecopsexporter,exporter/googlesecopsexporter,2026-05-29,b5548e1649cfbcd70b247f8a76216da3f8eaff9c,48740,reverted,artifact,,,,,donation cancelled; revert of the skeleton add,#48740 body
+telegraf,outputs/influxdb,outputs/influxdb,2015-08-11,b312e48d318a6abe43b33be6fdde07a8883467c8,,restructure,artifact,,,2015-08-12,1,refactor in the first months; back the next day,first-parent history
+telegraf,inputs/httpjson,inputs/httpjson,2024-02-26,03a6c554d321b6c00ad007b5333cbaa0a14bf8a4,14860,superseded,enforcement,1.6.0,2142,,,"deprecated since 1.6.0, removal scheduled for 1.30.0: use inputs.http",#14860 and inputs/deprecations.go
+telegraf,inputs/aerospike,inputs/aerospike,2026-08-13,0ba7278dfa5bade44556039ba22d9bc760854c9e,19125,superseded,enforcement,1.30.0,885,,,"deprecated since 1.30.0, removal scheduled for 1.40.0: use inputs.prometheus with the Aerospike Prometheus Exporter",#19125 and inputs/deprecations.go
+telegraf,inputs/jolokia,inputs/jolokia,2024-02-26,d1f5728187607d6caec39c5119e3410c310503e7,14862,superseded,enforcement,1.5.0,2265,,,"deprecated since 1.5.0, removal scheduled for 1.30.0: use inputs.jolokia2",#14862 and inputs/deprecations.go
+telegraf,outputs/amon,outputs/amon,2026-08-13,0874e834f80796d17d88e0b45690b42e66db2b78,19123,defunct,cleanup,1.37.0,248,,,deprecated since 1.37.0: service doesn't exist anymore and platform code is unmaintained,#19123 and outputs/deprecations.go
+telegraf,inputs/snmp,inputs/snmp_legacy,2024-02-26,179b8368584539f07e3017e7e67a042a7239bbe1,14864,superseded,enforcement,1.0.0,2727,,,"snmp_legacy, deprecated since 1.0.0, removal scheduled for 1.30.0: use inputs.snmp",#14864 and inputs/deprecations.go
+telegraf,inputs/udp_listener,inputs/udp_listener,2024-02-26,1490207a0f87d6fe22c01763c4ee4562fb147903,14866,superseded,enforcement,1.3.0,2478,,,"deprecated since 1.3.0, removal scheduled for 1.30.0: use inputs.socket_listener",#14866 and inputs/deprecations.go
+telegraf,inputs/tcp_listener,inputs/tcp_listener,2024-02-26,c7c8020dd389f7421c4df2b13d13f8bcd5f108ab,14865,superseded,enforcement,1.3.0,2478,,,"deprecated since 1.3.0, removal scheduled for 1.30.0: use inputs.socket_listener",#14865 and inputs/deprecations.go
+telegraf,inputs/cassandra,inputs/cassandra,2024-02-26,c5ee403e9dd02e78d48f69ec0c74d502f1f67421,14859,superseded,enforcement,1.7.0,2085,,,"deprecated since 1.7.0, removal scheduled for 1.30.0: use inputs.jolokia2 with the cassandra example",#14859 and inputs/deprecations.go
+telegraf,inputs/rollbar_webhooks,inputs/rollbar_webhooks,2016-06-22,e603825e37d7548a4c046416a399cb7fdea45b6f,,restructure,artifact,,,,,folded into the combined webhooks plugin with github_webhooks,commit e603825e3 subject
+telegraf,outputs/graylog,outputs/graylog,2016-05-31,958ef2f87238afc5eb8a2601af738a2f3e7bd5c8,1299,reverted,artifact,,,2016-05-31,0,add reverted and re-added the same day,#1299 subject
+telegraf,inputs/logparser,inputs/logparser,2025-06-13,72d052bc26c077d525b09ea448a512235a4aabd0,17170,superseded,enforcement,1.15.0,1787,,,deprecated since 1.15.0: use inputs.tail with grok; removed with a config migration,#17170 and inputs/deprecations.go
+telegraf,inputs/pgbouncer,inputs/pgbouncer,2016-08-17,94e673fe855bff7416dcb32aadb593bd52d26775,,reverted,artifact,,,2018-08-01,714,add reverted before release; re-added 2018-08-01 (#3918),commit subject
+telegraf,outputs/riemann_legacy,outputs/riemann_legacy,2024-02-26,bd52eb1cfb67d03c45bac9b20658620faca8f596,14867,superseded,enforcement,1.3.0,2478,,,"deprecated since 1.3.0, removal scheduled for 1.30.0: use outputs.riemann",#14867 and outputs/deprecations.go
+telegraf,inputs/kafka_consumer_legacy,inputs/kafka_consumer_legacy,2024-02-26,c114fc6fd6cbb9c9a23c0a134106e7fe84905cbb,14863,superseded,enforcement,1.4.0,2365,,,"deprecated since 1.4.0, removal scheduled for 1.30.0: use inputs.kafka_consumer",#14863 and inputs/deprecations.go
+telegraf,inputs/tengine,inputs/tengine,2018-05-23,8826cdc423caa2555fb78d2f30f437579e02862c,4160,reverted,artifact,,,2018-06-07,15,add reverted; re-added 2018-06-07,#4160 subject
+telegraf,inputs/sflow,inputs/sflow,2026-08-13,70d0da74d4d7fd0acc3adb285abbd7a8c6983c58,19124,superseded,enforcement,1.31.0,794,,,"deprecated since 1.31.0, removal scheduled for 1.40.0: use inputs.netflow",#19124 and inputs/deprecations.go
+telegraf,inputs/ras,inputs/ras,2020-10-16,933925e8e3f1594d32f16d79799c66ef265d165c,,reverted,artifact,,,2020-10-20,4,temporarily removed; back four days later (#8293),commit subject
+home-assistant,httpinterface,http,2015-03-03,9616a2292ea46272e95edecaeb2bd63473b28ff3,,restructure,artifact,,,,,hand: 'replaced by http in the 2015 rewrite',commit 9616a2292
+home-assistant,thermostat,thermostat,2016-10-25,79da1ec0d9996ecc9a5afb8e23e8dc1315bcedf6,,superseded,enforcement,,,,,hand: 'entity domain replaced by climate',commit 79da1ec0d
+home-assistant,scheduler,scheduler,2015-09-15,58c3b03b79d6353ab5ea0525f2c6be8f23893b51,,unstated,unstated,,,,,hand: 'no PR',commit 58c3b03b7
+home-assistant,motor,rollershutter,2016-10-25,79da1ec0d9996ecc9a5afb8e23e8dc1315bcedf6,,superseded,enforcement,,,,,hand: 'entity domain replaced by cover',commit 79da1ec0d
+home-assistant,garage_door,garage_door,2016-10-25,79da1ec0d9996ecc9a5afb8e23e8dc1315bcedf6,,superseded,enforcement,,,,,hand: 'entity domain replaced by cover',commit 79da1ec0d
+home-assistant,hvac,hvac,2016-10-25,79da1ec0d9996ecc9a5afb8e23e8dc1315bcedf6,,superseded,enforcement,,,,,hand: 'entity domain replaced by climate',commit 79da1ec0d
+home-assistant,zwave,zwave,2022-03-18,2686be921c88232bd8a2971e779bff0f56411601,67221,superseded,enforcement,,,,,hand: 'old Z-Wave replaced by Z-Wave JS',#67221
+home-assistant,mailbox,mailbox,2024-08-28,dd52f4c84a914c1326003d09cd2f7cf1a937aad6,123740,superseded,enforcement,,,,,hand: 'platform no longer used by any core integration'; quality scale internal,#123740
+home-assistant,wink,wink,2021-10-14,45f3eb69910419f4708e5e5f57a1f37de26f8b90,57634,unstated,unstated,,,,,hand: 'deprecated earlier; reason not in removal PR',#57634
+home-assistant,config_entry_example,config_entry_example,2018-04-03,92bd932679a9455826f36913dde88b5bd025a9f6,13663,restructure,artifact,,,,,rule: 'merged commit `92bd932` into',#13663
+home-assistant,bmw_connected_drive,bmw_connected_drive,2026-03-08,802aa991a9676e1fa22078d3d4fcb575a164dfdc,165075,defunct,cleanup,,,2026-03-31,23,rule: 'broken'; quality scale No score,#165075
+home-assistant,hangouts,hangouts,2022-11-24,285aff154d4a86a5f0d7eaa91f3ea7bd5ea6dccd,82645,defunct,cleanup,,,,,rule: 'shut down'; quality scale No score,#82645
+home-assistant,wunderlist,wunderlist,2020-06-02,08566f84cd228c3fef131f0c9e8390575cd60e8a,36380,defunct,cleanup,,,,,rule: 'no longer function',#36380
+home-assistant,dovado,dovado,2026-06-26,61b3dda20f9dc9c124191b34df688faa0636d269,174933,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174933
+home-assistant,arduino,arduino,2022-01-05,56520b69ac455f7b850c2427a239238eb7a3159e,63406,superseded,enforcement,,,,,rule: 'use the Firmata integration instead',#63406
+home-assistant,arlo,arlo,2022-04-23,6c391ecc5910de407ec55f45cecd09869349b70c,70330,defunct,cleanup,,,,,rule: 'broken',#70330
+home-assistant,asterisk_mbox,asterisk_mbox,2024-08-05,42ab8d0445fc9d0c1e647916e86ac17437deffd9,123174,unstated,unstated,,,,,hand: 'deprecated in 2024.3; reason not in removal PR'; quality scale No score,#123174
+home-assistant,bbb_gpio,bbb_gpio,2022-02-24,12dbcca078e8f08afadff390bb1822cadba759fe,67160,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67160
+home-assistant,bloomsky,bloomsky,2024-10-24,a5493f79477761a4f446e5ac83b917ed95836844,129073,defunct,cleanup,,,,,rule: 'shutdown'; quality scale No score,#129073
+home-assistant,dweet,dweet,2025-06-27,8a5671af767176288df5351c23c6ab3b130f6ed1,147645,defunct,cleanup,,,,,rule: 'discontinu'; quality scale legacy,#147645
+home-assistant,edp_redy,edp_redy,2019-08-15,a64dccc80b55c1ef9b9ec416558cd428a681e9c4,25971,defunct,cleanup,,,,,rule: 'does not work',#25971
+home-assistant,googlehome,googlehome,2019-08-20,d96edea6e297f6789b70bb1677ec3360627320e2,26035,defunct,cleanup,,,,,rule: 'broken',#26035
+home-assistant,iota,iota,2021-11-09,5418e76c841e1a1ad4e8afa5f3639f084d44d7e3,59380,defunct,cleanup,,,,,hand: 'old IOTA network no longer maintained after Chrysalis',#59380
+home-assistant,logi_circle,logi_circle,2024-08-12,05c4b1a6a9a505e883bba41651bd0f67d3f28690,123727,defunct,cleanup,,,,,hand: 'Logitech stopped accepting API applications'; quality scale No score,#123727
+home-assistant,mychevy,mychevy,2021-11-14,da8bfed793cd7a9c194029ae80df209d469ce664,59629,defunct,cleanup,,,,,hand: 'not working for 6 months after GM auth changes',#59629
+home-assistant,neato,neato,2025-10-29,a6c1ce86d89ce8ad1ac085265c73f9fd63ff162b,154902,defunct,cleanup,,,2025-11-02,4,rule: 'shutdown'; quality scale No score,#154902
+home-assistant,raincloud,raincloud,2026-09-29,8dd5fc39d9d110274ca5ea9e51db347f1d18ee56,183505,defunct,cleanup,,,,,rule: 'discontinu'; quality scale legacy,#183505
+home-assistant,raspihats,raspihats,2022-02-28,487f4dcd909754eed70a0f7be97f845636bc465f,67380,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67380
+home-assistant,rpi_gpio,rpi_gpio,2022-05-13,c8d171c4754efa0c08ae2df8f43f1ac283bc660f,71777,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#71777
+home-assistant,rpi_pfio,rpi_pfio,2022-03-12,2bb5573ddc296eb4e5ab679e5a63e462f827e5db,67282,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67282
+home-assistant,scsgate,scsgate,2026-06-24,88d4d1c8798dd4ac62e1404be372c17ae25b3633,174571,unmaintained,cleanup,,,,,rule: 'library'; quality scale legacy,#174571
+home-assistant,tahoma,tahoma,2019-12-09,df74272ba6311d527fd07198929c80a45d9fed15,29745,superseded,enforcement,,,2019-12-12,3,rule: 'Use the Somfy integration instead',#29745
+home-assistant,tahoma,tahoma,2021-12-23,c3917fc2506a3b35231e28ab4dd523041b0acb20,62607,defunct,cleanup,,,,,rule: 'broken',#62607
+home-assistant,tesla,tesla,2021-09-08,98ecf2888ce143dab56e7654e559de633531bc75,55988,defunct,cleanup,,,,,hand: 'Tesla login security blocks third-party logins',#55988
+home-assistant,usps,usps,2019-09-23,38ad573b962aeca7ffec9c226c6524111ff88d5b,26823,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#26823
+home-assistant,volvooncall,volvooncall,2026-07-26,815afd7612934febd792af579c8d5af86472d532,175677,superseded,enforcement,,,,,rule: 'replaced by'; quality scale legacy,#175677
+home-assistant,zigbee,xbee,2022-07-20,87cfe215674a9eb18910f24bab3cd757d119825f,75502,unmaintained,cleanup,,,,,rule: 'Python 3.10',#75502
+home-assistant,discovery,discovery,2023-07-19,22d0f4ff0af055d95ce90e9ff42953a0347b43fa,96856,superseded,enforcement,,,,,hand: 'legacy discovery logic'; quality scale internal,#96856
+home-assistant,dominos,dominos,2025-11-21,13c9fb6e37d9bec574519783215cd6370ddcdc0b,156879,defunct,cleanup,,,,,rule: 'no longer function'; quality scale legacy,#156879
+home-assistant,dyson,dyson,2021-11-09,d226df25110c5f4ca63c7da07890bc1910fa52b1,59401,unstated,unstated,,,,,"hand: 'reason only in linked issues #46400, #53801'",#59401
+home-assistant,goalfeed,goalfeed,2023-06-06,a6bb70c5d2c7ab324d1e96f10c613fdf3d94153c,94129,defunct,cleanup,,,,,rule: 'discontinu'; quality scale No score,#94129
+home-assistant,google_domains,google_domains,2024-10-02,2fdde24024bd3fb77c513d1fe1f8180682651f53,127278,defunct,cleanup,,,,,hand: 'service moved to Squarespace without dynamic DNS'; quality scale No score,#127278
+home-assistant,history_graph,history_graph,2020-02-20,1c81e8ad68d5fba4cf743c19a1a20195485b1854,32028,superseded,enforcement,,,,,hand: 'old states UI; Lovelace card replaces it',#32028
+home-assistant,insteon_local,insteon_local,2019-04-04,d231d598963a79ad77863abb4ee36681447bd0b2,22710,alias_removed,artifact,,,,,hand: 'placeholder that forwarded users to insteon',#22710
+home-assistant,insteon_plm#2,insteon_plm,2019-04-04,d231d598963a79ad77863abb4ee36681447bd0b2,22710,alias_removed,artifact,,,,,hand: 'placeholder that forwarded users to insteon',#22710
+home-assistant,introduction,introduction,2019-04-09,8582e390f837fa554da02c14b72c197b6ff1496a,22944,superseded,enforcement,,,,,hand: 'frontend shows the card; should not be an integration',#22944
+home-assistant,keyboard,keyboard,2025-10-30,03a1ffc59b466f4d36cf829af16341e04e6ed971,155456,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155456
+home-assistant,lirc,lirc,2025-10-30,cee5f4e27560f1e74a261b1134a88de422ec3145,155457,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155457
+home-assistant,logentries,logentries,2026-06-26,951ec34e7c11083ea1cee84e3321aada732ab2a6,174939,defunct,cleanup,,,,,rule: 'doesn't work'; quality scale legacy,#174939
+home-assistant,map,map,2024-10-16,82e9792b4d44c653cfc38c495e8e6907d08878cd,128529,superseded,enforcement,,,,,hand: 'imported as a map dashboard'; quality scale internal,#128529
+home-assistant,microsoft_face,microsoft_face,2026-06-27,ff45b8114591ec135cfc1c60bb0a37a9b96514f5,174977,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174977
+home-assistant,mycroft,mycroft,2026-06-25,5f6508c424b1face73df082900da231b18fb3e17,174849,unmaintained,cleanup,,,,,rule: 'dependenc'; quality scale legacy,#174849
+home-assistant,nuimo_controller,nuimo_controller,2021-02-01,6e67b943da09a13409e1a61ec34ed7144e1093c3,45600,defunct,cleanup,,,,,rule: 'not working',#45600
+home-assistant,panel_iframe,panel_iframe,2024-10-16,4964470e9c2c168f5004188bf77417764fc4977c,128532,superseded,enforcement,,,,,hand: 'imported as a dashboard'; quality scale internal,#128532
+home-assistant,shiftr,shiftr,2023-10-18,1372126bc0ef8410327ad1e12b47fe126fd34331,102224,defunct,cleanup,,,,,rule: 'no longer support'; quality scale No score,#102224
+home-assistant,snips,snips,2025-10-29,cce6f60b70ce18d5b273637658232f224150cfc8,155461,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155461
+home-assistant,updater,updater,2022-03-31,2c66ac62033b2f2ba33015120dc5f5f6bccc0902,68981,superseded,enforcement,,,,,hand: 'replaced by the analytics integration',#68981
+home-assistant,vultr,vultr,2025-10-03,7060ab8c44f98889946f30d8cde1bb5156978ca1,153560,defunct,cleanup,,,,,hand: 'API v1 offline since September 2023'; quality scale legacy,#153560
+home-assistant,watson_iot,watson_iot,2025-10-03,ce548efd807f76d43916374fcbfa3fdce8f7282e,153567,defunct,cleanup,,,,,rule: 'discontinu'; quality scale legacy,#153567
+home-assistant,weblink,weblink,2020-02-20,5c5f839119deb888f2dd39fb9be3368fd2896f0a,32024,superseded,enforcement,,,,,hand: 'old states UI; Lovelace cards replace it',#32024
+home-assistant,owlet,owlet,2020-01-25,e4832ee4d05d7274b7faf64358894ee1e23ce373,31160,defunct,cleanup,,,,,"hand: 'API deprecated by the vendor, no replacement'",#31160
+home-assistant,tof,tof,2022-02-24,636e4ed90b135a77bd9dd3955aa34be41b6e036f,67167,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67167
+home-assistant,acer_projector,acer_projector,2026-06-24,51bd71d096a63dd3a4dd16bdcdc0a748a8487cf7,174579,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174579
+home-assistant,alarmdotcom,alarmdotcom,2020-03-20,acf41d03db6293b9897b8194f5530793de89952f,33056,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#33056
+home-assistant,asterisk_cdr,asterisk_cdr,2024-08-05,96364f04527ef564f3d44b314f382967273d92d8,123180,unstated,unstated,,,,,hand: 'deprecated in 2024.3; reason not in removal PR'; quality scale No score,#123180
+home-assistant,avion,avion,2026-06-24,5fdab795e8bae78655bd72ed1fcb8681acb8bd20,174649,unmaintained,cleanup,,,,,rule: 'dependenc'; quality scale legacy,#174649
+home-assistant,bh1750,bh1750,2022-02-24,d495bded5c0ae447bfeb1824269b547aa306949e,67161,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67161
+home-assistant,blinksticklight,blinksticklight,2026-06-27,7ae85d8d97b78700d417198093d597275b8100ba,174961,unmaintained,cleanup,,,,,rule: 'dependenc'; quality scale legacy,#174961
+home-assistant,blinkt,blinkt,2022-02-24,dd927adba9c8df15b5b2a4ca322ecea4b8576dde,67165,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67165
+home-assistant,bluetooth_tracker,bluetooth_tracker,2025-11-25,293f8f7c873659b8d99d14d6798cb9d0300b5ecc,157246,rule_noncompliant,enforcement,,,,,hand: 'needs system packages unavailable on supported installation types'; quality scale legacy,#157246
+home-assistant,bme280,bme280,2022-02-24,ae073d132c613d77defe253dde930f6e2d82ab7c,67185,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67185
+home-assistant,bme680,bme680,2022-02-28,0db6a0b248c7edebeebfc4245a2d3fbcad906a33,67273,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67273
+home-assistant,bom,bom,2020-10-17,39ba0fc7ee11051892392312646c14f4052169b1,41941,rule_noncompliant,enforcement,,,,,rule: 'webscrap',#41941
+home-assistant,clementine,clementine,2026-06-27,9d34e83f71af0e8f7466ca18fa316ca1281c9ba3,174970,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174970
+home-assistant,crimereports,crimereports,2021-02-10,b7e11347d5e65e8380234e856e3b95c70844c686,46312,defunct,cleanup,,,,,rule: 'defunct',#46312
+home-assistant,cups,cups,2025-10-30,6e921a0192d50d42dfb096f8ee0a1405fc7a3db1,155448,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155448
+home-assistant,decora,decora,2025-10-29,ebbfd5a6c709c6416df4450fb42d90ef42b9c775,155449,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155449
+home-assistant,deutsche_bahn,deutsche_bahn,2022-12-19,5651f4a3fe6d8b4fe2cae3453fd07fb4a08d9dbf,84236,rule_noncompliant,enforcement,,,,,rule: 'webscrap'; quality scale No score,#84236
+home-assistant,dht,dht,2022-02-26,0abecc85132062fa588a2673f8df91bc53ebef08,67276,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67276
+home-assistant,digitalloggers,digitalloggers,2022-04-13,52282210d863a00d73e54d3d45740f3a1b313b17,69939,rule_noncompliant,enforcement,,,,,rule: 'web scrap',#69939
+home-assistant,dlib_face_detect,dlib_face_detect,2025-10-29,356077541c7594ebde26ae67d9c0305b7b9d8985,155450,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155450
+home-assistant,dlib_face_identify,dlib_face_identify,2025-10-29,356077541c7594ebde26ae67d9c0305b7b9d8985,155450,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155450
+home-assistant,dublin_bus_transport,dublin_bus_transport,2026-09-28,2a61f79790baee00e8a0f6ac149eaaf61e411c94,183481,defunct,cleanup,,,,,rule: 'shut down'; quality scale legacy,#183481
+home-assistant,duke_energy,duke_energy,2020-02-17,4497e98ea2837d5a6fe35fb8530550c2e5d9d49a,31921,rule_noncompliant,enforcement,,,2024-09-11,1668,rule: 'ADR-0004',#31921
+home-assistant,duke_energy,duke_energy,2026-02-27,40b8a2c380751ef9e9d0bed8e4cc6fd1b7af3f49,164282,defunct,cleanup,,,,,hand: 'auth change broke it; core team chose not to fix'; quality scale No score,#164282
+home-assistant,eddystone_temperature,eddystone_temperature,2025-10-29,0b9a22b0897f2edcad0909b0d0464422f1e66077,155452,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155452
+home-assistant,eliqonline,eliqonline,2026-06-23,08569420f640aee39133ef2c4bd67ca9719bd16c,174538,defunct,cleanup,,,,,rule: 'doesn't work'; quality scale legacy,#174538
+home-assistant,envirophat,envirophat,2022-02-26,9920b3eef5b08c728f35b86f4e3317a8ff85a636,67277,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67277
+home-assistant,eq3btsmart,eq3btsmart,2023-11-28,28a3d36bc1a2100503462ce18618a5524070b946,94698,defunct,cleanup,,,2024-03-28,121,rule: 'dead'; quality scale No score,#94698
+home-assistant,etherscan,etherscan,2026-09-29,d001411119b81022462fa706a67a9ecc3fdf00ac,183509,defunct,cleanup,,,,,hand: 'Etherscan shut API v1; a fix was blocked by ADR-0007 (config flow first)'; quality scale legacy,#183509
+home-assistant,fedex,fedex,2019-09-23,ad9daa922b7826bb40cce144c0d4a348378c7a95,26822,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#26822
+home-assistant,flunearyou,flunearyou,2022-09-21,e265848b63af4fe1ad77c46a7193cb49eb0bfbee,78700,defunct,cleanup,,,,,hand: 'no longer functioning',#78700
+home-assistant,fritzbox_netmonitor,fritzbox_netmonitor,2021-07-03,69b9a9c4ee9096274c72066dc55e3204b445866b,52264,restructure,artifact,,,,,rule: 'Merge fritzbox_netmonitor integration into',#52264
+home-assistant,fritzdect,fritzdect,2020-01-31,d225fc08fe8c57f2128aebec8b582302bace73df,31359,superseded,enforcement,,,,,hand: 'duplicate of fritzbox',#31359
+home-assistant,gearbest,gearbest,2020-06-01,e5d81aeb2a82723444985b7954db6f77f5754dc5,36347,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#36347
+home-assistant,geizhals,geizhals,2021-04-02,e76503ddc39ab239de6776cf89499df148038cd5,48594,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#48594
+home-assistant,gitter,gitter,2026-06-30,4eb965140fd78518151f02e9505fac5577bed63e,175044,defunct,cleanup,,,,,rule: 'no longer work'; quality scale legacy,#175044
+home-assistant,gpmdp,gpmdp,2022-07-20,4395b967f2b06de7fc62a1be2853fd2465c59886,75508,unmaintained,cleanup,,,,,rule: 'analytics',#75508
+home-assistant,greenwave,greenwave,2026-06-26,f315273404fe656a731d8cee689e82854fd6d17b,174929,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174929
+home-assistant,gstreamer,gstreamer,2025-10-29,342c7f651021fc5f3770ef0b3f5706b0178804af,155455,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155455
+home-assistant,gtt,gtt,2019-10-28,30f4ee121a0d07e74452fa1ffff413574cd23bd1,28286,rule_noncompliant,enforcement,,,,,rule: 'web scrap',#28286
+home-assistant,hook,hook,2020-01-22,b7678f526c0af9cacdb8315ccd1cf57c5c3e7ae8,31046,defunct,cleanup,,,,,rule: 'shutdown',#31046
+home-assistant,htu21d,htu21d,2022-02-27,e4903f9a138f0f3e932dd4b9a1e4b44bbb45d95c,67279,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67279
+home-assistant,huawei_router,huawei_router,2021-10-26,4db743d01f30fef66d655d7e898fb3c201cfad3d,57136,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#57136
+home-assistant,ialarm,ialarm,2020-11-09,3380b69d5482e3055aa147ad59da8348240b5a06,43010,rule_noncompliant,enforcement,,,2021-04-11,153,rule: 'ADR-0004',#43010
+home-assistant,iliad_italy,iliad_italy,2019-03-19,88669c65438f6ee1639d507cd278985f04762b2c,22175,rule_noncompliant,enforcement,,,,,rule: 'web scrap',#22175
+home-assistant,lifx_legacy,lifx_legacy,2021-05-04,34eb1627e0be5325cf13b92428781fa7f3c85da5,50069,superseded,enforcement,,,,,rule: 'use the LIFX integration instead',#50069
+home-assistant,linksys_ap,linksys_ap,2019-09-23,911d2893339c59fc817912a3fc171e8d219f0bfc,26847,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#26847
+home-assistant,linky,linky,2020-08-06,21f4d694bbef7e18ff98b030974882f6982464dc,38565,defunct,cleanup,,,,,rule: 'discontinu',#38565
+home-assistant,liveboxplaytv,liveboxplaytv,2020-02-06,1cfd69d4848927fa5590c005af7da12d6cea9656,31525,rule_noncompliant,enforcement,,,,,rule: 'ADR0004',#31525
+home-assistant,lockitron,lockitron,2020-06-22,6660cf701d1dccb36fa8cd9bf86636eb70485e09,37012,defunct,cleanup,,,,,rule: 'shutdown',#37012
+home-assistant,loopenergy,loopenergy,2021-12-07,00a82bf945e143ef30806028f8a7dbaa87afd144,61175,defunct,cleanup,,,,,rule: 'shut down',#61175
+home-assistant,lyft,lyft,2021-10-14,b28062789f1e0b763e44755a5c9be1f4aa7b6924,57638,defunct,cleanup,,,,,hand: 'impossible to obtain the needed API keys',#57638
+home-assistant,magicseaweed,magicseaweed,2023-03-25,53726cb4a194f61d8a9284ce7b64ff6b6743e6c6,90277,defunct,cleanup,,,,,hand: 'not functioning'; quality scale No score,#90277
+home-assistant,miflora,miflora,2023-07-18,4fefbf0408de1d0c2a3de49dcd3a0395cbc932ee,96868,superseded,enforcement,,,,,rule: 'replaced by'; quality scale No score,#96868
+home-assistant,mitemp_bt,mitemp_bt,2023-07-18,727a72fbaa54a6d3a65f24616acdb65a26d6d874,96869,superseded,enforcement,,,,,rule: 'replaced by'; quality scale No score,#96869
+home-assistant,mopar,mopar,2020-03-21,e87fab6b5f9811beadf6ae101c2cb17933f4a235,33066,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#33066
+home-assistant,mpchc,mpchc,2022-02-25,cd186413852393bfee020061049dd7c984dea6cd,67189,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#67189
+home-assistant,nello,nello,2021-10-22,b0b49c611e84cab8e5f109249bda6121b0a19ff6,57926,defunct,cleanup,,,,,rule: 'bankrupt',#57926
+home-assistant,netatmo_public,netatmo_public,2019-05-08,f0f6787bf9eead3a17fc8cec76d809c1dfb7eff3,23531,restructure,artifact,,,,,rule: 'Merge netatmo_public sensor into',#23531
+home-assistant,opencv,opencv,2024-03-15,e0b1531afa34f322c89973ed28e4375ce094f7dd,113455,defunct,cleanup,,,,,rule: 'broken'; quality scale No score,#113455
+home-assistant,pandora,pandora,2025-10-29,d57dc5d0cd463764ad134876784f4ff5aac4cebb,155458,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155458
+home-assistant,piglow,piglow,2022-02-25,5c4b149f50c8a9ff9b35605ed64a4878ed64f920,67227,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67227
+home-assistant,postnl,postnl,2020-01-17,196bf2f3a0d6a587ae0cea585ea708dcc8b14b92,30902,defunct,cleanup,,,,,rule: 'no longer work',#30902
+home-assistant,prezzibenzina,prezzibenzina,2020-08-11,9bc68b9a73b9d8a04d8103238c959457c415cfff,38736,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#38736
+home-assistant,rpi_camera,rpi_camera,2025-11-25,149c1e6772ecf86f371e3b7412946974c64aeb3a,157245,rule_noncompliant,enforcement,,,,,hand: 'needs system packages unavailable on supported installation types'; quality scale legacy,#157245
+home-assistant,rpi_gpio_pwm,rpi_gpio_pwm,2022-02-25,e7e8ee5ff3aee0f2ddac0a45fcbb16f7fe6a4e92,67187,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67187
+home-assistant,rpi_rf,rpi_rf,2022-02-26,fbfdabe4fc7df878517e004f4dea763fcbab6625,67283,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67283
+home-assistant,ruter,ruter,2019-08-18,ef8bc78c537c7a4084c2bb92686fa4876a2b3c6e,26041,defunct,cleanup,,,,,rule: 'shut down',#26041
+home-assistant,sensehat,sensehat,2022-02-26,0b20b107e198de87026fe973847f06c15847491a,67272,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67272
+home-assistant,sht31,sht31,2022-02-25,29350ee2e2a6be91238e41074715598377f2ba53,67176,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67176
+home-assistant,sochain,sochain,2022-07-20,518001f00b92d24a699e9039e5c066f7c9795fb1,75505,unmaintained,cleanup,,,,,rule: 'incompatib',#75505
+home-assistant,socialblade,socialblade,2021-04-04,b34cc7ef2caf519f6767ee13b7722d52f682d96f,48677,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#48677
+home-assistant,spotcrime,spotcrime,2021-05-09,717f4e69d5842c3f61bb3a2e97154f472a4d8b5d,50361,defunct,cleanup,,,,,rule: 'defunct',#50361
+home-assistant,synology,synology,2021-02-13,52c5bc0a9977c6a2b9b2b33b3461aaf8af464c51,46482,superseded,enforcement,,,,,hand: 'synology_dsm replaces it',#46482
+home-assistant,sytadin,sytadin,2019-09-23,5c7f869f9b22e7afdbae70363972e87d427a5b1b,26819,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#26819
+home-assistant,tensorflow,tensorflow,2025-10-29,5c96b114796e45f518b99a9130a1b6638b653f11,155462,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale legacy,#155462
+home-assistant,thermoworks_smoke,thermoworks_smoke,2026-06-26,f356a1cd0d131ec13ce1c6a36c433c7dfcadff88,174845,unmaintained,cleanup,,,,,rule: 'dependenc'; quality scale legacy,#174845
+home-assistant,tikteck,tikteck,2026-06-22,6dd60a37231daa8911866f6ef46c2ae535b6a5bb,174423,unmaintained,cleanup,,,,,rule: 'library'; quality scale legacy,#174423
+home-assistant,trackr,trackr,2021-09-08,efafe827994857500eddb2c1dd471c7ba8b0383f,55917,defunct,cleanup,,,,,rule: 'dead',#55917
+home-assistant,travisci,travisci,2026-09-28,2688f55d1ac3e5a7e53f5d6a60435a930b7cb3df,183474,defunct,cleanup,,,,,rule: 'shut down'; quality scale legacy,#183474
+home-assistant,ubee,ubee,2020-12-01,24ba5bcbafafbba07ec1f5f41107f9fb7c1c2a04,43809,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#43809
+home-assistant,uber,uber,2019-06-11,ae5f284d10f7664f6c4bc61c533bf363212697ef,24468,defunct,cleanup,,,,,"hand: 'Uber API going away June 13, 2019'",#24468
+home-assistant,ue_smart_radio,ue_smart_radio,2024-07-29,86bfc7ada86f8501fee0650bfcc133199f913883,122578,defunct,cleanup,,,,,rule: 'shut down'; quality scale No score,#122578
+home-assistant,ups,ups,2019-09-23,2f277c4ea7b50ab9624d182bb729cdc2771d0706,26824,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#26824
+home-assistant,uscis,uscis,2022-09-14,6678f660a8a1bb11ab11d857b6afc23289569a82,78432,unstated,unstated,,,,,hand: 'deprecated earlier; reason not in removal PR',#78432
+home-assistant,vlc,vlc,2026-07-30,74e459f475862fb3da30ad76cf2950f350253c2c,177619,rule_noncompliant,enforcement,,,,,hand: 'relies on the deprecated Core installation method'; quality scale legacy,#177619
+home-assistant,xbox_live,xbox_live,2023-03-31,8256d9b47224044e0ae67e42872b030e15b00b67,90592,superseded,enforcement,,,,,rule: 'use the Xbox integration instead'; quality scale No score,#90592
+home-assistant,xfinity,xfinity,2021-02-13,6f261a09b04687f7d52a54a3a9a2c7ddc7595317,46484,unstated,unstated,,,,,hand: 'deprecated earlier; reason not in removal PR',#46484
+home-assistant,zestimate,zestimate,2026-09-28,ebdd00d4f2e9b0cfbe024e2dc78b5132c0172a6d,183507,defunct,cleanup,,,,,rule: 'retired'; quality scale legacy,#183507
+home-assistant,api_streams,api_streams,2019-04-03,cfe4cf30ad3ce6359420aae77ad5e27cdf45baed,22699,restructure,artifact,,,,,rule: 'split',#22699
+home-assistant,automatic,automatic,2020-05-14,c9b702c4c2471773be4bcb6faca1a184bdadaacb,35029,defunct,cleanup,,,,,rule: 'shut down',#35029
+home-assistant,coinmarketcap,coinmarketcap,2021-02-16,a6912277eb014571fee3318ec96e8c4a7add831f,46615,defunct,cleanup,,,,,rule: 'defunct',#46615
+home-assistant,darksky,darksky,2023-04-03,724eb7f2bd266572576ac4d27bbacc5068a85f14,90322,defunct,cleanup,,,,,rule: 'API has been shut'; quality scale No score,#90322
+home-assistant,dte_energy_bridge,dte_energy_bridge,2024-12-05,3e98df707daee99c3b272a44c89ea4752b720dcc,132276,defunct,cleanup,,,,,hand: 'no supported devices; fails on internet access'; quality scale legacy,#132276
+home-assistant,ee_brightbox,ee_brightbox,2022-01-10,52959cf48c8c51b4e8beae5b25edaa1b999e1259,63839,unstated,unstated,,,,,hand: 'follow-up to #51069/#52304',#63839
+home-assistant,facebox,facebox,2024-01-14,bca629ed31f00df17c2d601962ca9a5a110be1bd,107005,defunct,cleanup,,,,,hand: 'users can no longer get API keys; 1 installation'; quality scale No score,#107005
+home-assistant,hydroquebec,hydroquebec,2019-10-10,2e9e8a16bd001358c2f865c998fdad3a68f2edfa,27407,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004',#27407
+home-assistant,imap_email_content,imap_email_content,2023-09-05,c64d173fcb853511f4ddeec0da760f9aec8214d8,99484,reverted,artifact,,,2023-09-06,1,hand: 'removed and restored the next day; final removal 2023-10-02'; quality scale No score,#99484
+home-assistant,imap_email_content,imap_email_content,2023-10-02,78f827697e7578fef1d313cb437760eba1157a43,101233,superseded,enforcement,,,,,hand: 'users migrated to imap'; quality scale No score,#101233
+home-assistant,mhz19,mhz19,2022-02-24,5eec425e2c54309ad4d385361769dace324aa8ed,67186,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67186
+home-assistant,microsoft_face_detect,microsoft_face_detect,2026-06-27,ff45b8114591ec135cfc1c60bb0a37a9b96514f5,174977,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174977
+home-assistant,microsoft_face_identify,microsoft_face_identify,2026-06-27,ff45b8114591ec135cfc1c60bb0a37a9b96514f5,174977,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174977
+home-assistant,openalpr_local,openalpr_local,2023-01-17,566c0f63bdab2eddd36c9d72ff48ec3bf9f759e5,85544,defunct,cleanup,,,,,rule: 'doesn't work'; quality scale No score,#85544
+home-assistant,sigfox,sigfox,2026-09-28,a35d7c990106b47c08c1c5c0d917ebcd4616521f,183477,defunct,cleanup,,,,,rule: 'retired'; quality scale legacy,#183477
+home-assistant,simulated,simulated,2024-12-06,f02989e631f747694a001a67989290406dfc8c51,132111,unstated,unstated,,,,,hand: 'deprecated earlier; reason not in removal PR'; quality scale internal,#132111
+home-assistant,srp_energy,srp_energy,2019-09-23,9fd9ccc2a322dfd973e16165a61e972dccdaffc8,26826,rule_noncompliant,enforcement,,,2020-11-20,424,rule: 'ADR-0004',#26826
+home-assistant,teksavvy,teksavvy,2020-09-30,fc0344399b0ad75b1f3abc86d6e3727c0390b341,40762,defunct,cleanup,,,,,rule: 'no longer available',#40762
+home-assistant,wunderground,wunderground,2021-07-14,2c3f3d7bdac266171ed310d1e0a593bddba91705,52999,defunct,cleanup,,,,,rule: 'defunct',#52999
+home-assistant,yr,yr,2020-08-25,7bc273b182b8ff94172fe653206a0c7190ed85a6,39247,firm_request,firm,,,,,hand: 'removed after a request from yr.no (rule matched 'not allowed')',#39247
+home-assistant,yweather,yweather,2020-04-21,220baed33aab1e6501a07bb004405b4398d22e41,34501,defunct,cleanup,,,,,rule: 'discontinu',#34501
+home-assistant,tfiac,tfiac,2026-03-06,fb357390ce01c6cbd7280f61430043e04dc4f85b,164966,unmaintained,cleanup,,,,,rule: 'dependenc'; quality scale legacy,#164966
+home-assistant,apns,apns,2022-02-24,85b87ffb8b322047639db4bb2c6abe356c0ad1a9,67158,unstated,unstated,,,,,hand: 'deprecated earlier; reason not in removal PR',#67158
+home-assistant,aws_lambda,aws_lambda,2019-04-03,6aac49de7ef3fad33aa6c7878b2ea7c51b241fda,22698,restructure,artifact,,,,,rule: 'consolidat',#22698
+home-assistant,aws_sns,aws_sns,2019-04-03,6aac49de7ef3fad33aa6c7878b2ea7c51b241fda,22698,restructure,artifact,,,,,rule: 'consolidat',#22698
+home-assistant,aws_sqs,aws_sqs,2019-04-03,6aac49de7ef3fad33aa6c7878b2ea7c51b241fda,22698,restructure,artifact,,,,,rule: 'consolidat',#22698
+home-assistant,ciscospark,ciscospark,2020-01-13,658d33805828d0de0a02f3f2962c15526291c248,30738,unmaintained,cleanup,,,,,rule: 'unmaintained',#30738
+home-assistant,gntp,gntp,2022-02-04,313387fda53bec73c380dec992ca8e4f9407bc1a,65741,defunct,cleanup,,,,,rule: 'retired',#65741
+home-assistant,hipchat,hipchat,2019-10-10,1719bc6fd3e6ba780b584812c443e037584096ef,27399,defunct,cleanup,,,,,rule: 'discontinu',#27399
+home-assistant,pushetta,pushetta,2020-04-21,60f79c848ae400e92e295bacc0070c63bdc7a718,34497,defunct,cleanup,,,,,hand: 'service offline since September 2019',#34497
+home-assistant,stride,stride,2019-10-19,febc48c84b3f36e9080e2565b8c7f9595d130137,27934,defunct,cleanup,,,,,rule: 'discontinu',#27934
+home-assistant,yessssms,yessssms,2020-11-15,a6f47ac380cb42466f54f2c4ef0e90adb850d99a,43200,unstated,unstated,,,,,hand: 'no reason in PR text',#43200
+home-assistant,ampio,ampio,2026-06-24,2bd81c7351eeba6c095cc1665cb2681bd1a89ccb,173080,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#173080
+home-assistant,n26,n26,2021-05-09,52b1a416d97aea84505ecd8e04311e6a17f297db,50292,defunct,cleanup,,,,,rule: 'broken',#50292
+home-assistant,epsonworkforce,epsonworkforce,2024-04-09,80450adb1ab9f2747823f1b1d45820f058ab557e,115201,rule_noncompliant,enforcement,,,,,rule: 'ADR-0004'; quality scale No score,#115201
+home-assistant,orangepi_gpio,orangepi_gpio,2022-02-24,ba6493d66f32cb5c423851154cfc625c054d2f3f,67177,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67177
+home-assistant,essent,essent,2021-10-04,dc6f6b7f680123f05a7c7eb355579ac09f7bb78c,56991,defunct,cleanup,,,2025-11-25,1513,rule: 'no longer function',#56991
+home-assistant,ptvsd,ptvsd,2021-01-01,508d33a220d46588f31a5421a630ba229edd27e5,44748,unmaintained,cleanup,,,,,rule: 'library',#44748
+home-assistant,ambiclimate,ambiclimate,2024-05-06,b3008b074e5c6653102637a1c513b9f5046b7995,116410,defunct,cleanup,,,,,"hand: 'Ambiclimate services terminated March 31, 2024'; quality scale No score",#116410
+home-assistant,smarthab,smarthab,2022-03-20,a136cf7086334fc53e47ebce42f8a8e4b5ca8a50,67874,defunct,cleanup,,,,,rule: 'shut down',#67874
+home-assistant,watson_tts,watson_tts,2026-06-27,0e6279e273baf9a9f648d1e49636c0c90c094912,174967,unmaintained,cleanup,,,,,rule: 'dependenc'; quality scale legacy,#174967
+home-assistant,mcp23017,mcp23017,2022-02-27,1c0365a72b5a0a15f2dc6a3c0fad2a7fb4e42bc3,67281,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67281
+home-assistant,solaredge_local,solaredge_local,2026-09-28,3b2a141d6bf736f83278e4f8b881e313edbb343d,183446,defunct,cleanup,,,,,rule: 'no longer work'; quality scale legacy,#183446
+home-assistant,somfy,somfy,2022-06-15,658ce9d4f23311ff415406c6cc3ef014ce3b635d,73527,defunct,cleanup,,,,,rule: 'shutdown',#73527
+home-assistant,wwlln,wwlln,2020-05-25,05cbb3f0e4343a3d70bd713c49cb39ffff5d52b3,35926,defunct,cleanup,,,,,rule: 'no longer available',#35926
+home-assistant,fortigate,fortigate,2020-06-24,2af961513d636b53ac2aeadf63779bef209ecf2a,34586,superseded,enforcement,,,,,rule: 'in favor of',#34586
+home-assistant,beewi_smartclim,beewi_smartclim,2026-06-24,2193665909989cfd9f6915d4714b73fcc7739661,174651,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174651
+home-assistant,yandex_transport,yandex_transport,2019-09-20,9e44d1af1991dd3822b4664c94c1fe7e5410fd7e,26762,reverted,artifact,,,2019-09-20,0,rule: 'Revert',#26762
+home-assistant,oru,oru,2026-09-28,e71ec7228aed2c6180e3e56fe6d7b0f86a8d698f,183483,defunct,cleanup,,,,,rule: 'no longer work'; quality scale legacy,#183483
+home-assistant,unifiled,unifiled,2026-06-23,c5bfad9bfefd35179f57d474ecfd85908d0c71d2,168232,defunct,cleanup,,,,,rule: 'discontinu'; quality scale No score,#168232
+home-assistant,almond,almond,2023-01-25,5f1edbccd1ad851e12bdb3481a309da98aad8e44,86616,defunct,cleanup,,,,,rule: 'shut down'; quality scale No score,#86616
+home-assistant,pcal9535a,pcal9535a,2022-03-12,0070e27c041c04029ea0dc5bc393ad366e505688,67274,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67274
+home-assistant,aten_pe,aten_pe,2026-06-26,57a441aa4af7326c88b08449ff94bc7543adf497,174940,defunct,cleanup,,,,,rule: 'broken'; quality scale legacy,#174940
+home-assistant,stookalert,stookalert,2024-12-09,eddb416f6d7961a4ad677ff2f5800fb9f61de0b9,132569,defunct,cleanup,,,,,hand: 'upstream data source no longer updated'; quality scale No score,#132569
+home-assistant,garmin_connect,garmin_connect,2021-07-27,348805364843529507bd8ac08d227c704fb5d57f,52808,rule_noncompliant,enforcement,,,,,rule: 'web scrap',#52808
+home-assistant,sms,sms,2025-10-29,6088f5eef5f485f141c52bf4a1c92fe89aa25167,155460,rule_noncompliant,enforcement,,,,,hand: 'cannot be used on supported installation types'; quality scale No score,#155460
+home-assistant,salt,salt,2020-11-20,22f63be30e28bc66ac2e9b3982c59c46e983f6dc,43452,rule_noncompliant,enforcement,,,,,rule: 'webscrap',#43452
+home-assistant,avri,avri,2020-12-27,1f27fb464420f84eae5a6b36022a9397edb827cb,44478,defunct,cleanup,,,,,rule: 'broken',#44478
+home-assistant,coronavirus,coronavirus,2023-04-06,8025fbf3980132876a2de16b9cc50d0d7f5e12a5,90934,defunct,cleanup,,,,,rule: 'no longer provid'; quality scale No score,#90934
+home-assistant,griddy,griddy,2021-03-01,2de01ddaeb67aab200c17df8d1befd62e6f06cd5,47218,defunct,cleanup,,,,,rule: 'shut down',#47218
+home-assistant,bmp280,bmp280,2022-02-27,e77de3aeeace3a768382cec14291f6b1f5b6f830,67280,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67280
+home-assistant,pi4ioe5v9xxxx,pi4ioe5v9xxxx,2022-02-25,5edb4cbdc6bdebc15efb1e5547fbc9c69c85fb25,67188,rule_noncompliant,enforcement,,,,,rule: 'ADR-0019',#67188
+home-assistant,zwave_mqtt,ozw,2022-03-14,57c33a5cf0cd52d55db30cbddc8ddc59523ff94e,68054,superseded,enforcement,,,,,hand: 'OpenZWave replaced by Z-Wave JS',#68054
+home-assistant,flick_electric,flick_electric,2025-10-30,99eb48c27f315ff9c2e1b72668d6cbcd9560ca9e,155469,defunct,cleanup,,,,,hand: 'customers moved to Meridian; API non-functional'; quality scale No score,#155469
+home-assistant,circuit,circuit,2024-06-19,e6967298ecc8f52ac8d66f16ea430858ce141d90,119921,unmaintained,cleanup,,,,,rule: 'not maintained'; quality scale No score,#119921
+home-assistant,climacell,climacell,2022-09-23,95e3572277a29b7a3d6276852a237405a8389175,78901,firm_rebrand,firm,,,,,hand: 'ClimaCell became Tomorrow.io; users move to tomorrowio',#78901
+home-assistant,ambee,ambee,2022-09-14,393f1487a5377c05b95bf6866566cd3111a32c0f,78427,unstated,unstated,,,,,hand: 'deprecated earlier; reason not in removal PR',#78427
+home-assistant,automate,automate,2021-07-29,007ecc51e5b677ca8ed689b8e9073b9da722ccbe,53704,reverted,artifact,,,,,rule: 'Revert',#53704
+home-assistant,open_meteo,open_meteo,2021-12-06,97d292133f2234b7a318eb1b77c0f7bc1657c49c,61130,reverted,artifact,,,2021-12-16,10,rule: 'Revert',#61130
+home-assistant,rtsp_to_webrtc,rtsp_to_webrtc,2025-05-08,9e94e94075cf9f38e2fab342f14f757bbb8f0118,144328,superseded,enforcement,,,,,hand: 'go2rtc replaces it'; quality scale No score,#144328
+home-assistant,senseme,senseme,2023-06-27,878d41a472b4bce7ddf1d567d1f1add2ac21aa18,94363,defunct,cleanup,,,,,rule: 'no longer work'; quality scale No score,#94363
+home-assistant,update,update,2022-03-07,6b3b21bcfde89865b4b40748cec7c3aa5d12c8e4,67641,reverted,artifact,,,2022-03-21,14,rule: 'Revert',#67641
+home-assistant,vulcan,vulcan,2025-09-02,180f898bfa8b4bc3a1a5a97f64866c64fe1f551e,151504,defunct,cleanup,,,,,rule: 'doesn't work'; quality scale No score,#151504
+home-assistant,ialarm_xr,ialarm_xr,2022-06-06,0c21bf7c25ffe758c25b54bf495cc2e3048bc926,73083,firm_request,firm,,,,,hand: 'removed under explicit Antifurto365 request',#73083
+home-assistant,ultraloq,ultraloq,2023-07-17,56bc708b28d93ddc354593d5c02af3655febde6b,96355,alias_removed,artifact,,,2023-08-30,44,hand: 'virtual integration removed'; quality scale No score,#96355
+home-assistant,yale_home,yale_home,2025-11-02,f54076da29d1d1cb574c08306c376fdf7da0bd21,155686,restructure,artifact,,,,,rule: 'Split',#155686
+home-assistant,enmax,enmax,2025-11-03,2dbc7ff4b7e06d7a5cb67b1e547ed423e2359de5,155475,alias_removed,artifact,,,,,hand: 'virtual integration of opower'; quality scale No score,#155475
+home-assistant,portlandgeneral,portlandgeneral,2026-08-23,3683ac902facfbb4fa577a362f643d165d33af8f,179929,alias_removed,artifact,,,,,hand: 'virtual integration of opower'; quality scale No score,#179929
+home-assistant,komfovent,komfovent,2023-11-30,4bc1e5075a9f5a00d5d1723d69e3d0b623b239a8,104819,reverted,artifact,,,,,rule: 'Revert'; quality scale No score,#104819
+home-assistant,linear_garage_door,linear_garage_door,2025-08-08,8e12d2028d7b731f5510b46ec5f8969585a532cc,150109,superseded,enforcement,,,,,rule: 'in favor of'; quality scale No score,#150109
+home-assistant,viam,viam,2024-05-15,e6296ae502483e4d04662db699bcbf3d5511ca43,117477,reverted,artifact,,,,,rule: 'Revert'; quality scale No score,#117477
+home-assistant,mini_connected,mini_connected,2026-03-08,802aa991a9676e1fa22078d3d4fcb575a164dfdc,165075,defunct,cleanup,,,,,rule: 'broken'; quality scale No score,#165075
+home-assistant,mercury_nz,mercury_nz,2025-08-10,dfa060a7e1d723513ce558f737081638888dc635,150316,alias_removed,artifact,,,,,hand: 'virtual integration of opower'; quality scale No score,#150316
+home-assistant,lgthinq,lg_thinq,2024-09-18,ac93570476af1ce442aeab7ac947b06bb1c1e072,125900,restructure,artifact,,,,,hand: 'development continues as lg_thinq'; quality scale No score,#125900
+home-assistant,aps,aps,2025-08-26,60e91555f894f976452e4a46557650c83a45d636,150944,alias_removed,artifact,,,,,hand: 'virtual integration of opower'; quality scale No score,#150944
+home-assistant,google_gemini,google_gemini,2025-09-11,46463ea4f80a800351c68c5293794647cd4990b9,151653,restructure,artifact,,,,,hand: 'virtual integration removed in the rename to Google Gemini'; quality scale No score,#151653
+home-assistant,national_grid_us,national_grid_us,2026-05-21,298f4f8ed06e4f2180f41c3642ea3afc28400f47,171204,alias_removed,artifact,,,,,hand: 'virtual integration removed'; quality scale No score,#171204
+home-assistant,dropbox,dropbox,2026-03-31,3ba985f771e43bdade405de2dabc8a774a260b9f,166986,reverted,artifact,,,2026-04-01,1,hand: 'pulled before release'; quality scale bronze,#166986
+home-assistant,modbus_connection,modbus_connection,2026-07-16,a55511f3fb008e6669326a14f16ad7555e85b5ce,176618,unmaintained,cleanup,,,,,rule: 'libraries'; quality scale bronze,#176618
+home-assistant,de_dietrich,de_dietrich,2026-09-29,6a1179c78a76e35a0e4c43b363b8f953a57db795,183545,restructure,artifact,,,,,hand: 'never released; merged with Remeha modbus'; quality scale bronze,#183545
+home-assistant,bambu_lab,bambu_lab,2026-11-25,09c355843895ab726e6ae68edd246a7acbd15217,194580,reverted,artifact,,,2026-11-25,0,rule: 'Revert'; quality scale bronze,#194580

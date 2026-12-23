@@ -1,0 +1,9 @@
+group,removed_for,removals,returned,share
+prebid.js,rule,281,153,0.5445
+prebid.js,other,49,6,0.1224
+other 16,rule,745,18,0.0242
+other 16,other,880,17,0.0193
+other software,rule,104,12,0.1154
+other software,other,585,13,0.0222
+firmware,rule,641,6,0.0094
+firmware,other,295,4,0.0136

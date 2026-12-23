@@ -1,0 +1,19 @@
+ecosystem,removals,modules_removed,modules_returned
+prebid.js,330,275,135
+pbs-go,20,20,3
+otel,50,49,2
+telegraf,12,12,0
+home-assistant,212,210,8
+activemerchant,12,12,1
+superset,2,2,0
+authjs,3,3,1
+segment,3,3,0
+rudderstack,13,13,0
+n8n,18,18,0
+airbyte,35,34,1
+llamaindex,77,77,1
+langchain,24,24,0
+coreboot,270,267,4
+u-boot,666,665,6
+camel,208,207,7
+other 16,1625,1616,34

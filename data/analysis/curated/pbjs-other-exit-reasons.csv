@@ -1,0 +1,37 @@
+adapter_id,exit_date,commit,pr,reason,reason_detail,evidence
+amazon,2015-09-11,cae3ede507,,unstated,"commit subject ""Remove amazon"" by a Prebid maintainer; no reason given",https://github.com/prebid/Prebid.js/commit/cae3ede507
+aol,2015-11-16,832436f0c8,,unstated,"commit subject ""Remove AOL temporally""; no reason given",https://github.com/prebid/Prebid.js/commit/832436f0c8
+casale,2015-12-07,de929406fa,128,unstated,"commit subject ""Remove casale.js per #128""; issue not read",https://github.com/prebid/Prebid.js/commit/de929406fa
+criteo,2016-02-08,4ad4257f8e,184,unstated,"PR #184 ""remove criteo adapter"" by an AppNexus-domain maintainer; no reason given",https://github.com/prebid/Prebid.js/pull/184
+rubiconlegacy,2016-03-11,fd34dcc4ec,243,merged_same_firm,"""Fix #243 - remove rubicon legacy adapter""; the rubicon adapter continues",https://github.com/prebid/Prebid.js/commit/fd34dcc4ec
+sekindo,2016-11-01,b4c9b6eb9d,,unstated,"commit subject ""Drop Sekindo adapter."" by a Prebid maintainer; no reason given",https://github.com/prebid/Prebid.js/commit/b4c9b6eb9d
+rubiconlite,2016-11-16,33babe6b1a,783,absorbed_as_alias,"Rubicon author: ""RubiconLite is now just Rubicon and rubicon aliases rubiconLite""",https://github.com/prebid/Prebid.js/pull/783
+trafficroots,2018-09-25,57e1b5e018,3124,reverted,Revert of the adapter's own submission (#2993),https://github.com/prebid/Prebid.js/pull/3124
+cox,2018-11-06,6456231ec7,3260,firm_request,"PR #3260 ""COX COMET Bid adapter removed""; author account not tied to the firm by domain",https://github.com/prebid/Prebid.js/pull/3260
+divreach,2019-01-02,be77fa5034,3386,absorbed_as_alias,"Sparklit (AdButler) author: ""Change DivReach adapter to be alias of AdButler""",https://github.com/prebid/Prebid.js/pull/3386
+adikteev,2019-03-24,033e76b6f4,3391,firm_rebrand,"adikteevBidAdapter.js deleted and emoteevBidAdapter.js added in one PR, .md renamed",https://github.com/prebid/Prebid.js/pull/3391
+openxoutstream,2019-12-17,1a5c9c15c5,4485,unstated,"deleted inside a Yieldmo PR titled ""Yieldmo prebid3.0 compliance ... remove openxoutstream bidder""; no reason given",https://github.com/prebid/Prebid.js/pull/4485
+byplay,2020-01-31,f80f3ab5f8,,reverted,"""Revert ByPlay adapter (#4646) due to lint failure""",https://github.com/prebid/Prebid.js/commit/f80f3ab5f8
+luponmedia,2020-04-20,198f63ea13,5145,reverted,"Revert of ""New LuponMedia Bid Adapter (#5120)""",https://github.com/prebid/Prebid.js/pull/5145
+amx,2020-07-04,1c8a275b81,5455,reverted,"Revert of ""add AMX adapter (#5383)""",https://github.com/prebid/Prebid.js/pull/5455
+valueimpression,2020-07-08,42b31d851a,5405,merged_same_firm,"""Merge Valueimpression Bid Adapter to Quantumdex Bid Adapter""; code continues as an alias",https://github.com/prebid/Prebid.js/pull/5405
+audiencenetwork,2020-07-23,61ba0867c4,5534,unstated,"Prebid 4.0 squash: ""remove these adapters from 4.0 (#5369)""; no reason given",https://github.com/prebid/Prebid.js/pull/5369
+quantum,2020-07-23,61ba0867c4,5534,unstated,"Prebid 4.0 squash: ""remove these adapters from 4.0 (#5369)""; no reason given",https://github.com/prebid/Prebid.js/pull/5369
+xhb,2021-05-20,889ff70bdd,,unstated,"commit ""Delete xhbBidAdapter.js"" by a Prebid maintainer; no reason given",https://github.com/prebid/Prebid.js/commit/889ff70bdd
+adrino,2022-03-08,3c7b3cdab7,8155,reverted,"Revert of ""Adrino Bid Adapter: add new native bid adapter (#8014)""",https://github.com/prebid/Prebid.js/pull/8155
+districtmdmx,2022-06-08,6f4fb5b78a,8530,merged_same_firm,"Prebid 7 notes: ""DistrictM DMX Bid Adapter: replaced by Sharethrough"" (Sharethrough acquired District M)",https://github.com/prebid/prebid.github.io/blob/master/dev-docs/pb7-notes.md
+onevideo,2022-06-08,6f4fb5b78a,8530,merged_same_firm,"Prebid 7 notes: ""OneVideo Bid Adapter: replaced by YahooSSP""",https://github.com/prebid/prebid.github.io/blob/master/dev-docs/pb7-notes.md
+sortable,2022-06-08,6f4fb5b78a,8530,unstated,"Prebid 7 notes list ""Sortable Adapters"" as removed, no replacement",https://github.com/prebid/prebid.github.io/blob/master/dev-docs/pb7-notes.md
+trustx,2022-06-08,6f4fb5b78a,8530,absorbed_as_alias,"Prebid 7 notes: ""TrustX Bid Adapter: now an alias of Grid""",https://github.com/prebid/prebid.github.io/blob/master/dev-docs/pb7-notes.md
+gridnm,2023-04-19,c19157316e,9832,absorbed_as_alias,"TheMediaGrid author: ""make gridNMBidAdater as alias for gridBidAdapter""",https://github.com/prebid/Prebid.js/pull/9832
+aol,2023-06-14,df66cdb1b9,10071,merged_same_firm,"Prebid 8 notes: ""AOL Bid Adapter: Reach out to Yahoo"" (#10030 Remove AOL bid adapter)",https://github.com/prebid/prebid.github.io/blob/master/dev-docs/pb8-notes.md
+glimpse,2023-06-14,df66cdb1b9,10071,unstated,deleted in the Prebid 8 squash; no reason found,https://github.com/prebid/Prebid.js/pull/10071
+inmar,2023-06-14,df66cdb1b9,10071,firm_request,"Prebid 8 squash: ""RTB-2173: Removing Inmar from Prebid (#8913)"" (firm ticket prefix); notes: None, remove it from your build",https://github.com/prebid/Prebid.js/pull/8913
+inskin,2023-06-14,df66cdb1b9,10071,unstated,"Prebid 8 squash: ""Prebid 8: Delete Inskin (#9868)""; notes: None, remove it from your build",https://github.com/prebid/Prebid.js/pull/9868
+adspirit,2023-10-11,489e242a8b,10595,reverted,"Revert of ""Adspirit Bid Adapter : initial release (#10494)""",https://github.com/prebid/Prebid.js/pull/10595
+panxo,2026-01-21,dd6b399502,14363,reverted,"Revert of ""New Adapter: Panxo (#14351)""",https://github.com/prebid/Prebid.js/pull/14363
+optable,2026-03-12,2366a67f5a,14433,not_ported_api,"Prebid 11 notes: optableBidAdapter ""No longer useful without PAAPI"" (core feature removed)",https://github.com/prebid/prebid.github.io/blob/master/dev-docs/pb11-notes.md
+quantcast,2026-03-12,2366a67f5a,14433,unstated,"Prebid 11 squash: ""Remove quantcast bid adapter (#14054)""; notes give no replacement",https://github.com/prebid/Prebid.js/pull/14054
+ras,2026-03-12,2366a67f5a,14433,absorbed_as_alias,code continues as an alias of das in the same commit (event table alias_of); same firm (Ringier Axel Springer),https://github.com/prebid/Prebid.js/pull/14433
+hyperbrainz,2026-07-28,c84e43e8ae,15401,reverted,"Revert of ""HyperBrainz Bid Adapter: new adapter (#15137)""",https://github.com/prebid/Prebid.js/pull/15401
+adapex,2026-10-16,421d2d927d,15776,reverted,"Revert of ""Adapex Bid Adapter: initial release (#15736)""",https://github.com/prebid/Prebid.js/pull/15776
