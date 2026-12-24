@@ -1,4 +1,4 @@
-# Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival
+# Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival: reproducibility artifact
 
 Data and scripts for "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival" by Prashant Chaudhary.
 
@@ -8,7 +8,7 @@ Data and scripts for "Counting Deleted Prebid.js Plugins as Gone Misreads Their 
 |---|---|
 | This version (1.0.0) | https://doi.org/10.5281/zenodo.25502450 |
 | All versions | https://doi.org/10.5281/zenodo.25502449 |
-| Preprint | not yet posted |
+| Preprint | https://doi.org/10.48550/arXiv.2612.39680 |
 | Published version | not yet published |
 | Repository and tag | https://github.com/methodtrace/2026-prebidjs-plugin-survival, tag v1.0.0 |
 

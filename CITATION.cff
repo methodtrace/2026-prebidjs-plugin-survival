@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite the paper."
 type: dataset
-title: "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival"
+title: "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival: reproducibility artifact"
 version: 1.0.0
+date-released: 2026-12-23
 doi: 10.5281/zenodo.25502450
 repository-code: "https://github.com/methodtrace/2026-prebidjs-plugin-survival"
 license:
@@ -20,9 +21,14 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25502449
     description: "All versions of this artifact"
+  - type: doi
+    value: 10.48550/arXiv.2612.39680
+    description: "arXiv preprint of the associated manuscript"
 preferred-citation:
   type: article
   status: preprint
+  doi: 10.48550/arXiv.2612.39680
+  url: "https://arxiv.org/abs/2612.39680"
   title: "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival"
   year: 2026
   authors:
